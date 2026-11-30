@@ -157,6 +157,15 @@
 .mixed-library .cover-open-boat .cover-bottom{bottom:9%}
 .mixed-library .cover-open-boat strong{inset:22% 7% auto;text-align:center;font:400 14.5cqw/.94 Baskerville,Georgia,serif;letter-spacing:-.045em}
 .mixed-library .cover-open-boat img{position:absolute;inset:57% 8% auto;width:84%;height:25%;object-fit:cover}
+.mixed-library .cover-dubliners{background:#233d48;color:#f5efe0;border:1px solid #9e7f61}
+.mixed-library .cover-dubliners .cover-meta,.mixed-library .cover-dubliners .cover-bottom{left:11%;right:11%;text-align:center}
+.mixed-library .cover-dubliners .cover-meta{top:11%;letter-spacing:.14em}
+.mixed-library .cover-dubliners .cover-bottom{bottom:10%;color:#ebd5ba;letter-spacing:.1em}
+.mixed-library .cover-dubliners strong{inset:27% 7% auto;text-align:center;font:400 17cqw/.98 Baskerville,Palatino,Georgia,serif;letter-spacing:-.045em}
+.mixed-library .cover-dubliners .cover-lines{position:absolute;inset:52% 22% 24%;display:grid;gap:7%;padding-block:3%;border-block:1px solid #b48d72;transform:skewY(-3deg)}
+.mixed-library .cover-dubliners .cover-lines i{display:block;background:repeating-linear-gradient(90deg,#b48d72 0 16%,transparent 16% 21%);opacity:.85}
+.mixed-library .cover-dubliners .cover-lines i:nth-child(2){margin-left:11%}
+.mixed-library .cover-dubliners .cover-lines i:nth-child(3){margin-right:11%}
 .mixed-library .cover-goblin-market{background:#18262f;color:#e3caa2;border:1px solid #8d795b}
 .mixed-library .cover-goblin-market strong{top:20%;font:400 20cqw/.9 Georgia,serif;letter-spacing:-.055em}
 .mixed-library .cover-goblin-market img{position:absolute;left:9%;top:49%;width:82%;height:35%;object-fit:cover;object-position:52% 34%;border:1px solid #8d795b}

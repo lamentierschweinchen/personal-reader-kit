@@ -69,7 +69,15 @@ test('optional public readers have distinct icons and retain standalone IDs; cat
  const identities=new Set();
  for(const entry of catalog.examples){
   const id=entry.id==='odyssey'?'/odyssey-reader':entry.id==='beside-the-bed'?'/beside-the-bed':entry.id==='fall-of-the-house-of-usher'?'/usher-reader':entry.id==='a-room-of-ones-own'?'/woolf-room':'/';
-  const result=await checkHomeScreen(path.join(root,entry.directory,'site'),{id});
+  const site=path.join(root,entry.directory,'site');
+  let result;
+  if(entry.runtime==='dubliners-v1'){
+   const mount=await mkdtemp(path.join(tmpdir(),'dubliners-icon-test-'));
+   try{
+    await cp(site,path.join(mount,'dubliners'),{recursive:true});
+    result=await checkHomeScreen(mount,{base:'/dubliners/'});
+   }finally{await rm(mount,{recursive:true,force:true});}
+  }else result=await checkHomeScreen(site,{id});
   assert.ok(!identities.has(result.apple.sha256),'Public readers share a generic home-screen icon');identities.add(result.apple.sha256);
   const names=['apple-touch-icon.png','icon-192.png','icon-512.png'];
   for(const name of names){

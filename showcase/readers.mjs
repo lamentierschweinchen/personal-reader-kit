@@ -10,15 +10,16 @@ import {createContinuationProfile,injectContinuation,adaptContinuationApp} from 
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
-export const readerPaths=Object.freeze({'pride-and-prejudice':'austen','alice-in-wonderland':'alice',walden:'walden','schopenhauer-hegel':'two-halls',odyssey:'odyssey',dracula:'dracula','at-table':'at-table','inward-life':'inward-life','beside-the-bed':'beside-the-bed','learning-to-see':'learning-to-see','music-and-feeling':'music-and-feeling','nietzsche-in-company':'nietzsche','mountains-and-heights':'mountains','war-and-peace':'war-and-peace','douglass-narrative':'douglass','fall-of-the-house-of-usher':'poe','ballads-and-a-play':'ballads','kingdom-for-a-stage':'shakespeare','pictures-after-dark':'pictures-after-dark','caesar-and-the-emperors':'rome',antigone:'antigone','a-dolls-house':'a-dolls-house','book-of-tea':'book-of-tea','writers-at-work':'writers','the-awakening':'awakening','little-clay-cart':'clay-cart',beowulf:'beowulf','dickinson-poems-1890':'dickinson',bartleby:'bartleby','the-yellow-wall-paper':'yellow-wall-paper','the-open-boat':'open-boat','a-room-of-ones-own':'woolf','goblin-market':'goblin-market'});
+export const readerPaths=Object.freeze({'pride-and-prejudice':'austen','alice-in-wonderland':'alice',walden:'walden','schopenhauer-hegel':'two-halls',odyssey:'odyssey',dracula:'dracula','at-table':'at-table','inward-life':'inward-life','beside-the-bed':'beside-the-bed','learning-to-see':'learning-to-see','music-and-feeling':'music-and-feeling','nietzsche-in-company':'nietzsche','mountains-and-heights':'mountains','war-and-peace':'war-and-peace','douglass-narrative':'douglass','fall-of-the-house-of-usher':'poe','ballads-and-a-play':'ballads','kingdom-for-a-stage':'shakespeare','pictures-after-dark':'pictures-after-dark','caesar-and-the-emperors':'rome',antigone:'antigone','a-dolls-house':'a-dolls-house','book-of-tea':'book-of-tea','writers-at-work':'writers','the-awakening':'awakening','little-clay-cart':'clay-cart',beowulf:'beowulf','dickinson-poems-1890':'dickinson',bartleby:'bartleby','the-yellow-wall-paper':'yellow-wall-paper','the-open-boat':'open-boat','a-room-of-ones-own':'woolf','goblin-market':'goblin-market',dubliners:'dubliners'});
 // Capabilities are explicit. A missing standard file must never silently select
 // another runtime, nor admit an unreviewed application through a generic fallback.
 export function readerRuntime(entry){
   const runtime=entry.runtime??'reader-kit-v1';
-  assert.ok(['reader-kit-v1','writing-workroom-v1','goblin-market-v1'].includes(runtime),'Unknown reader runtime: '+runtime);
+  assert.ok(['reader-kit-v1','writing-workroom-v1','goblin-market-v1','dubliners-v1'].includes(runtime),'Unknown reader runtime: '+runtime);
   assert.ok(Object.hasOwn(readerPaths,entry.id),'Unknown reviewed reader: '+entry.id);
   assert.equal(runtime==='writing-workroom-v1',entry.id==='writers-at-work','The writing runtime is admitted only for its exact reviewed example');
   assert.equal(runtime==='goblin-market-v1',entry.id==='goblin-market','The illustrated poem runtime is admitted only for its exact reviewed example');
+  assert.equal(runtime==='dubliners-v1',entry.id==='dubliners','The collection runtime is admitted only for its exact reviewed example');
   return runtime;
 }
 function replace(text,from,to,count=1){
@@ -84,7 +85,7 @@ export async function buildReaders(output){
       receipt.push(await mountWritingReader(entry,source,destination,base));
       continue;
     }
-    if(runtime==='goblin-market-v1'){
+    if(runtime==='goblin-market-v1'||runtime==='dubliners-v1'){
       const outputs=new Map();
       for(const asset of entry.reviewedBuild){
         assert.match(asset.path,/^[a-zA-Z0-9][a-zA-Z0-9_.-]+$/);
@@ -100,12 +101,22 @@ export async function buildReaders(output){
           const manifest=JSON.parse(original);
           manifest.id=base;manifest.start_url=base;manifest.scope=base;
           for(const icon of manifest.icons){
-            assert.ok(['icon-192.png','icon-512.png'].includes(icon.src),'Unreviewed Goblin Market install icon');
-            icon.src=base+icon.src;
+            const file=icon.src.startsWith(base)?icon.src.slice(base.length):icon.src.replace(/^\.\//,'');
+            const expectedIcons=runtime==='dubliners-v1'?['icon.svg','icon-192.png','icon-512.png']:['icon-192.png','icon-512.png'];
+            assert.ok(expectedIcons.includes(file),'Unreviewed install icon: '+entry.id);
+            icon.src=base+file;
           }
           bytes=Buffer.from(JSON.stringify(manifest)+'\n');
         }
         outputs.set(asset.path,bytes);
+      }
+      if(runtime==='dubliners-v1'){
+        const {validateBook}=await import(pathToFileURL(path.join(source,'site/core.mjs')));
+        const books=JSON.parse(outputs.get('library.json'));
+        assert.equal(books.length,1,'Dubliners mounts one exact collection');
+        const book=validateBook(books[0]);
+        assert.equal(book.id,'dubliners-2814');
+        assert.deepEqual(book.sections.map(section=>section.id),Array.from({length:15},(_,i)=>'chap'+String(i+1).padStart(2,'0')));
       }
       const worker=builder.workerFor(outputs);
       outputs.set('sw.js',worker.bytes);

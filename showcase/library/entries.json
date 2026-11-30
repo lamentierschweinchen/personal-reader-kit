@@ -963,6 +963,35 @@
         "Illustrated title page · The Fitzwilliam Museum"
       ],
       "rightsPath": "examples/goblin-market/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "dubliners",
+      "exampleId": "dubliners",
+      "title": "Dubliners",
+      "author": "James Joyce",
+      "shortAuthor": "James Joyce",
+      "kind": "Short fiction",
+      "language": "English",
+      "edition": "The complete English collection follows Project Gutenberg ebook 2814. The contents gives each story’s opening page in the 1914 Grant Richards printing.",
+      "editionLabel": "First published 1914",
+      "feature": "Fifteen stories of Dublin",
+      "description": "A bazaar after dark, a committee room on Ivy Day, and the Misses Morkan’s annual dance. All fifteen stories in Joyce’s original order.",
+      "categories": [
+        "words"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://www.gutenberg.org/ebooks/2814",
+        "https://archive.org/details/dubliners00joycrich"
+      ],
+      "sourceLabels": [
+        "Project Gutenberg transcription",
+        "1914 Grant Richards printing"
+      ],
+      "rightsPath": "examples/dubliners/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

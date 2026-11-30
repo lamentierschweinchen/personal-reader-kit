@@ -1,0 +1,13 @@
+{
+  "name": "dubliners-reading-edition",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/mounted-browser.mjs"
+  }
+}

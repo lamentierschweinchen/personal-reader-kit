@@ -2120,7 +2120,36 @@
     "examples/goblin-market/docs/SOURCE-RIGHTS.md",
     "examples/goblin-market/tests/release.test.mjs",
     "showcase/assets/social-goblin-market.jpg",
-    "showcase/check-goblin-market.mjs"
+    "showcase/check-goblin-market.mjs",
+    "examples/dubliners/.vercelignore",
+    "examples/dubliners/README.md",
+    "examples/dubliners/docs/SOURCE-RIGHTS.md",
+    "examples/dubliners/edition-lock.json",
+    "examples/dubliners/edition/book.json",
+    "examples/dubliners/package.json",
+    "examples/dubliners/scripts/build.mjs",
+    "examples/dubliners/scripts/offline-worker.js",
+    "examples/dubliners/site/app.mjs",
+    "examples/dubliners/site/apple-touch-icon.png",
+    "examples/dubliners/site/bundle.mjs",
+    "examples/dubliners/site/core.mjs",
+    "examples/dubliners/site/db.mjs",
+    "examples/dubliners/site/icon-192.png",
+    "examples/dubliners/site/icon-512.png",
+    "examples/dubliners/site/icon.svg",
+    "examples/dubliners/site/index.html",
+    "examples/dubliners/site/library.mjs",
+    "examples/dubliners/site/manifest.webmanifest",
+    "examples/dubliners/site/robots.txt",
+    "examples/dubliners/site/software-license.txt",
+    "examples/dubliners/site/style.css",
+    "examples/dubliners/site/text.mjs",
+    "examples/dubliners/site/views.mjs",
+    "examples/dubliners/tests/build.test.mjs",
+    "examples/dubliners/vercel.json",
+    "showcase/assets/social-dubliners.jpg",
+    "showcase/check-dubliners.mjs",
+    "examples/dubliners/tests/mounted-browser.mjs"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -5125,6 +5154,12 @@
       "sha256": "23673dd53da480a365ad026a4c38c710db290ed3baf4fc9e421d1f11c3b4da6d",
       "provenance": "examples/goblin-market/docs/SOURCE-RIGHTS.md",
       "reason": "Reviewed public-domain frontispiece or illustrated title-page derivative from the first-edition witness."
+    },
+    {
+      "path": "examples/dubliners/edition/book.json",
+      "sha256": "e8614bea12f318eeda871d34f88974cad1abf8a471cc6fc0d8bad35980cc68cb",
+      "provenance": "examples/dubliners/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed complete English text of the fifteen stories in Project Gutenberg ebook 2814, with source notice, license and 1914 contents folios."
     }
   ],
   "reviewedSiteAssets": [
@@ -5541,6 +5576,12 @@
       "sha256": "d037305070451b4830ff6b1f98e8be4ffef973e383733a55fabbc6bc2917a4ae",
       "provenance": "showcase/ASSETS.md",
       "reason": "Goblin Market share card with the reviewed first-edition frontispiece crop."
+    },
+    {
+      "path": "showcase/assets/social-dubliners.jpg",
+      "sha256": "650b9f1678fd3d4e2df379cb549761964ce7ad8da50a02e882310e63e2b8b242",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "Original Dubliners share card using the reviewed fifteen-window jacket."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -6381,6 +6422,24 @@
       "sha256": "ec39805c196b3da029c53bc413e5e9a66d2785563ee62db5c0bff1654cec3932",
       "provenance": "examples/goblin-market/docs/SOURCE-RIGHTS.md",
       "reason": "Home Screen icon rendered from the original Goblin Market reader mark."
+    },
+    {
+      "path": "examples/dubliners/site/apple-touch-icon.png",
+      "sha256": "d35d9af3f66ba253b79ea9af27c23f3b3348d9c68c10e1442293446157686571",
+      "provenance": "examples/dubliners/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Dubliners install emblem for this edition."
+    },
+    {
+      "path": "examples/dubliners/site/icon-192.png",
+      "sha256": "87ec7fc8021a545039f87948b11c5ebcb8d4b5afedefa3e18f5c77f3c111c2b5",
+      "provenance": "examples/dubliners/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Dubliners install emblem for this edition."
+    },
+    {
+      "path": "examples/dubliners/site/icon-512.png",
+      "sha256": "b3584ed4a0a86cef7f4fdfb0a3401474c3194bd97b7c53e7eea44430cdee88a5",
+      "provenance": "examples/dubliners/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Dubliners install emblem for this edition."
     }
   ]
 }

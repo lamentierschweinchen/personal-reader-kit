@@ -1,0 +1,30 @@
+{
+  "name": "Dubliners · James Joyce",
+  "short_name": "Dubliners",
+  "id": "/dubliners/",
+  "scope": "/dubliners/",
+  "start_url": "/dubliners/",
+  "display": "standalone",
+  "background_color": "#f6f2e8",
+  "theme_color": "#f6f2e8",
+  "icons": [
+    {
+      "src": "/dubliners/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/dubliners/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/dubliners/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

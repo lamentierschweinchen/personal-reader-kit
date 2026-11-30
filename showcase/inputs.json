@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "description": "Exact build inputs for the catalog, thirty-three library editions, and the standalone Montaigne scan edition.",
+  "description": "Exact build inputs for the catalog, thirty-four library editions, and the standalone Montaigne scan edition.",
   "files": [
     "showcase/direct-scan.mjs",
     "showcase/direct/montaigne/index.html",
@@ -1393,6 +1393,29 @@
     "examples/goblin-market/edition/market-detail.webp",
     "examples/goblin-market/edition/frontispiece.webp",
     "examples/goblin-market/edition/title-page.webp",
-    "showcase/assets/social-goblin-market.jpg"
+    "showcase/assets/social-goblin-market.jpg",
+    "examples/dubliners/edition-lock.json",
+    "examples/dubliners/edition/book.json",
+    "examples/dubliners/package.json",
+    "examples/dubliners/scripts/build.mjs",
+    "examples/dubliners/scripts/offline-worker.js",
+    "examples/dubliners/site/app.mjs",
+    "examples/dubliners/site/apple-touch-icon.png",
+    "examples/dubliners/site/bundle.mjs",
+    "examples/dubliners/site/core.mjs",
+    "examples/dubliners/site/db.mjs",
+    "examples/dubliners/site/icon-192.png",
+    "examples/dubliners/site/icon-512.png",
+    "examples/dubliners/site/icon.svg",
+    "examples/dubliners/site/index.html",
+    "examples/dubliners/site/library.mjs",
+    "examples/dubliners/site/manifest.webmanifest",
+    "examples/dubliners/site/robots.txt",
+    "examples/dubliners/site/software-license.txt",
+    "examples/dubliners/site/style.css",
+    "examples/dubliners/site/text.mjs",
+    "examples/dubliners/site/views.mjs",
+    "examples/dubliners/vercel.json",
+    "showcase/assets/social-dubliners.jpg"
   ]
 }

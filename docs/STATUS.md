@@ -1,5 +1,9 @@
 # Kit status · 0.5.0
 
+## Dubliners · November 30, 2026
+
+All fifteen stories in Joyce’s original order join the library as edition 34. The reading text follows Project Gutenberg ebook 2814 and the contents gives each story’s opening page in the 1914 Grant Richards printing. The reader preserves the verse, headlines, death notice and election handbill. It saves passages, notes and reading place in this browser and can reopen after its offline copy is ready. [Dubliners](https://newreading.app/dubliners/) · [Library entry](https://newreading.app/library/dubliners/) · [Text, credits and rights](../examples/dubliners/docs/SOURCE-RIGHTS.md)
+
 ## Goblin Market · November 27, 2026
 
 The complete 1862 title poem joins the library as edition 33. Its frontispiece follows Laura’s bargain and its illustrated title page follows the sleeping sisters. Both plates can be enlarged. Focus keeps the poem continuous. [Goblin Market](https://newreading.app/goblin-market/) · [Library entry](https://newreading.app/library/goblin-market/) · [Sources and reuse](../examples/goblin-market/docs/SOURCE-RIGHTS.md)
@@ -14,7 +18,7 @@ Bartleby joins the library as edition 29. The reader contains the complete 1856 
 
 The kit builder’s adversarial pass and the existing Canetti builder’s independent review have both been incorporated. The external review inspected `4eaeec6`; its findings were reconciled against the self-review release `aa60a42` before this update. [Finding-by-finding response](REVIEW.md)
 
-The public destination remains [lamentierschweinchen/personal-reader-kit](https://github.com/lamentierschweinchen/personal-reader-kit), published on `main` as a GitHub template. The public entrance is now [newreading.app](https://newreading.app/) with twenty-eight reader paths; `read.lookatseel.com` remains available. Live verification is recorded below. Personal reader applications, private records and raw preparation remain outside this repository. The twenty-eight specifically reviewed readers are the bounded public exception. The specifically authorized map-only Canetti preview below is a separate, exact asset exception.
+The public destination remains [lamentierschweinchen/personal-reader-kit](https://github.com/lamentierschweinchen/personal-reader-kit), published on `main` as a GitHub template. The public entrance is now [newreading.app](https://newreading.app/) with thirty-four library editions; `read.lookatseel.com` remains available. Live verification is recorded below. Personal reader applications, private records and raw preparation remain outside this repository. The thirty-four specifically reviewed readers are the bounded public exception. The specifically authorized map-only Canetti preview below is a separate, exact asset exception.
 
 ## Library title legibility · November 10, 2026
 

@@ -408,6 +408,18 @@
       "alt": "Goblin Market by Christina Rossetti, beside a detail of the goblins in the original 1862 frontispiece.",
       "bytes": 141549,
       "sha256": "d037305070451b4830ff6b1f98e8be4ffef973e383733a55fabbc6bc2917a4ae"
+    },
+    "dubliners": {
+      "id": "dubliners",
+      "file": "assets/social-dubliners.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "Dubliners",
+      "author": "James Joyce",
+      "feature": "Fifteen stories of Dublin",
+      "alt": "Dubliners by James Joyce. A deep blue jacket with fifteen copper-colored windows.",
+      "bytes": 43680,
+      "sha256": "650b9f1678fd3d4e2df379cb549761964ce7ad8da50a02e882310e63e2b8b242"
     }
   }
 }

@@ -1467,7 +1467,6 @@
 !start.txt
 !style.css
 !vercel.json
-
 # Montaigne direct-route inputs
 !direct/
 !direct/montaigne/
@@ -1608,7 +1607,6 @@
 !examples/the-open-boat/vercel.json
 !showcase/assets/social-open-boat.jpg
 !assets/social-open-boat.jpg
-
 !examples/a-room-of-ones-own/
 !examples/a-room-of-ones-own/site/
 !examples/a-room-of-ones-own/scripts/
@@ -1665,3 +1663,31 @@
 !examples/goblin-market/edition/title-page.webp
 !showcase/assets/social-goblin-market.jpg
 !assets/social-goblin-market.jpg
+!examples/dubliners/
+!examples/dubliners/edition/
+!examples/dubliners/scripts/
+!examples/dubliners/site/
+!examples/dubliners/package.json
+!examples/dubliners/vercel.json
+!examples/dubliners/edition-lock.json
+!examples/dubliners/scripts/build.mjs
+!examples/dubliners/site/index.html
+!examples/dubliners/site/app.mjs
+!examples/dubliners/site/views.mjs
+!examples/dubliners/site/style.css
+!examples/dubliners/site/core.mjs
+!examples/dubliners/site/db.mjs
+!examples/dubliners/site/bundle.mjs
+!examples/dubliners/site/library.mjs
+!examples/dubliners/site/text.mjs
+!examples/dubliners/site/icon.svg
+!examples/dubliners/site/apple-touch-icon.png
+!examples/dubliners/site/icon-192.png
+!examples/dubliners/site/icon-512.png
+!examples/dubliners/site/manifest.webmanifest
+!examples/dubliners/site/software-license.txt
+!examples/dubliners/site/robots.txt
+!examples/dubliners/edition/book.json
+!examples/dubliners/scripts/offline-worker.js
+!showcase/assets/social-dubliners.jpg
+!assets/social-dubliners.jpg

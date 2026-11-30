@@ -1,5 +1,9 @@
 # Showcase assets
 
+## Dubliners · November 30, 2026
+
+The jacket’s fifteen windows and blue-and-copper color scheme are original CSS artwork. The share card `assets/social-dubliners.jpg` uses that jacket and the catalog’s existing typefaces.
+
 ## Goblin Market · November 27, 2026
 
 The library jacket and 1200 × 630 share card use the reader’s approved crop of Dante Gabriel Rossetti’s 1862 frontispiece, with blue and gold lettering drawn from the reader cover. The original plate reproduction and contributors are credited in the [edition’s source and rights record](../examples/goblin-market/docs/SOURCE-RIGHTS.md). The share card uses Georgia rasterized into the image. It contains no reading records or book passages.

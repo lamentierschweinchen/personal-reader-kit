@@ -74,4 +74,7 @@ test('runtime admission rejects unknown or misplaced custom contracts',()=>{
  assert.throws(()=>readerRuntime({id:'writers-at-work'}));
  assert.throws(()=>readerRuntime({id:'walden',runtime:'writing-workroom-v1'}));
  assert.throws(()=>readerRuntime({id:'walden',runtime:'unknown-runtime'}));
+ assert.equal(readerRuntime({id:'dubliners',runtime:'dubliners-v1'}),'dubliners-v1');
+ assert.throws(()=>readerRuntime({id:'dubliners'}));
+ assert.throws(()=>readerRuntime({id:'walden',runtime:'dubliners-v1'}));
 });
