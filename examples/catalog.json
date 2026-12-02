@@ -6915,6 +6915,78 @@
           "sha256": "ce681c6ab78767b99e58fc049538112c1012dd7ad3dc69084ac9503f05a88a40"
         }
       ]
+    },
+    {
+      "id": "flatland",
+      "title": "Flatland",
+      "description": "Flatland’s inhabitants look like straight lines from eye level. Turn a triangle and a pentagon in the fog to see how A Square tells them apart.",
+      "directory": "examples/flatland",
+      "sourceCommit": "cc51d04cd66cf8a7c732d99168365226df0606ed",
+      "sourceFileCount": 19,
+      "runtime": "flatland-v1",
+      "packagingChanges": [
+        "The exact illustrated edition mounts with its own address, isolated browser keys, scoped offline cache, installation icon and library link."
+      ],
+      "rights": "docs/SOURCE-RIGHTS.md",
+      "browserCommands": [],
+      "url": "https://newreading.app/flatland/",
+      "reviewedBuild": [
+        {
+          "path": "app.mjs",
+          "bytes": 25114,
+          "sha256": "59ed3494d7c9d43f8c05805f0f3c512044fa847d655cadf6b70cd472e8a69c3b"
+        },
+        {
+          "path": "apple-touch-icon.png",
+          "bytes": 4473,
+          "sha256": "028f1324e6bb3e18eea3b267a6c67dcb6251599174efde9c788ddb42631b37c4"
+        },
+        {
+          "path": "edition.json",
+          "bytes": 603228,
+          "sha256": "315e275b3c04b9b654cffd31c6775f057c6e47542a0e29863b8eaef1b98d3989"
+        },
+        {
+          "path": "geometry.mjs",
+          "bytes": 1365,
+          "sha256": "709e7f4fe721b1ffb3ee3966b7fdccaa39d5c60f05d536fd073e77e39b654c3e"
+        },
+        {
+          "path": "icon-192.png",
+          "bytes": 4688,
+          "sha256": "9b9e4864f1c1bd89d0dda7a60f48ecede77109a448f9c81a52788176edf1d0f8"
+        },
+        {
+          "path": "icon-512.png",
+          "bytes": 17057,
+          "sha256": "05c591876963590cb67c58241b0f1b18f3b0824911ec39861d8c04b410f8c2a2"
+        },
+        {
+          "path": "icon.svg",
+          "bytes": 461,
+          "sha256": "392c194983dc619bc33467ffcdfaf4ac0e222dec9effaec4552963b995302f37"
+        },
+        {
+          "path": "index.html",
+          "bytes": 2073,
+          "sha256": "d3a5806056da60a4582faf50f297bc3ed67ef4dc69711d710e8d79e81a2f81b2"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 614,
+          "sha256": "b44c28e1c80e961d835aed5ddc1ad36ffab8069920d707270625bf4bf5218ec9"
+        },
+        {
+          "path": "reader.css",
+          "bytes": 13442,
+          "sha256": "0cfb3bba3156f9abc487d794822e5a07193f5a128f5861ff5f815330746846e3"
+        },
+        {
+          "path": "sw.js",
+          "bytes": 3360,
+          "sha256": "46573325bb36655b9f15a7bee4fb816353dbf06615685edafb55b28b50f71ea0"
+        }
+      ]
     }
   ],
   "showcaseUrl": "https://read.lookatseel.com/"

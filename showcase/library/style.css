@@ -207,3 +207,12 @@ dialog{padding:0;border:1px solid var(--line);background:var(--paper);color:var(
 .cover-woolf strong{inset:24% 8% auto;font:400 15cqw/.94 Georgia,serif;letter-spacing:-.055em}
 .cover-woolf em{font-weight:400}
 .cover-woolf .cover-woolf-window{position:absolute;left:52%;top:60%;width:35%;height:23%;border:3px solid #9daba6;background:linear-gradient(90deg,transparent 47%,#9daba6 47% 53%,transparent 53%),linear-gradient(0deg,transparent 46%,#9daba6 46% 54%,transparent 54%),linear-gradient(137deg,#d4dacf 36%,#aabeb6 37% 50%,#d4dacf 51%);box-shadow:0 4px 0 #9daba6;transform:skewY(-3deg)}
+
+.cover-flatland{background:#e2cdb1;color:#322b23;border:1px solid #9c8066}
+.cover-flatland .cover-meta,.cover-flatland .cover-bottom{left:10%;right:10%;text-align:center;letter-spacing:.13em}
+.cover-flatland .cover-meta{top:12%}
+.cover-flatland .cover-bottom{bottom:9%}
+.cover-flatland strong{inset:23% 6% auto;text-align:center;font:400 18cqw/.95 Georgia,serif;letter-spacing:-.07em}
+.cover-flatland .flatland-diagram{position:absolute;inset:46% 20% 20%;border:1px solid #a68b73;border-radius:50%;display:grid;place-items:center}
+.cover-flatland .flatland-diagram::before{content:"";position:absolute;inset:50% -11% auto;border-top:1px solid #a68b73}
+.cover-flatland .flatland-diagram i{width:53%;aspect-ratio:1;border:1px solid #8a422c;transform:rotate(45deg);background:radial-gradient(circle,#322b23 0 5%,#ead8be 6%)}

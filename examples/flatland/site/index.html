@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2eadc">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Flatland · a reader</title>
+  <link rel="icon" href="/flatland/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="/flatland/apple-touch-icon.png">
+  <link rel="manifest" href="/flatland/manifest.webmanifest">
+  <link rel="stylesheet" href="/flatland/reader.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the book</a>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Flatland, home"><span class="brand-mark" aria-hidden="true"></span><span>FLATLAND</span></a>
+    <nav aria-label="Reader controls">
+      <button type="button" data-action="contents">Contents</button>
+      <button type="button" data-action="saved">Notes</button>
+      <button type="button" data-action="settings" aria-label="Reading settings">Aa</button>
+      <button type="button" data-action="quiet" class="quiet-toggle">Quiet</button>
+    </nav>
+  </header>
+  <div id="storage-warning" class="storage-warning" role="alert" hidden></div>
+  <main id="main" tabindex="-1"><p class="loading">Opening the book…</p></main>
+  <button id="quiet-exit" data-action="quiet" hidden>Exit quiet</button>
+  <div id="selection-tools" hidden><button data-action="annotate">Keep selection &amp; add a note</button></div>
+  <canvas id="highlight-fallback" aria-hidden="true" hidden></canvas>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-inner"></div></dialog>
+  <div id="status" class="sr-only" role="status" aria-live="polite"></div>
+  <footer class="footer"><a href="/library/">Library</a><button data-action="sources">About this edition</button><span>Reading records stay in this browser.</span></footer>
+  <noscript>This reader needs JavaScript to display the book.</noscript>
+  <script type="module" src="/flatland/app.mjs"></script>
+</body>
+</html>

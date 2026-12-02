@@ -992,6 +992,36 @@
         "1914 Grant Richards printing"
       ],
       "rightsPath": "examples/dubliners/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "flatland",
+      "exampleId": "flatland",
+      "title": "Flatland",
+      "author": "Edwin Abbott Abbott",
+      "shortAuthor": "Edwin Abbott Abbott",
+      "kind": "Novella",
+      "language": "English",
+      "edition": "The complete illustrated 1884 first printing follows the 2014 transcription of Project Gutenberg ebook 45506, including the original notes and figures.",
+      "editionLabel": "First printing · 1884",
+      "feature": "Seeing in fog",
+      "description": "Flatland’s inhabitants look like straight lines from eye level. Turn a triangle and a pentagon in the fog to see how A Square tells them apart.",
+      "categories": [
+        "words",
+        "ideas"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://www.gutenberg.org/ebooks/45506",
+        "https://archive.org/details/flatlandromanceo00abbouoft"
+      ],
+      "sourceLabels": [
+        "Project Gutenberg transcription",
+        "1884 Seeley first printing"
+      ],
+      "rightsPath": "examples/flatland/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

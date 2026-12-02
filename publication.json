@@ -2149,7 +2149,28 @@
     "examples/dubliners/vercel.json",
     "showcase/assets/social-dubliners.jpg",
     "showcase/check-dubliners.mjs",
-    "examples/dubliners/tests/mounted-browser.mjs"
+    "examples/dubliners/tests/mounted-browser.mjs",
+    "examples/flatland/.vercelignore",
+    "examples/flatland/README.md",
+    "examples/flatland/docs/SOURCE-RIGHTS.md",
+    "examples/flatland/tests/geometry.test.mjs",
+    "examples/flatland/package.json",
+    "examples/flatland/vercel.json",
+    "examples/flatland/edition-lock.json",
+    "examples/flatland/scripts/build.mjs",
+    "examples/flatland/site/index.html",
+    "examples/flatland/site/app.mjs",
+    "examples/flatland/site/reader.css",
+    "examples/flatland/site/geometry.mjs",
+    "examples/flatland/site/icon.svg",
+    "examples/flatland/site/apple-touch-icon.png",
+    "examples/flatland/site/icon-192.png",
+    "examples/flatland/site/icon-512.png",
+    "examples/flatland/site/manifest.webmanifest",
+    "examples/flatland/edition/edition.json",
+    "examples/flatland/scripts/offline-worker.js",
+    "showcase/assets/social-flatland.jpg",
+    "showcase/check-flatland.mjs"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -5160,6 +5181,12 @@
       "sha256": "e8614bea12f318eeda871d34f88974cad1abf8a471cc6fc0d8bad35980cc68cb",
       "provenance": "examples/dubliners/docs/SOURCE-RIGHTS.md",
       "reason": "Exact reviewed complete English text of the fifteen stories in Project Gutenberg ebook 2814, with source notice, license and 1914 contents folios."
+    },
+    {
+      "path": "examples/flatland/edition/edition.json",
+      "sha256": "315e275b3c04b9b654cffd31c6775f057c6e47542a0e29863b8eaef1b98d3989",
+      "provenance": "examples/flatland/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact owner-approved complete illustrated Gutenberg 45506 first-printing transcription, with three author notes and full redistribution notice."
     }
   ],
   "reviewedSiteAssets": [
@@ -5582,6 +5609,12 @@
       "sha256": "650b9f1678fd3d4e2df379cb549761964ce7ad8da50a02e882310e63e2b8b242",
       "provenance": "showcase/ASSETS.md",
       "reason": "Original Dubliners share card using the reviewed fifteen-window jacket."
+    },
+    {
+      "path": "showcase/assets/social-flatland.jpg",
+      "sha256": "787e586e02fdf81fa276d9033168a20a302b032c7f730468c3df9f635a6d8048",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "Original Flatland share card based on the edition’s geometric jacket."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -6440,6 +6473,24 @@
       "sha256": "b3584ed4a0a86cef7f4fdfb0a3401474c3194bd97b7c53e7eea44430cdee88a5",
       "provenance": "examples/dubliners/docs/SOURCE-RIGHTS.md",
       "reason": "Original Dubliners install emblem for this edition."
+    },
+    {
+      "path": "examples/flatland/site/apple-touch-icon.png",
+      "sha256": "028f1324e6bb3e18eea3b267a6c67dcb6251599174efde9c788ddb42631b37c4",
+      "provenance": "examples/flatland/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Flatland diamond and observer emblem, exported on opaque warm paper."
+    },
+    {
+      "path": "examples/flatland/site/icon-192.png",
+      "sha256": "9b9e4864f1c1bd89d0dda7a60f48ecede77109a448f9c81a52788176edf1d0f8",
+      "provenance": "examples/flatland/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Flatland diamond and observer emblem, exported on opaque warm paper."
+    },
+    {
+      "path": "examples/flatland/site/icon-512.png",
+      "sha256": "05c591876963590cb67c58241b0f1b18f3b0824911ec39861d8c04b410f8c2a2",
+      "provenance": "examples/flatland/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Flatland diamond and observer emblem, exported on opaque warm paper."
     }
   ]
 }

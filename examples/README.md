@@ -109,3 +109,5 @@ The five collections added in October 2026 carry a quiet, optional Made with new
 [Goblin Market](goblin-market/) is the complete 1862 title poem. Dante Gabriel Rossetti’s two engravings appear inside the verse, with a note on what each picture brings into the scene. [Read the edition](https://newreading.app/goblin-market/) · [Sources and reuse](goblin-market/docs/SOURCE-RIGHTS.md).
 
 [Dubliners](dubliners/) contains all fifteen stories in Joyce’s original order, with each story’s opening page in the 1914 edition listed in the contents. [Read the collection](https://newreading.app/dubliners/) · [Sources and reuse](dubliners/docs/SOURCE-RIGHTS.md).
+
+**[Flatland](flatland/README.md)** uses the illustrated 1884 first-printing transcription. See [the edition and rights record](flatland/docs/SOURCE-RIGHTS.md) for the exact witness, its figures and its redistribution terms.

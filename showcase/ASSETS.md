@@ -163,3 +163,5 @@ The cream jacket and social preview use original typography, with the reader’s
 The Open Boat share image (`assets/social-open-boat.jpg`) uses the original sea-level illustration made for this edition, with a new title and author lockup. See [sources and reuse](../examples/the-open-boat/docs/SOURCE-RIGHTS.md).
 
 The Woolf share image renders the edition’s original navy window jacket at 1200 × 630. It contains no scan, literary passage or personal reading data.
+
+**Flatland.** The library jacket is an original warm-paper composition with a diamond, a sight line and an observer’s dot. `assets/social-flatland.jpg` is the 1200 × 630 JPEG of that jacket and its catalog details. The geometric artwork is separate from the historical figures in the reader. [Source and rights](../examples/flatland/docs/SOURCE-RIGHTS.md)
