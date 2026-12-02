@@ -1,5 +1,9 @@
 # Kit status · 0.5.0
 
+## Flatland · December 3, 2026
+
+Edwin Abbott Abbott’s complete illustrated Flatland joins the library as edition 35. In section 6, turn a triangle and a pentagon in fog to see how they can look alike to a Flatlander. The edition follows the Project Gutenberg transcription of the 1884 first printing and retains Abbott’s drawings and notes. [Flatland](https://newreading.app/flatland/) · [Library entry](https://newreading.app/library/flatland/) · [Text, credits and rights](../examples/flatland/docs/SOURCE-RIGHTS.md)
+
 ## Dubliners · November 30, 2026
 
 All fifteen stories in Joyce’s original order join the library as edition 34. The reading text follows Project Gutenberg ebook 2814 and the contents gives each story’s opening page in the 1914 Grant Richards printing. The reader preserves the verse, headlines, death notice and election handbill. It saves passages, notes and reading place in this browser and can reopen after its offline copy is ready. [Dubliners](https://newreading.app/dubliners/) · [Library entry](https://newreading.app/library/dubliners/) · [Text, credits and rights](../examples/dubliners/docs/SOURCE-RIGHTS.md)
@@ -18,7 +22,7 @@ Bartleby joins the library as edition 29. The reader contains the complete 1856 
 
 The kit builder’s adversarial pass and the existing Canetti builder’s independent review have both been incorporated. The external review inspected `4eaeec6`; its findings were reconciled against the self-review release `aa60a42` before this update. [Finding-by-finding response](REVIEW.md)
 
-The public destination remains [lamentierschweinchen/personal-reader-kit](https://github.com/lamentierschweinchen/personal-reader-kit), published on `main` as a GitHub template. The public entrance is now [newreading.app](https://newreading.app/) with thirty-four library editions; `read.lookatseel.com` remains available. Live verification is recorded below. Personal reader applications, private records and raw preparation remain outside this repository. The thirty-four specifically reviewed readers are the bounded public exception. The specifically authorized map-only Canetti preview below is a separate, exact asset exception.
+The public destination remains [lamentierschweinchen/personal-reader-kit](https://github.com/lamentierschweinchen/personal-reader-kit), published on `main` as a GitHub template. The public entrance is now [newreading.app](https://newreading.app/) with thirty-five library editions; `read.lookatseel.com` remains available. Live verification is recorded below. Personal reader applications, private records and raw preparation remain outside this repository. The thirty-five specifically reviewed readers are the bounded public exception. The specifically authorized map-only Canetti preview below is a separate, exact asset exception.
 
 ## Library title legibility · November 10, 2026
 
