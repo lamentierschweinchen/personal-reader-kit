@@ -1,49 +1,55 @@
-# The current reader benchmarks
+# What makes a good companion?
 
-Reviewed November 9, 2026. These are references for particular strengths, not a template or a blanket endorsement of every surface. Open the relevant experience before commissioning a companion. A later revision must earn its own judgment.
+A good companion gives the reader a second way into the whole work. It may bring another writer’s argument within reach, make the world of the book easier to imagine, or let the reader try something the book makes interesting. Start with a concrete idea the book can sustain. Let it determine the sources, prose, images, and interaction.
 
-## Playful interpretation: Odyssey — Homeward
+Before building the full companion, finish one representative part and use it alongside the book. Read the actual comparison, examine the object with its evidence, or complete the action. Ask what you now understand, notice, or can do. If all you gain is a few lines of explanation, put them in the notes. If the idea depends on a pitch to make it interesting, keep looking. A faithful, comfortable edition can stand alone.
 
-[Play Homeward](https://newreading.app/odyssey/play/).
+## Put works in conversation
 
-Steer through rock passages while the crew reach for the wind bag. Hull damage and lost knots have different consequences. In Athena’s crossing, the swells pause while the crew need attention. The source gives the game its conflict; the controls let someone experience divided attention and a precarious homecoming. Ship, sea, crew, motion and short crossings belong to one recognizable world.
+### How writers write
 
-Examine the relation between a crew warning, the player’s response and the resulting loss. That relationship is the benchmark. Copying the timer, ship artwork or four-stage structure would not transfer it to another book. The game openly rearranges episodes and invents mechanics; it is not a reconstruction of Homer’s voyage or a complete interpretation of the epic.
+Start with **When to revise**. Hemingway describes rereading and correcting before he goes on. Steinbeck warns that revision can become an excuse to stop. Read the two accounts together, then try the exercise on a line of your own. The disagreement changes what you do at the desk. [Read the comparison](https://newreading.app/writers/#argument/keep-going)
 
-## Atmosphere and progression: Dracula — Castle escape
+### What Can Music Say?
 
-[Enter Castle escape](https://newreading.app/dracula/play/).
+Hanslick and Tolstoy both reckon with Beethoven’s Ninth. Read their judgments side by side and see what each takes the symphony to show about music. The common object gives you a way to test where their arguments meet and where they part. [Open the reading room](https://newreading.app/music-and-feeling/#companion)
 
-Harker’s confinement becomes a spatial problem. Leave cover, watch patrols, find tools and open a route through five distinct rooms. In the library, the crowbar and winch handle give the room an intelligible purpose; the floor plan helps someone reason about a place larger than the current view. Architecture, limited sight and carried tools sustain the same imagined escape.
+## Add depth or context
 
-Examine one room’s opening, play it, inspect the plan and return to its journal passage. Mood must survive actual use. Gothic decoration around interchangeable puzzles would miss the achievement. This is an invented escape linked to the novel, and its visual timing requirements are not an accessibility model for every reader.
+### Narrative of the Life of Frederick Douglass
 
-## A small useful addition: The Book of Tea — Make tea
+Open **Historical documents** for the schoolbook dialogue Douglass remembers, the 1793 law on fugitives, and his later account of escape. Each supplies a different kind of evidence. Together they give the reader a way to follow education, law, and escape across the *Narrative* and beyond where its 1845 account stops. [Read Douglass alongside the historical documents](https://newreading.app/douglass/)
 
-[Open The Book of Tea](https://newreading.app/book-of-tea/), then **Make tea**.
+### Beowulf
 
-Leaf quantity, water, temperature, method and an adjustable infusion timer support making an actual cup while reading. The book’s historical discussion remains distinct from the modern brewing guidance. The action needs little explanation and fits the occasion.
+In **The world of the hall**, look at the building, the feast, the armor, and the making of things. The objects give substance to the poem’s repeated acts of giving, gathering, and allegiance. Look at how a photograph or reconstruction does work that a glossary entry could never do. [Enter the hall](https://newreading.app/beowulf/#companion)
 
-Examine whether the method gives enough information to act and whether the tool lets reading continue. This is a benchmark for useful scope, not evidence that every short companion is sufficient. Adding a timer to an unrelated book would add no comparable value.
+### The Little Clay Cart
 
-## A focused reference for curation: The Little Clay Cart
+Look closely at the Mathura sculpture with the museum’s identification and a scholar’s competing reading nearby. You can inspect the same object and see what each interpretation asks you to notice. The standard here is a visible object, an attributed disagreement, and enough evidence for the reader to look again. [Examine the objects](https://newreading.app/clay-cart/#companion)
 
-[Open the current companion](https://newreading.app/clay-cart/#companion).
+## Make an experience from the work
 
-Its Mathura sculpture is accompanied by a museum identification and a scholar’s competing reading. The disagreement changes how one looks at the object. Historical objects and identified scholarship add material beyond the play. Inspect the actual objects and the writing they lead to; the replaced relationship-diagram draft is not this reference.
+### Learning to See
 
-Use this as a reference for presenting evidence and disagreement. An attractive object gallery or a list of essays alone is not proof of a strong companion. Each selected item still needs to earn its relationship to the work.
+Look at how Ruskin and Crane treat leaves, branches, and the spaces between them. Open **Repeat workbench**, move the sprig, and watch what happens at the joins of the repeating tile. The experiment gives you something to look for when you return to the illustrations. [Try the ornament workbench](https://newreading.app/learning-to-see/#companion)
 
-## Apply the standard
+### The Book of Tea
 
-Choose the closest benchmark for the proposed benefit. Before substantial implementation, use a worked sample: a playable encounter, a complete historical reading with its evidence, an image study with a consequential observation, or a tool that accomplishes its task. State what someone gains beyond ordinary reading and show where it happens. If removing the companion loses only a rearrangement of passages or a few generic observations, reconsider its premise.
+Open **Make tea**, choose a brewing method, check the leaf and water quantities, and set the infusion timer. The tool turns reading about tea into the occasion for making a cup. The modern brewing guidance has its own sources alongside Okakura’s essays. [Open The Book of Tea](https://newreading.app/book-of-tea/)
 
-Judge literary purpose, substantive contribution, pleasure and craft together. Accuracy and working controls remain prerequisites. Length, restraint, feature counts and another agent’s approval do not establish the result. A richer brief cannot be reduced to a bare reader; a requested simple reader need not acquire a companion.
+### The Odyssey
 
-Use the existing [agent guide](AGENT-GUIDE.md) and [reader-copyeditor](../skills/reader-copyeditor/SKILL.md). Let a reviewer encounter the sample before receiving the maker’s argument for it. A reviewer who wrote the treatment is reviewing their own creative premise; record that relationship and obtain a fresh judgment when independent review is required. The coordinator remains responsible for the final decision.
+In **Homeward**, steer through the rocks while keeping the crew away from the wind bag. The player has to divide attention between two dangers from the voyage. The story gives the game its conflict and the controls make the conflict felt. [Play Homeward](https://newreading.app/odyssey/play/)
 
-Keep the ambition and specificity of these references; develop the new book’s own form. Do not reuse their typography, prose rhythm or interaction merely because they passed before.
+### Dracula
 
-## Review limits
+In **Castle escape**, leave cover, watch patrols, find tools, and work out how to get through the rooms. The floor plan, limited sight, and carried tools give Harker’s confinement a spatial form. Play a room and check what you had to learn about it to escape. [Enter the castle](https://newreading.app/dracula/play/)
 
-This selection combines current rendered inspection with the examples’ implementation and existing review records. The November 9 pass sampled live Homeward and Castle escape play, source/plan views, Tea’s method and existing timer-completion state, and Clay Cart’s object and essay presentation. It did not replay every stage, brew tea, retest offline behavior or establish physical-device or human-reader acceptance. It is an editorial benchmark, not a new release certification. Only public examples are included; their sources and publication permissions do not transfer to another edition.
+## Before you call it finished
+
+- Ask someone to try the finished sample before telling them the premise. They should be able to show what it added. Give a map usable geography, an argument enough evidence to follow, and a game a reason for its rules.
+- Read or play the finished companion from its actual entry point. Revise any part whose value exists only in the proposal. Judge the prose, images, and action together. Accurate sources and working controls are prerequisites.
+- Keep the book easy to read on its own. Let readers leave the companion and return to their place. Keep spoilers, source credits, and rights clear.
+
+Use the [agent guide](AGENT-GUIDE.md#3-try-three-things-then-build) and [reader-copyeditor](../skills/reader-copyeditor/SKILL.md) to review new work. These are examples of particular strengths in public editions. Review new sources and permissions for each new project.

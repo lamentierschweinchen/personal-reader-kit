@@ -76,7 +76,7 @@ The agent follows four steps:
 3. **Try, then make.** In exploratory mode, the agent considers putting the book in conversation with another text, adding context that opens up its world, and making an experience shaped by the book. It reviews a sample of the actual prose, makes small working prototypes, asks what draws you in, and refines your choice. Reading remains available throughout. If you already chose a direction, the agent starts there.
 4. **Make it yours online.** The agent helps you get the repository through GitHub if needed, set up Vercel, choose the right privacy boundary, deploy, and verify the actual site on your devices. [Deployment guide](docs/DEPLOYMENT.md)
 
-A walk, map, historical context, secondary literature, a visual experiment or a conversation between works may fit. None is compulsory. The kit’s three sample sketches show different structures; they are not automatic templates to impose on every book.
+A companion should enrich the whole book. Ask what it lets you understand, notice, or do, then try one finished part alongside the book. A paragraph explaining a passage can stay a note, and a complete book can stand on its own. [See nine companions and what each does well](docs/GOLD-STANDARD.md).
 
 ## What is working in this version
 

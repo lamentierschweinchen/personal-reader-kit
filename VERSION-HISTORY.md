@@ -1,5 +1,9 @@
 # History boundary
 
+## Companion standards and examples · December 4, 2026
+
+The starter guide, copyeditor, website guide, and starter prompt now describe three ways to enrich a whole work. Put works in conversation, add substantial context, or make an experience shaped by the book. The benchmark guide links to nine public companions and gives readers a concrete way to try each one. The benchmark guide travels with the exported starter.
+
 ## Legible library titles · November 10, 2026
 
 Library labels now use the existing Piazzolla face at semibold weight, with roomier lines and an underline on hover or keyboard focus. The homepage’s selected title and static shelf use the same treatment. Beowulf’s jacket title is larger and heavier. Cards in each library row align authors, titles, descriptions, credits and links while allowing text to wrap. Cover illustrations, book wording and reader applications are unchanged.
