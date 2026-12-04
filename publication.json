@@ -2170,7 +2170,36 @@
     "examples/flatland/edition/edition.json",
     "examples/flatland/scripts/offline-worker.js",
     "showcase/assets/social-flatland.jpg",
-    "showcase/check-flatland.mjs"
+    "showcase/check-flatland.mjs",
+    "examples/ancient-mariner/.vercelignore",
+    "examples/ancient-mariner/README.md",
+    "examples/ancient-mariner/docs/SOURCE-RIGHTS.md",
+    "examples/ancient-mariner/edition-lock.json",
+    "examples/ancient-mariner/edition/library.json",
+    "examples/ancient-mariner/package.json",
+    "examples/ancient-mariner/scripts/build.mjs",
+    "examples/ancient-mariner/scripts/offline-worker.js",
+    "examples/ancient-mariner/site/app.mjs",
+    "examples/ancient-mariner/site/apple-touch-icon.png",
+    "examples/ancient-mariner/site/bundle.mjs",
+    "examples/ancient-mariner/site/core.mjs",
+    "examples/ancient-mariner/site/db.mjs",
+    "examples/ancient-mariner/site/icon-192.png",
+    "examples/ancient-mariner/site/icon-512.png",
+    "examples/ancient-mariner/site/icon.svg",
+    "examples/ancient-mariner/site/index.html",
+    "examples/ancient-mariner/site/library.mjs",
+    "examples/ancient-mariner/site/manifest.webmanifest",
+    "examples/ancient-mariner/site/robots.txt",
+    "examples/ancient-mariner/site/share-card.css",
+    "examples/ancient-mariner/site/share-card.mjs",
+    "examples/ancient-mariner/site/share.mjs",
+    "examples/ancient-mariner/site/style.css",
+    "examples/ancient-mariner/site/text.mjs",
+    "examples/ancient-mariner/tests/edition.test.mjs",
+    "examples/ancient-mariner/vercel.json",
+    "showcase/assets/social-ancient-mariner.jpg",
+    "showcase/check-ancient-mariner.mjs"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -5187,6 +5216,12 @@
       "sha256": "315e275b3c04b9b654cffd31c6775f057c6e47542a0e29863b8eaef1b98d3989",
       "provenance": "examples/flatland/docs/SOURCE-RIGHTS.md",
       "reason": "Exact owner-approved complete illustrated Gutenberg 45506 first-printing transcription, with three author notes and full redistribution notice."
+    },
+    {
+      "path": "examples/ancient-mariner/edition/library.json",
+      "sha256": "09761c1603580ad44d2091eda694e99f5dc414e214c98eaea6a831734b1f44d6",
+      "provenance": "examples/ancient-mariner/docs/SOURCE-RIGHTS.md",
+      "reason": "Complete owner-approved 1912 Oxford poem, author gloss and editor notes. Only the edition’s context records gain the retained Project Gutenberg redistribution terms."
     }
   ],
   "reviewedSiteAssets": [
@@ -5615,6 +5650,12 @@
       "sha256": "787e586e02fdf81fa276d9033168a20a302b032c7f730468c3df9f635a6d8048",
       "provenance": "showcase/ASSETS.md",
       "reason": "Original Flatland share card based on the edition’s geometric jacket."
+    },
+    {
+      "path": "showcase/assets/social-ancient-mariner.jpg",
+      "sha256": "ffc147a5548446fe203eab7a31f3341bca8fcf35960f282bb4421254c3bdd439",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "Original Mariner cover and typography use the released bird and horizon artwork."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -6491,6 +6532,24 @@
       "sha256": "05c591876963590cb67c58241b0f1b18f3b0824911ec39861d8c04b410f8c2a2",
       "provenance": "examples/flatland/docs/SOURCE-RIGHTS.md",
       "reason": "Original Flatland diamond and observer emblem, exported on opaque warm paper."
+    },
+    {
+      "path": "examples/ancient-mariner/site/apple-touch-icon.png",
+      "sha256": "8399bd7ecd94280910b95d05c2e9e15a2e4e926bc05adb0a3945dfce6790504b",
+      "provenance": "examples/ancient-mariner/docs/SOURCE-RIGHTS.md",
+      "reason": "Original bird against a copper sun and horizon, exported on opaque dark teal."
+    },
+    {
+      "path": "examples/ancient-mariner/site/icon-192.png",
+      "sha256": "7f5a915af3dc6ee29b3e5ca2334aff419e434b072bad78697e8c2267e4298c25",
+      "provenance": "examples/ancient-mariner/docs/SOURCE-RIGHTS.md",
+      "reason": "Original bird against a copper sun and horizon, exported on opaque dark teal."
+    },
+    {
+      "path": "examples/ancient-mariner/site/icon-512.png",
+      "sha256": "02dfea534835f20979d583347bf847e5d6a7e60bf4f56960a34d4ca3f7b05edc",
+      "provenance": "examples/ancient-mariner/docs/SOURCE-RIGHTS.md",
+      "reason": "Original bird against a copper sun and horizon, exported on opaque dark teal."
     }
   ]
 }

@@ -1022,6 +1022,35 @@
         "1884 Seeley first printing"
       ],
       "rightsPath": "examples/flatland/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "ancient-mariner",
+      "exampleId": "ancient-mariner",
+      "title": "The Rime of the Ancient Mariner",
+      "author": "Samuel Taylor Coleridge",
+      "shortAuthor": "Samuel Taylor Coleridge",
+      "kind": "Poetry",
+      "language": "English",
+      "edition": "The complete seven-part poem follows Project Gutenberg ebook 29091, from the 1912 Oxford edition. It includes Coleridge’s 59 marginal glosses and the Oxford editor’s notes.",
+      "editionLabel": "Oxford edition · 1912",
+      "feature": "The poem and its marginal gloss",
+      "description": "A sailor stops a wedding guest to tell him what happened at sea. Coleridge’s own marginal notes tell it again, in a different voice.",
+      "categories": [
+        "words"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://www.gutenberg.org/ebooks/29091",
+        "https://archive.org/details/sibyllineleaves00colegoog"
+      ],
+      "sourceLabels": [
+        "Project Gutenberg transcription",
+        "Sibylline Leaves, 1817"
+      ],
+      "rightsPath": "examples/ancient-mariner/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

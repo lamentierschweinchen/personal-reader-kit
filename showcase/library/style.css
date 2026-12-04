@@ -216,3 +216,10 @@ dialog{padding:0;border:1px solid var(--line);background:var(--paper);color:var(
 .cover-flatland .flatland-diagram{position:absolute;inset:46% 20% 20%;border:1px solid #a68b73;border-radius:50%;display:grid;place-items:center}
 .cover-flatland .flatland-diagram::before{content:"";position:absolute;inset:50% -11% auto;border-top:1px solid #a68b73}
 .cover-flatland .flatland-diagram i{width:53%;aspect-ratio:1;border:1px solid #8a422c;transform:rotate(45deg);background:radial-gradient(circle,#322b23 0 5%,#ead8be 6%)}
+
+.cover-ancient-mariner{background:#183138;color:#f2ead8;border:1px solid #5b706c}
+.cover-ancient-mariner .cover-meta,.cover-ancient-mariner .cover-bottom{left:10%;right:10%;text-align:center;letter-spacing:.12em}
+.cover-ancient-mariner .cover-meta{top:11%}
+.cover-ancient-mariner .cover-bottom{bottom:8%}
+.cover-ancient-mariner strong{inset:23% 5% auto;text-align:center;font:400 10.5cqw/1.05 Georgia,serif;letter-spacing:-.045em;z-index:1}
+.cover-ancient-mariner img{position:absolute;inset:45% 21% auto;width:58%;height:auto;object-fit:contain}

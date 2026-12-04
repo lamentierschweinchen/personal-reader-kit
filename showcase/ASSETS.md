@@ -165,3 +165,5 @@ The Open Boat share image (`assets/social-open-boat.jpg`) uses the original sea-
 The Woolf share image renders the edition’s original navy window jacket at 1200 × 630. It contains no scan, literary passage or personal reading data.
 
 **Flatland.** The library jacket is an original warm-paper composition with a diamond, a sight line and an observer’s dot. `assets/social-flatland.jpg` is the 1200 × 630 JPEG of that jacket and its catalog details. The geometric artwork is separate from the historical figures in the reader. [Source and rights](../examples/flatland/docs/SOURCE-RIGHTS.md)
+
+`assets/social-ancient-mariner.jpg` uses the New Reading jacket and the Mariner reader’s original bird-and-horizon emblem. [Artwork and source credits](../examples/ancient-mariner/docs/SOURCE-RIGHTS.md).

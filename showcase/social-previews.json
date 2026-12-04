@@ -432,6 +432,18 @@
       "alt": "Flatland by Edwin Abbott Abbott. The tan jacket shows a diamond and a line of sight.",
       "bytes": 46739,
       "sha256": "787e586e02fdf81fa276d9033168a20a302b032c7f730468c3df9f635a6d8048"
+    },
+    "ancient-mariner": {
+      "id": "ancient-mariner",
+      "file": "assets/social-ancient-mariner.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "The Rime of the Ancient Mariner",
+      "author": "Samuel Taylor Coleridge",
+      "feature": "The poem and its marginal gloss",
+      "alt": "The Rime of the Ancient Mariner by Samuel Taylor Coleridge. A pale seabird crosses a copper sun on the dark blue jacket.",
+      "bytes": 57755,
+      "sha256": "ffc147a5548446fe203eab7a31f3341bca8fcf35960f282bb4421254c3bdd439"
     }
   }
 }

@@ -10,17 +10,18 @@ import {createContinuationProfile,injectContinuation,adaptContinuationApp} from 
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
-export const readerPaths=Object.freeze({'pride-and-prejudice':'austen','alice-in-wonderland':'alice',walden:'walden','schopenhauer-hegel':'two-halls',odyssey:'odyssey',dracula:'dracula','at-table':'at-table','inward-life':'inward-life','beside-the-bed':'beside-the-bed','learning-to-see':'learning-to-see','music-and-feeling':'music-and-feeling','nietzsche-in-company':'nietzsche','mountains-and-heights':'mountains','war-and-peace':'war-and-peace','douglass-narrative':'douglass','fall-of-the-house-of-usher':'poe','ballads-and-a-play':'ballads','kingdom-for-a-stage':'shakespeare','pictures-after-dark':'pictures-after-dark','caesar-and-the-emperors':'rome',antigone:'antigone','a-dolls-house':'a-dolls-house','book-of-tea':'book-of-tea','writers-at-work':'writers','the-awakening':'awakening','little-clay-cart':'clay-cart',beowulf:'beowulf','dickinson-poems-1890':'dickinson',bartleby:'bartleby','the-yellow-wall-paper':'yellow-wall-paper','the-open-boat':'open-boat','a-room-of-ones-own':'woolf','goblin-market':'goblin-market',dubliners:'dubliners',flatland:'flatland'});
+export const readerPaths=Object.freeze({'pride-and-prejudice':'austen','alice-in-wonderland':'alice',walden:'walden','schopenhauer-hegel':'two-halls',odyssey:'odyssey',dracula:'dracula','at-table':'at-table','inward-life':'inward-life','beside-the-bed':'beside-the-bed','learning-to-see':'learning-to-see','music-and-feeling':'music-and-feeling','nietzsche-in-company':'nietzsche','mountains-and-heights':'mountains','war-and-peace':'war-and-peace','douglass-narrative':'douglass','fall-of-the-house-of-usher':'poe','ballads-and-a-play':'ballads','kingdom-for-a-stage':'shakespeare','pictures-after-dark':'pictures-after-dark','caesar-and-the-emperors':'rome',antigone:'antigone','a-dolls-house':'a-dolls-house','book-of-tea':'book-of-tea','writers-at-work':'writers','the-awakening':'awakening','little-clay-cart':'clay-cart',beowulf:'beowulf','dickinson-poems-1890':'dickinson',bartleby:'bartleby','the-yellow-wall-paper':'yellow-wall-paper','the-open-boat':'open-boat','a-room-of-ones-own':'woolf','goblin-market':'goblin-market',dubliners:'dubliners',flatland:'flatland','ancient-mariner':'ancient-mariner'});
 // Capabilities are explicit. A missing standard file must never silently select
 // another runtime, nor admit an unreviewed application through a generic fallback.
 export function readerRuntime(entry){
   const runtime=entry.runtime??'reader-kit-v1';
-  assert.ok(['reader-kit-v1','writing-workroom-v1','goblin-market-v1','dubliners-v1','flatland-v1'].includes(runtime),'Unknown reader runtime: '+runtime);
+  assert.ok(['reader-kit-v1','writing-workroom-v1','goblin-market-v1','dubliners-v1','flatland-v1','ancient-mariner-v1'].includes(runtime),'Unknown reader runtime: '+runtime);
   assert.ok(Object.hasOwn(readerPaths,entry.id),'Unknown reviewed reader: '+entry.id);
   assert.equal(runtime==='writing-workroom-v1',entry.id==='writers-at-work','The writing runtime is admitted only for its exact reviewed example');
   assert.equal(runtime==='goblin-market-v1',entry.id==='goblin-market','The illustrated poem runtime is admitted only for its exact reviewed example');
   assert.equal(runtime==='dubliners-v1',entry.id==='dubliners','The collection runtime is admitted only for its exact reviewed example');
   assert.equal(runtime==='flatland-v1',entry.id==='flatland','The sight runtime is admitted only for its exact reviewed example');
+  assert.equal(runtime==='ancient-mariner-v1',entry.id==='ancient-mariner','The gloss runtime is admitted only for its exact reviewed example');
   return runtime;
 }
 function replace(text,from,to,count=1){
@@ -86,7 +87,7 @@ export async function buildReaders(output){
       receipt.push(await mountWritingReader(entry,source,destination,base));
       continue;
     }
-    if(['goblin-market-v1','dubliners-v1','flatland-v1'].includes(runtime)){
+    if(['goblin-market-v1','dubliners-v1','flatland-v1','ancient-mariner-v1'].includes(runtime)){
       const outputs=new Map();
       for(const asset of entry.reviewedBuild){
         assert.match(asset.path,/^[a-zA-Z0-9][a-zA-Z0-9_.-]+$/);
@@ -123,6 +124,12 @@ export async function buildReaders(output){
         const book=JSON.parse(outputs.get('edition.json'));
         assert.equal(book.profile,'flatland/illustrated-first@1');
         assert.equal(book.id,'flatland-first-1884-pg45506-2014');
+      }
+      if(runtime==='ancient-mariner-v1'){
+        const {validateBook}=await import(pathToFileURL(path.join(source,'site/core.mjs')));
+        const books=JSON.parse(outputs.get('library.json'));
+        assert.equal(books.length,1);
+        assert.equal(validateBook(books[0]).id,'ancient-mariner-oxford-1912');
       }
       const worker=builder.workerFor(outputs);
       outputs.set('sw.js',worker.bytes);
