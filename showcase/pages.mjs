@@ -187,7 +187,8 @@ const learn = `${head({title: 'How it works · new reading', desc: 'Make your ow
 
 <section class="g-step" id="yours"><b class="g-num">3</b><div class="g-body">
  <h2>Make it yours.</h2>
- <p>Give it your book as a plain text file, or ask it to prepare an EPUB or PDF. Keep the reader simple if that’s all you need. If you want a companion, ask for something that opens up the whole book. Pair it with another work, give its world some history, or turn an idea from the book into something you can try. <a href="https://github.com/lamentierschweinchen/personal-reader-kit/blob/main/docs/GOLD-STANDARD.md">See nine examples from the library</a>.</p>
+ <p>Give it your book as a plain text file, or ask it to prepare an EPUB or PDF. Keep the reader simple if that’s all you need. If you want a companion, ask for something that opens up the whole book. Pair it with another work, give its world some history, or turn an idea from the book into something you can try.</p>
+ <a class="link" href="https://github.com/lamentierschweinchen/personal-reader-kit/blob/main/docs/GOLD-STANDARD.md">See nine companion examples</a>
  <p>Try a finished piece of the companion alongside the book. Then read and ask for changes in your own words.</p>
  <blockquote class="g-ask"><span class="hand">“Make the text larger on my phone. Keep the poem’s line breaks. Show me.”</span></blockquote>
  <p class="g-fine">Book files you give an AI app may be processed by its provider. Share only what you’re comfortable sharing.</p>
