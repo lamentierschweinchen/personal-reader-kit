@@ -30,13 +30,13 @@ Each sentence should contribute: help the reader act, notice something specific,
 
 Edit toward a worthwhile experience, not minimum word count. Preserve wit, cadence, concrete detail and the context a newcomer needs. Write missing accompaniment when the brief calls for it. Removing empty prose must not remove the edition's substance or excuse leaving only a title, contents and source record. Judge what remains as carefully as what you cut.
 
-For commentary, ask: what will the reader know or see afterwards that the book or interface did not already make obvious? Require concrete details and a precise passage relationship. A source link, word count or estimated duration does not answer that question. Delete weak material rather than embellishing it to meet a length target.
+For commentary, ask what the reader will know or see afterward that the book did not already make obvious. Require concrete details and show how they support the companion’s relationship to the work. Check a passage note against the particular lines it explains. Delete weak material rather than embellishing it to meet a length target.
 
 Inspect the surrounding qualifications before elevating a number or phrase. State what a total includes, excludes and covers in time; preserve a nearby concession or counterexample. A comparison needs a specific difference the reader can inspect. An index needs honest matching and coverage; a gallery needs a reason to look closely, not an instruction to admire.
 
 A question that merely asks the reader to repeat the preceding paragraph may add no value. A generic notebook is not a companion simply because its prompts mention the book. For teaching, inspect the actual worked example and a meaningful exception; distinguish the author's rules or motives from the editor's interpretation and exercises. Preserve the conditions under which advice is useful. A flag must explain what it matched and allow a reasoned decision to keep the words.
 
-Do not fill a cast. Two well-supported voices are enough; remove a third whose connection adds little. The three proposal families below are approaches to test, not a required number of authors or finished companions.
+Do not fill a cast. Two well-supported voices are enough. Remove a third whose connection adds little.
 
 ### 2. The reader's surface
 
@@ -86,6 +86,6 @@ Keep editorial acceptance separate from source and technical acceptance. In the 
 
 Calibrate the judgment against a relevant [reader benchmark](../../docs/GOLD-STANDARD.md), using the actual experience and a finished sample of the proposal. Let an independent reviewer encounter the sample before receiving the maker’s case for it. Someone who authored the treatment can review its execution, but their endorsement is not an independent challenge to its premise. Keep this distinction in the existing private review; no extra receipt or approval ceremony is needed.
 
-Use the three proposal families in [the agent guide](../../docs/AGENT-GUIDE.md#3-try-three-things-then-build): straightforward, scholarly and experimental. They are different approaches, not ascending quality tiers. Each needs evidence and a representative piece of finished prose before its interaction is built.
+Use the three approaches in [the agent guide](../../docs/AGENT-GUIDE.md#3-try-three-things-then-build) to assess how the proposal enriches the whole work. Look for an exchange between texts, context that adds depth, or an experience grounded in what the work does. Each needs evidence and a representative piece of finished prose before its interaction is built.
 
-Reject a concept if its sample could be transferred unchanged to another book, if its interest depends on an invented premise, or if it asks for more attention than its benefit warrants. An experimental pairing must show where the comparison breaks down, not just make an unexpected association. Ask what the proposal adds beyond existing controls; a useful paragraph may need only a source link, not another interface. Keep the proposal-family labels in the design discussion, rather than repeating the production taxonomy in the reader. Keep plain reading and omission of an unhelpful companion legitimate outcomes. Honor a direction the user already chose.
+Reject a concept if its sample could be transferred unchanged to another book, if its interest depends on an invented premise, or if it asks for more attention than its benefit warrants. A pairing should show the limits of the comparison. A paragraph explaining one passage belongs with that passage. Keep the proposal labels in the design discussion. A complete book can stand on its own. Honor a direction the reader already chose.
