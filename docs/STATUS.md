@@ -1,5 +1,9 @@
 # Kit status · 0.5.0
 
+## Darwin and Wallace, 1858 · December 7, 2026
+
+The complete joint publication joins the library as edition 37. The reader keeps the presenting letter, both authors’ contributions, and the original footnotes. Its paired readings follow the two arguments about domestication, survival, and divergence. [Read the paper](https://newreading.app/darwin-wallace/) · [Library entry](https://newreading.app/library/darwin-wallace/) · [Text, credits, and rights](../examples/darwin-wallace/docs/SOURCE-RIGHTS.md)
+
 ## The Rime of the Ancient Mariner · December 4, 2026
 
 Coleridge’s seven-part poem joins the library as edition 36. His marginal gloss runs beside the verse on wide screens and opens under its stanza on a phone. Sources holds the Oxford editor’s textual notes. [Read the poem](https://newreading.app/ancient-mariner/) · [Library entry](https://newreading.app/library/ancient-mariner/) · [Text, credits, and rights](../examples/ancient-mariner/docs/SOURCE-RIGHTS.md)
@@ -26,7 +30,7 @@ Bartleby joins the library as edition 29. The reader contains the complete 1856 
 
 The kit builder’s adversarial pass and the existing Canetti builder’s independent review have both been incorporated. The external review inspected `4eaeec6`; its findings were reconciled against the self-review release `aa60a42` before this update. [Finding-by-finding response](REVIEW.md)
 
-The public destination remains [lamentierschweinchen/personal-reader-kit](https://github.com/lamentierschweinchen/personal-reader-kit), published on `main` as a GitHub template. The public entrance is now [newreading.app](https://newreading.app/) with thirty-six library editions; `read.lookatseel.com` remains available. Live verification is recorded below. Personal reader applications, private records and raw preparation remain outside this repository. The thirty-six specifically reviewed readers are the bounded public exception. The specifically authorized map-only Canetti preview below is a separate, exact asset exception.
+The public destination remains [lamentierschweinchen/personal-reader-kit](https://github.com/lamentierschweinchen/personal-reader-kit), published on `main` as a GitHub template. The public entrance is now [newreading.app](https://newreading.app/) with thirty-seven library editions; `read.lookatseel.com` remains available. Live verification is recorded below. Personal reader applications, private records and raw preparation remain outside this repository. The thirty-six specifically reviewed readers are the bounded public exception. The specifically authorized map-only Canetti preview below is a separate, exact asset exception.
 
 ## Library title legibility · November 10, 2026
 

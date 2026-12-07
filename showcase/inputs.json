@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "description": "Exact build inputs for the catalog, thirty-five library editions, and the standalone Montaigne scan edition.",
+  "description": "Exact build inputs for the catalog, thirty-seven library editions, and the standalone Montaigne scan edition.",
   "files": [
     "showcase/direct-scan.mjs",
     "showcase/direct/montaigne/index.html",
@@ -1456,6 +1456,31 @@
     "examples/ancient-mariner/site/style.css",
     "examples/ancient-mariner/site/text.mjs",
     "examples/ancient-mariner/vercel.json",
-    "showcase/assets/social-ancient-mariner.jpg"
+    "showcase/assets/social-ancient-mariner.jpg",
+    "examples/darwin-wallace/edition-lock.json",
+    "examples/darwin-wallace/edition/library.json",
+    "examples/darwin-wallace/package.json",
+    "examples/darwin-wallace/scripts/build.mjs",
+    "examples/darwin-wallace/scripts/offline-worker.js",
+    "examples/darwin-wallace/site/app.mjs",
+    "examples/darwin-wallace/site/apple-touch-icon.png",
+    "examples/darwin-wallace/site/bundle.mjs",
+    "examples/darwin-wallace/site/core.mjs",
+    "examples/darwin-wallace/site/db.mjs",
+    "examples/darwin-wallace/site/icon-192.png",
+    "examples/darwin-wallace/site/icon-512.png",
+    "examples/darwin-wallace/site/icon.svg",
+    "examples/darwin-wallace/site/index.html",
+    "examples/darwin-wallace/site/journal-studies.mjs",
+    "examples/darwin-wallace/site/library.mjs",
+    "examples/darwin-wallace/site/manifest.webmanifest",
+    "examples/darwin-wallace/site/robots.txt",
+    "examples/darwin-wallace/site/share-card.css",
+    "examples/darwin-wallace/site/share-card.mjs",
+    "examples/darwin-wallace/site/share.mjs",
+    "examples/darwin-wallace/site/style.css",
+    "examples/darwin-wallace/site/text.mjs",
+    "examples/darwin-wallace/vercel.json",
+    "showcase/assets/social-darwin-wallace.jpg"
   ]
 }

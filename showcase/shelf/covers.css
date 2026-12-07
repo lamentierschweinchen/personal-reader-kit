@@ -190,3 +190,9 @@
 .mixed-library .cover-ancient-mariner .cover-bottom{bottom:8%}
 .mixed-library .cover-ancient-mariner strong{inset:23% 5% auto;text-align:center;font:400 10.5cqw/1.05 Georgia,serif;letter-spacing:-.045em;z-index:1}
 .mixed-library .cover-ancient-mariner img{position:absolute;inset:45% 21% auto;width:58%;height:auto;object-fit:contain}
+.mixed-library .cover-darwin-wallace{background:#25382e;color:#f4ecd5;border:1px solid #5b6d59}
+.mixed-library .cover-darwin-wallace .cover-meta,.mixed-library .cover-darwin-wallace .cover-bottom{left:10%;right:10%;text-align:center;letter-spacing:.13em}
+.mixed-library .cover-darwin-wallace .cover-meta{top:11%}
+.mixed-library .cover-darwin-wallace strong{inset:23% 6% auto;text-align:center;font:400 12.6cqw/1.03 Georgia,serif;letter-spacing:-.05em;z-index:1}
+.mixed-library .cover-darwin-wallace img{position:absolute;inset:49% 25% auto;width:50%;height:auto;object-fit:contain}
+.mixed-library .cover-darwin-wallace .cover-bottom{bottom:8%}

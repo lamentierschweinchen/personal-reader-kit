@@ -1051,6 +1051,35 @@
         "Sibylline Leaves, 1817"
       ],
       "rightsPath": "examples/ancient-mariner/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "darwin-wallace",
+      "exampleId": "darwin-wallace",
+      "title": "Darwin and Wallace, 1858",
+      "author": "Charles Darwin and Alfred Russel Wallace",
+      "shortAuthor": "Darwin / Wallace",
+      "kind": "Natural history",
+      "language": "English",
+      "edition": "The complete 1858 joint publication in the Linnean Society’s Zoology proceedings, pp. 45–62. The presenting letter and both original footnotes are included.",
+      "editionLabel": "Linnean Society · 1858",
+      "feature": "An island dog and two horses",
+      "description": "Darwin imagines a dog chasing hares. Wallace turns two kinds of horse loose on the pampas. Read their arguments side by side in the complete 1858 publication.",
+      "categories": [
+        "ideas"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://archive.org/details/s874id13692750",
+        "https://www.gutenberg.org/ebooks/20750"
+      ],
+      "sourceLabels": [
+        "Wellcome scan",
+        "Project Gutenberg transcription"
+      ],
+      "rightsPath": "examples/darwin-wallace/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

@@ -18,7 +18,7 @@ try{
   const {readerRuntime}=await import('../showcase/readers.mjs');
   for(const entry of catalog.examples){
     if(readerRuntime(entry)==='reader-kit-v1')projects.push(entry.directory);
-    else assert.ok(['writers-at-work','goblin-market','dubliners','flatland','ancient-mariner'].includes(entry.id),'Custom readers can omit passage cards');
+    else assert.ok(['writers-at-work','goblin-market','dubliners','flatland','ancient-mariner','darwin-wallace'].includes(entry.id),'Custom readers can omit passage cards');
   }
 }
 catch(error){if(error.code!=='ENOENT'||error.path!==fileURLToPath(new URL('../examples/catalog.json',import.meta.url)))throw error;}

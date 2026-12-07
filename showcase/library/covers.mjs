@@ -1,5 +1,6 @@
 // Cover compositions around the exact reviewed reader artwork.
 export const cover=(b,mini=false)=>`<div class="cover cover-${b.id}${mini?' mini':''}" aria-hidden="true">${{
+ 'darwin-wallace':'<span class="cover-meta">LINNEAN JOURNAL</span><strong>Darwin &amp;<br><em>Wallace</em></strong><img src="/darwin-wallace/icon.svg" alt=""><span class="cover-bottom">ZOOLOGY · 1858</span>',
  'ancient-mariner':'<span class="cover-meta">S. T. COLERIDGE</span><strong>The Rime of the<br><em>Ancient Mariner</em></strong><img src="/ancient-mariner/icon.svg" alt=""><span class="cover-bottom">SEVEN PARTS</span>',
  flatland:'<span class="cover-meta">EDWIN ABBOTT ABBOTT</span><strong>Flatland</strong><span class="flatland-diagram"><i></i></span><span class="cover-bottom">A ROMANCE OF MANY DIMENSIONS</span>',
  dubliners:'<span class="cover-meta">JAMES JOYCE</span><strong>Dubliners</strong><span class="cover-lines"><i></i><i></i><i></i></span><span class="cover-bottom">FIFTEEN STORIES · 1914</span>',

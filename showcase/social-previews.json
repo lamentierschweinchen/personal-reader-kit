@@ -444,6 +444,18 @@
       "alt": "The Rime of the Ancient Mariner by Samuel Taylor Coleridge. A pale seabird crosses a copper sun on the dark blue jacket.",
       "bytes": 57755,
       "sha256": "ffc147a5548446fe203eab7a31f3341bca8fcf35960f282bb4421254c3bdd439"
+    },
+    "darwin-wallace": {
+      "id": "darwin-wallace",
+      "file": "assets/social-darwin-wallace.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "Darwin and Wallace, 1858",
+      "author": "Darwin / Wallace",
+      "feature": "An island dog and two horses",
+      "alt": "Darwin and Wallace, 1858. A pale branching emblem on a green jacket accompanies the names of the two naturalists.",
+      "bytes": 92462,
+      "sha256": "9c6304741b8ce60d6ac647be6dc3c0922f7a417df2d48ceb6c13870540b6cbde"
     }
   }
 }

@@ -2199,7 +2199,38 @@
     "examples/ancient-mariner/tests/edition.test.mjs",
     "examples/ancient-mariner/vercel.json",
     "showcase/assets/social-ancient-mariner.jpg",
-    "showcase/check-ancient-mariner.mjs"
+    "showcase/check-ancient-mariner.mjs",
+    "examples/darwin-wallace/LICENSE",
+    "examples/darwin-wallace/README.md",
+    "examples/darwin-wallace/docs/SOURCE-RIGHTS.md",
+    "examples/darwin-wallace/edition-lock.json",
+    "examples/darwin-wallace/edition/library.json",
+    "examples/darwin-wallace/package.json",
+    "examples/darwin-wallace/scripts/build.mjs",
+    "examples/darwin-wallace/scripts/offline-worker.js",
+    "examples/darwin-wallace/site/app.mjs",
+    "examples/darwin-wallace/site/apple-touch-icon.png",
+    "examples/darwin-wallace/site/bundle.mjs",
+    "examples/darwin-wallace/site/core.mjs",
+    "examples/darwin-wallace/site/db.mjs",
+    "examples/darwin-wallace/site/icon-192.png",
+    "examples/darwin-wallace/site/icon-512.png",
+    "examples/darwin-wallace/site/icon.svg",
+    "examples/darwin-wallace/site/index.html",
+    "examples/darwin-wallace/site/journal-studies.mjs",
+    "examples/darwin-wallace/site/library.mjs",
+    "examples/darwin-wallace/site/manifest.webmanifest",
+    "examples/darwin-wallace/site/robots.txt",
+    "examples/darwin-wallace/site/share-card.css",
+    "examples/darwin-wallace/site/share-card.mjs",
+    "examples/darwin-wallace/site/share.mjs",
+    "examples/darwin-wallace/site/style.css",
+    "examples/darwin-wallace/site/text.mjs",
+    "examples/darwin-wallace/tests/edition.test.mjs",
+    "examples/darwin-wallace/vercel.json",
+    "showcase/assets/social-darwin-wallace.jpg",
+    "showcase/check-darwin-wallace.mjs",
+    "examples/darwin-wallace/.vercelignore"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -5222,6 +5253,12 @@
       "sha256": "09761c1603580ad44d2091eda694e99f5dc414e214c98eaea6a831734b1f44d6",
       "provenance": "examples/ancient-mariner/docs/SOURCE-RIGHTS.md",
       "reason": "Complete owner-approved 1912 Oxford poem, author gloss and editor notes. Only the edition’s context records gain the retained Project Gutenberg redistribution terms."
+    },
+    {
+      "path": "examples/darwin-wallace/edition/library.json",
+      "sha256": "3cc2a06b6977dd2127c13f33255ad4fc64e085ebf959a88360ce9e1ac34dde93",
+      "provenance": "examples/darwin-wallace/docs/SOURCE-RIGHTS.md",
+      "reason": "Owner-approved complete 1858 joint publication with both original footnotes, preserved text and accompanying source terms."
     }
   ],
   "reviewedSiteAssets": [
@@ -5656,6 +5693,12 @@
       "sha256": "ffc147a5548446fe203eab7a31f3341bca8fcf35960f282bb4421254c3bdd439",
       "provenance": "showcase/ASSETS.md",
       "reason": "Original Mariner cover and typography use the released bird and horizon artwork."
+    },
+    {
+      "path": "showcase/assets/social-darwin-wallace.jpg",
+      "sha256": "9c6304741b8ce60d6ac647be6dc3c0922f7a417df2d48ceb6c13870540b6cbde",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "Original branching emblem and jacket typography for the Darwin–Wallace edition."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -6550,6 +6593,24 @@
       "sha256": "02dfea534835f20979d583347bf847e5d6a7e60bf4f56960a34d4ca3f7b05edc",
       "provenance": "examples/ancient-mariner/docs/SOURCE-RIGHTS.md",
       "reason": "Original bird against a copper sun and horizon, exported on opaque dark teal."
+    },
+    {
+      "path": "examples/darwin-wallace/site/apple-touch-icon.png",
+      "sha256": "2c98226f424724c66d591c01169199710d244d303ac6e9df89f77c845a07d7d8",
+      "provenance": "examples/darwin-wallace/docs/SOURCE-RIGHTS.md",
+      "reason": "Original cream branching emblem on an opaque green background."
+    },
+    {
+      "path": "examples/darwin-wallace/site/icon-192.png",
+      "sha256": "595f0e97ff6db47f2f5f77f65a104d09016b599c2995755f54328f181fe22efb",
+      "provenance": "examples/darwin-wallace/docs/SOURCE-RIGHTS.md",
+      "reason": "Original cream branching emblem on an opaque green background."
+    },
+    {
+      "path": "examples/darwin-wallace/site/icon-512.png",
+      "sha256": "b287545490726beed8bbc90d33f51b47b6db35a3c255e9777bc20128da79cb1c",
+      "provenance": "examples/darwin-wallace/docs/SOURCE-RIGHTS.md",
+      "reason": "Original cream branching emblem on an opaque green background."
     }
   ]
 }

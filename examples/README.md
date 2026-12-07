@@ -113,3 +113,5 @@ The five collections added in October 2026 carry a quiet, optional Made with new
 **[Flatland](flatland/README.md)** uses the illustrated 1884 first-printing transcription. See [the edition and rights record](flatland/docs/SOURCE-RIGHTS.md) for the exact witness, its figures and its redistribution terms.
 
 **[The Rime of the Ancient Mariner](ancient-mariner/README.md)** uses the 1912 Oxford text with Coleridge’s marginal gloss. [Text, credits, and rights](ancient-mariner/docs/SOURCE-RIGHTS.md).
+
+**[Darwin and Wallace, 1858](darwin-wallace/README.md)** follows the complete 1858 journal publication, with two paired readings. [Text, credits, and rights](darwin-wallace/docs/SOURCE-RIGHTS.md).

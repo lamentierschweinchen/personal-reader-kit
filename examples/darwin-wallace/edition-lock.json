@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "sourceCommit": "e2630faeafa857d32f20126141b758035f9135bc",
+  "sourceSha256": "0d0ffd65731f9c1ce57bd62d739fd5b9d25ccb981d8ed2c65b6ac85bb6b6cd9a",
+  "editionSha256": "3cc2a06b6977dd2127c13f33255ad4fc64e085ebf959a88360ce9e1ac34dde93",
+  "files": [
+    {
+      "path": "site/index.html",
+      "bytes": 3422,
+      "sha256": "98fe709e22da69d93e63696e1e8281489b3a62b02822a1ac0461c45570f01de8"
+    },
+    {
+      "path": "site/app.mjs",
+      "bytes": 88878,
+      "sha256": "08667e270a3a2a3b9dbd4060526cbed794e245d3f6b4510a85b22947a1b38480"
+    },
+    {
+      "path": "site/core.mjs",
+      "bytes": 17935,
+      "sha256": "15700c44e8fe1aaec87be7bea0614b8fb6d91db67079c0212412d10f5e82984c"
+    },
+    {
+      "path": "site/db.mjs",
+      "bytes": 7276,
+      "sha256": "f2e5c0622866eb65bb01b47bee4b7860826b6a4ea3f08d018da39b7861c8267f"
+    },
+    {
+      "path": "site/bundle.mjs",
+      "bytes": 4496,
+      "sha256": "14dfd6b8dcecce836a5a18a830a3c986ec8e0193641e1a38110edeeee44673ea"
+    },
+    {
+      "path": "site/journal-studies.mjs",
+      "bytes": 6113,
+      "sha256": "94e1d2b46027c459e809aaf163160446e0db5a781ab147db31b29a2ab8534d28"
+    },
+    {
+      "path": "site/library.mjs",
+      "bytes": 1088,
+      "sha256": "0e3b0d5250f5bd881c68d4882df9a4d04d86c3ea4c087d8088918e1a44f1c186"
+    },
+    {
+      "path": "site/text.mjs",
+      "bytes": 3489,
+      "sha256": "0d8f19406b7c0e9e635ecffc1067e4578fc92df0a7a5939f698e7aff2b8a9fe5"
+    },
+    {
+      "path": "site/share.mjs",
+      "bytes": 1342,
+      "sha256": "d36eef065c7baf34c32696fbe1c0ec04876aecec7420802ab41b21ca2fef1f3f"
+    },
+    {
+      "path": "site/share-card.mjs",
+      "bytes": 16900,
+      "sha256": "f9a63736d6a513afb2876b716c71c842b920d3e7a8278e72130d1677d4957a5b"
+    },
+    {
+      "path": "site/share-card.css",
+      "bytes": 1800,
+      "sha256": "5eeab63b86e85fcab1f60241a50cd2616c171bbe675daecda2b4c49d9e86b188"
+    },
+    {
+      "path": "site/style.css",
+      "bytes": 34127,
+      "sha256": "6c1e38c7ed30add34eb9129c62ea6948497f63db0633ac3b66ae071b59d03223"
+    },
+    {
+      "path": "site/manifest.webmanifest",
+      "bytes": 587,
+      "sha256": "97a118a64df26c3b9b66428f30bd42808f13a89177b9f65e5b16badc57daf7b7"
+    },
+    {
+      "path": "site/icon.svg",
+      "bytes": 476,
+      "sha256": "e8b1d6b52aa54019f19f1d660ca5fbd30fa3c0ea977525bfd84a26a23313a8d9"
+    },
+    {
+      "path": "site/apple-touch-icon.png",
+      "bytes": 6099,
+      "sha256": "2c98226f424724c66d591c01169199710d244d303ac6e9df89f77c845a07d7d8"
+    },
+    {
+      "path": "site/icon-192.png",
+      "bytes": 6277,
+      "sha256": "595f0e97ff6db47f2f5f77f65a104d09016b599c2995755f54328f181fe22efb"
+    },
+    {
+      "path": "site/icon-512.png",
+      "bytes": 15761,
+      "sha256": "b287545490726beed8bbc90d33f51b47b6db35a3c255e9777bc20128da79cb1c"
+    },
+    {
+      "path": "site/robots.txt",
+      "bytes": 26,
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    },
+    {
+      "path": "edition/library.json",
+      "bytes": 72172,
+      "sha256": "3cc2a06b6977dd2127c13f33255ad4fc64e085ebf959a88360ce9e1ac34dde93"
+    },
+    {
+      "path": "scripts/offline-worker.js",
+      "bytes": 2486,
+      "sha256": "819634f1a6f0ea1e7a9f2cfdb8889c485dbe257f213ab9da82cac4710890e608"
+    }
+  ]
+}

@@ -98,6 +98,8 @@ jobs:
         if: hashFiles('showcase/check-flatland.mjs') != ''
       - run: node showcase/check-ancient-mariner.mjs
         if: hashFiles('showcase/check-ancient-mariner.mjs') != ''
+      - run: node showcase/check-darwin-wallace.mjs
+        if: hashFiles('showcase/check-darwin-wallace.mjs') != ''
       - run: node showcase/check-oct26-readers.mjs --skip-build
         if: hashFiles('showcase/check-oct26-readers.mjs') != ''
       - name: Verify comparison bundle restoration
