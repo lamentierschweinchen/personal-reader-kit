@@ -456,6 +456,18 @@
       "alt": "Darwin and Wallace, 1858. A pale branching emblem on a green jacket accompanies the names of the two naturalists.",
       "bytes": 92462,
       "sha256": "9c6304741b8ce60d6ac647be6dc3c0922f7a417df2d48ceb6c13870540b6cbde"
+    },
+    "sor-juana": {
+      "id": "sor-juana",
+      "file": "assets/social-sor-juana.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "Sor Juana y sor Filotea",
+      "author": "Sor Juana / Fernández",
+      "feature": "A bishop signs as sor Filotea",
+      "alt": "Sor Juana y sor Filotea. Two letters overlap on a red jacket beside the title and bilingual subtitle.",
+      "bytes": 82033,
+      "sha256": "56f8bd5594df211098e98f415acab9ec54d1211a6e16a38ee535c556cc2e0f01"
     }
   }
 }

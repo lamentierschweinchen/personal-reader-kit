@@ -17,7 +17,7 @@ let examples=[];try{
  assert.deepEqual(directories.sort(),catalog.examples.map(entry=>entry.id).sort(),'Every example directory needs an admitted runtime');
  for(const entry of catalog.examples){
   if(readerRuntime(entry)==='reader-kit-v1')examples.push(entry.id);
-  else assert.ok(['writers-at-work','goblin-market','dubliners','flatland','ancient-mariner','darwin-wallace'].includes(entry.id),'Custom readers need their own backdrop journeys');
+  else assert.ok(['writers-at-work','goblin-market','dubliners','flatland','ancient-mariner','darwin-wallace','sor-juana'].includes(entry.id),'Custom readers need their own backdrop journeys');
  }
 }catch(error){if(error.code!=='ENOENT'||error.path!==path.join(root,'examples'))throw error;}
 if(wanted)assert.ok(wanted.every(name=>name==='starter'||examples.includes(name)||['alice-in-wonderland/play','dracula/play','odyssey/play'].includes(name)),'Use admitted standard BACKDROP_TARGETS; the writing notebook is covered by showcase/check-writing-reader.mjs');

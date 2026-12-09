@@ -7216,6 +7216,148 @@
           "sha256": "0d8f19406b7c0e9e635ecffc1067e4578fc92df0a7a5939f698e7aff2b8a9fe5"
         }
       ]
+    },
+    {
+      "id": "sor-juana",
+      "title": "Sor Juana y sor Filotea",
+      "description": "A bishop urges Sor Juana to spend more time on sacred books. She replies with a defense of women’s right to study. Read both letters in Spanish and English.",
+      "directory": "examples/sor-juana",
+      "sourceCommit": "9a64db19bd711ed074703ef699836c1772be3f87",
+      "sourceFileCount": 34,
+      "runtime": "sor-juana-v1",
+      "packagingChanges": [
+        "The two reviewed Madrid language editions mount together. The public reader uses its own offline cache and browser records and credits Forage when quoting either language."
+      ],
+      "rights": "docs/SOURCE-RIGHTS.md",
+      "browserCommands": [],
+      "url": "https://newreading.app/sor-juana/",
+      "reviewedBuild": [
+        {
+          "path": "OFL-Piazzolla.txt",
+          "bytes": 4397,
+          "sha256": "eb54463ef24368895c812c9117e677a59bd2379f80da85515e19b473f310e4ed"
+        },
+        {
+          "path": "app.mjs",
+          "bytes": 95584,
+          "sha256": "78ac6e4e70b09a934e5ba33c2f6f2a05a0b5c80f9ebc2aa84b82abc7490b2ffa"
+        },
+        {
+          "path": "apple-touch-icon.png",
+          "bytes": 9031,
+          "sha256": "22a5913716b983c19dd15c6f74a2dd97aaa12c1cfa4246affd7b337dc790637a"
+        },
+        {
+          "path": "bundle.mjs",
+          "bytes": 4496,
+          "sha256": "14dfd6b8dcecce836a5a18a830a3c986ec8e0193641e1a38110edeeee44673ea"
+        },
+        {
+          "path": "core.mjs",
+          "bytes": 17935,
+          "sha256": "15700c44e8fe1aaec87be7bea0614b8fb6d91db67079c0212412d10f5e82984c"
+        },
+        {
+          "path": "correspondence.css",
+          "bytes": 12769,
+          "sha256": "52114da5a30db57f7b298042849a8edb4011760343b696e6b841defb81f4c2e1"
+        },
+        {
+          "path": "correspondence.mjs",
+          "bytes": 10927,
+          "sha256": "3e7054f8f4790d8d6deec817968f1ecb2171f234bedef464240f623b484689e3"
+        },
+        {
+          "path": "db.mjs",
+          "bytes": 7271,
+          "sha256": "a896cc8f30d6dfaaafde4d1059990af07cc3498e1225ec87ed99e24c8574ab79"
+        },
+        {
+          "path": "icon-192.png",
+          "bytes": 9702,
+          "sha256": "03b390b44d07ad4a97a3a45362ec7836d21af49da5ca72dd28ece00030a48864"
+        },
+        {
+          "path": "icon-512.png",
+          "bytes": 23319,
+          "sha256": "1345f231f555bb250f85ed9c3e53bd2c35d39f1b0f81e382888eb360b507e44f"
+        },
+        {
+          "path": "icon.svg",
+          "bytes": 434,
+          "sha256": "7e313e9eb629398403918d88829dcc5b47ae66b601783e48df725f498157b8f4"
+        },
+        {
+          "path": "index.html",
+          "bytes": 3226,
+          "sha256": "4bbccfe60bb7f5d546e5cff4bf9be7c2b17c30a4ebea6fc5762d8df63c03b4dc"
+        },
+        {
+          "path": "library.json",
+          "bytes": 200822,
+          "sha256": "5ba76a86b0c0970730e18b3b2c97d5d67f393882daddb93f6ac3c01504520825"
+        },
+        {
+          "path": "library.mjs",
+          "bytes": 1088,
+          "sha256": "0e3b0d5250f5bd881c68d4882df9a4d04d86c3ea4c087d8088918e1a44f1c186"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 625,
+          "sha256": "d859ac4056c93c6d9820bd03a7c5183a785ed9627e18926ca2b069c2905bfa92"
+        },
+        {
+          "path": "piazzolla-italic.woff2",
+          "bytes": 54624,
+          "sha256": "2835eaebbfb75d6b3e3bd6ea08402fae1a1b18ce55701cb1a72df7048228059e"
+        },
+        {
+          "path": "piazzolla-normal.woff2",
+          "bytes": 51220,
+          "sha256": "1289d51fe50266c6a0fe641ae0591a032a2c0d25b3c3d1086d6202b85ab3f027"
+        },
+        {
+          "path": "robots.txt",
+          "bytes": 26,
+          "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+        },
+        {
+          "path": "share-card.css",
+          "bytes": 1800,
+          "sha256": "5eeab63b86e85fcab1f60241a50cd2616c171bbe675daecda2b4c49d9e86b188"
+        },
+        {
+          "path": "share-card.mjs",
+          "bytes": 17072,
+          "sha256": "50386cce102f46f4cff14fbc19066c7e4dd0e85a61901fbe2c0e16993393667e"
+        },
+        {
+          "path": "share.mjs",
+          "bytes": 1873,
+          "sha256": "155d47cb0e09766d529a2d34ada092dc55a14d68d424ae3580e0e83b9f7c1690"
+        },
+        {
+          "path": "spanish.mjs",
+          "bytes": 20242,
+          "sha256": "981fb7eebaeab5f76a47adf243c7f14be0efadbb2f347943b0d2c9deff6f081e"
+        },
+        {
+          "path": "style.css",
+          "bytes": 24006,
+          "sha256": "c2bb2f52cbf1941d6f92011fee8de60fd529335d29440e7b1b3a52548315a474"
+        },
+        {
+          "path": "sw.js",
+          "bytes": 4556,
+          "sha256": "fde3343ceea576c8dd02a3dfba0c4f3bad4eecc6121399146fc59ced0c8cdb8e"
+        },
+        {
+          "path": "text.mjs",
+          "bytes": 3489,
+          "sha256": "0d8f19406b7c0e9e635ecffc1067e4578fc92df0a7a5939f698e7aff2b8a9fe5"
+        }
+      ]
     }
   ],
   "showcaseUrl": "https://read.lookatseel.com/"

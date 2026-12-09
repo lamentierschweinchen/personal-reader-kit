@@ -115,3 +115,5 @@ The five collections added in October 2026 carry a quiet, optional Made with new
 **[The Rime of the Ancient Mariner](ancient-mariner/README.md)** uses the 1912 Oxford text with Coleridge’s marginal gloss. [Text, credits, and rights](ancient-mariner/docs/SOURCE-RIGHTS.md).
 
 **[Darwin and Wallace, 1858](darwin-wallace/README.md)** follows the complete 1858 journal publication, with two paired readings. [Text, credits, and rights](darwin-wallace/docs/SOURCE-RIGHTS.md).
+
+**[Sor Juana y sor Filotea](sor-juana/README.md)** pairs the bishop of Puebla’s letter with Sor Juana’s reply in Spanish and English. [Sources, credits, and licenses](sor-juana/docs/SOURCE-RIGHTS.md).

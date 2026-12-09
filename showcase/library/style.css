@@ -230,3 +230,10 @@ dialog{padding:0;border:1px solid var(--line);background:var(--paper);color:var(
 .cover-darwin-wallace strong{inset:23% 6% auto;text-align:center;font:400 12.6cqw/1.03 Georgia,serif;letter-spacing:-.05em;z-index:1}
 .cover-darwin-wallace img{position:absolute;inset:49% 25% auto;width:50%;height:auto;object-fit:contain}
 .cover-darwin-wallace .cover-bottom{bottom:8%}
+
+.cover-sor-juana{background:#742d38;color:#f7f2e8;border:1px solid #94505b}
+.cover-sor-juana .cover-meta,.cover-sor-juana .cover-bottom{left:10%;right:10%;text-align:center;letter-spacing:.13em}
+.cover-sor-juana .cover-meta{top:11%}
+.cover-sor-juana strong{inset:23% 6% auto;text-align:center;font:400 12.3cqw/1.04 Piazzolla,Georgia,serif;letter-spacing:-.042em;z-index:1}
+.cover-sor-juana img{position:absolute;inset:48% 24% auto;width:52%;height:auto;object-fit:contain}
+.cover-sor-juana .cover-bottom{bottom:8%}

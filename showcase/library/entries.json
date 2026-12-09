@@ -1080,6 +1080,36 @@
         "Project Gutenberg transcription"
       ],
       "rightsPath": "examples/darwin-wallace/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "sor-juana",
+      "exampleId": "sor-juana",
+      "title": "Sor Juana y sor Filotea",
+      "author": "Sor Juana Inés de la Cruz and Manuel Fernández de Santa Cruz",
+      "shortAuthor": "Sor Juana / Fernández",
+      "kind": "Correspondence",
+      "language": "Spanish and English",
+      "edition": "The complete 1690 and 1691 letters from the 1700 Madrid printing, with Forage’s Spanish transcription and a revised English translation. Both are CC BY-SA 4.0.",
+      "editionLabel": "Madrid · 1700",
+      "feature": "A bishop signs as sor Filotea",
+      "description": "A bishop urges Sor Juana to spend more time on sacred books. She replies with a defense of women’s right to study. Read both letters in Spanish and English.",
+      "categories": [
+        "words",
+        "ideas"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://archive.org/details/famayobrasposthu00juan",
+        "https://forage.com/sor-juana/reply-to-sor-filotea/"
+      ],
+      "sourceLabels": [
+        "Madrid facsimile",
+        "Forage transcription and translation"
+      ],
+      "rightsPath": "examples/sor-juana/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

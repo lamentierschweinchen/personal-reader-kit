@@ -1,0 +1,104 @@
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { mkdir, readFile } from 'node:fs/promises';
+import { buildShowcase } from './build.mjs';
+import { serve } from './serve.mjs';
+
+const hosted = process.env.SHOWCASE_BASE_URL;
+if (!hosted && !process.argv.includes('--skip-build')) await buildShowcase();
+const playwright = createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const expected = await readFile(new URL('../examples/sor-juana/edition/library.json', import.meta.url));
+const [spanish, english] = JSON.parse(expected);
+const blockId = 'respuesta-p09';
+const sourceBlock = book => book.sections[1].blocks.find(block => block.id === blockId);
+const results = new URL('../test-results/showcase/sor-juana/', import.meta.url);
+await mkdir(results, { recursive: true });
+
+for (const engine of ['chromium', 'webkit']) {
+  const server = hosted ? null : await serve();
+  const origin = hosted ?? `http://127.0.0.1:${server.address().port}`;
+  const root = `${origin}/sor-juana/`;
+  const executablePath = process.env[engine === 'chromium' ? 'CHROME_PATH' : 'WEBKIT_PATH'];
+  const browser = await playwright[engine].launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
+  let stopped = false;
+  try {
+    const context = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, reducedMotion: 'reduce' });
+    const page = await context.newPage();
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    const capture = name => page.screenshot({path:new URL(`${hosted?'hosted':'local'}-${engine}-${name}.png`,results).pathname});
+    const dialog = page.locator('#dialog[open]');
+    const surface = page.locator('#reading-text[data-position-ready="true"]');
+    const fit = () => page.evaluate(async () => { await document.fonts.ready; return document.documentElement.scrollWidth <= innerWidth; });
+    await page.goto(`${origin}/library/sor-juana/`);
+    await page.getByRole('heading', { name: 'Sor Juana y sor Filotea', exact: true }).waitFor();
+    assert.ok(await fit());
+    await capture('listing-phone');
+    await page.setViewportSize({width:1280,height:900});
+    assert.ok(await fit());
+    await capture('listing-desktop');
+    await page.setViewportSize({width:390,height:844});
+    await page.goto(`${origin}/library/`);
+    const card = page.locator('[data-edition="sor-juana"]');
+    await card.locator('[data-preview]').click();
+    await page.locator('dialog[open]').getByRole('link', { name: /Read this edition/ }).click();
+    await page.waitForURL(root);
+    await page.getByRole('heading', { name: 'Sor Juana y sor Filotea', exact: true }).waitFor();
+    assert.match(await page.locator('.correspondence-intro-text').first().textContent(), /derecho de las mujeres a estudiar en América/);
+    const brooke = 'https://www.jstor.org/stable/jj.6947056';
+    assert.equal(await page.getByRole('link', { name: 'Alice Brooke', exact: true }).getAttribute('href'), brooke);
+    assert.deepEqual(await (await page.request.get(root + 'library.json')).body(), expected);
+    assert.ok(await fit());
+    await capture('entrance-spanish');
+    await page.getByRole('link', {name:'English',exact:true}).click();
+    await page.getByRole('heading', {name:'Sor Juana and Sister Philothea',exact:true}).waitFor();
+    assert.equal(await page.getByRole('link', {name:'Alice Brooke',exact:true}).getAttribute('href'),brooke);
+    assert.match(await page.locator('html').getAttribute('lang'), /^en/);
+    assert.ok(await fit());
+    await capture('entrance-english');
+    await page.getByRole('link', {name:'Reply to Sister Philothea',exact:true}).click();
+    await surface.waitFor();
+    const language = page.locator('.reader-tools [data-action="letter-languages"]');
+    const englishText = surface.locator(`[data-block="${blockId}"]`);
+    assert.equal(await englishText.textContent(),sourceBlock(english).text);
+    await page.getByRole('button',{name:'Contents',exact:true}).click();
+    await dialog.getByRole('button',{name:'The sciences and theology',exact:true}).click();
+    await dialog.waitFor({state:'hidden'});
+    await page.waitForFunction(id=>document.activeElement?.dataset.block===id,blockId);
+    await page.evaluate(()=>window.scrollBy(0,72));
+    await language.tap();
+    await dialog.getByRole('button',{name:'Read in parallel',exact:true}).click();
+    assert.equal(await dialog.locator('#parallel-text-en [data-block]').textContent(),sourceBlock(english).text);
+    assert.equal(await dialog.locator('#parallel-text-es [data-block]').textContent(),sourceBlock(spanish).text);
+    await dialog.getByRole('button',{name:'English',exact:true}).click();
+    await page.waitForFunction(()=>document.activeElement?.id==='parallel-label-en');
+    await capture('parallel-phone');
+    await page.keyboard.press('Escape');
+    await dialog.waitFor({state:'hidden'});
+    assert.equal(await language.evaluate(node=>document.activeElement===node),true);
+    await language.click();
+    await dialog.getByRole('button',{name:/Switch to the Spanish text/}).click();
+    await surface.and(page.locator('[data-book="sor-juana-madrid-es"]')).waitFor();
+    assert.equal(await surface.locator(`[data-block="${blockId}"]`).textContent(),sourceBlock(spanish).text);
+    assert.ok(await surface.locator(`[data-block="${blockId}"]`).evaluate(node=>node.getBoundingClientRect().top<innerHeight));
+    await page.setViewportSize({width:1280,height:900});
+    assert.ok(await fit());
+    await page.locator('#offline-status').getByText(/Disponible sin conexión/i).waitFor();
+    assert.equal(await page.evaluate(async ()=>(await navigator.serviceWorker.ready).scope),root);
+    if(server){
+      await new Promise(resolve=>{ server.close(resolve); server.closeAllConnections(); });
+      stopped=true;
+      await assert.rejects(()=>page.request.get(root+'network-negative-control',{timeout:2000}));
+      await page.reload();
+      await surface.waitFor();
+    }
+    await page.getByRole('button',{name:'Fuentes',exact:true}).click();
+    await dialog.getByRole('link',{name:/Forage/i}).first().waitFor();
+    await dialog.locator('a[href="https://creativecommons.org/licenses/by-sa/4.0/"]').first().waitFor();
+    assert.deepEqual(errors,[]);
+    console.log(JSON.stringify({engine,hosted:Boolean(hosted),exactEdition:true,libraryNavigation:true,footprintFits:true,bilingualIntroSource:true,parallel:true,matchingLanguageSwitch:true,sourceLicenses:true,stoppedOriginReload:stopped}));
+  } finally {
+    await browser.close();
+    if(server&&!stopped) await new Promise(resolve=>server.close(resolve));
+  }
+}
