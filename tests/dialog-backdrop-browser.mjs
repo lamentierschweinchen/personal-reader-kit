@@ -79,7 +79,13 @@ async function readerChecks(browser,engine,target){
   await open();await backdrop(page,{touch:true});await modal.waitFor({state:'hidden'});
 
   stage='interior selection, moved and wheel gestures';
-  await open();const p=await outside(page),inner=await page.locator('#dialog .dialog-inner > p').first().boundingBox();assert.ok(inner);
+  await open();
+  // Woolf's settings prose lives in a settings group, below the form.
+  const selectable=target.name==='a-room-of-ones-own'
+    ? modal.getByText('Open your saved writing and earlier passage prompts.',{exact:true})
+    : modal.locator('.dialog-inner > p').first();
+  await selectable.scrollIntoViewIfNeeded();
+  const p=await outside(page),inner=await selectable.boundingBox();assert.ok(inner);
   await page.mouse.move(inner.x+30,inner.y+8);await page.mouse.down();await page.mouse.move(p.x,p.y,{steps:12});await page.mouse.up();await retained('interior selection drag remains open');
   assert.ok(await page.evaluate(()=>getSelection().toString().length>0),'The interior drag must actually select text');
   await page.mouse.move(p.x,p.y);await page.mouse.down();await page.mouse.move(inner.x+20,inner.y+10,{steps:8});await page.mouse.up();await retained('outside-to-inside drag remains open');

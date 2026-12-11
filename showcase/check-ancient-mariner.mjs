@@ -44,6 +44,8 @@ for (const [engine, width, executablePath] of [
     assert.match(await notice.locator('pre').textContent(), /Section 5\./);
     await notice.getByRole('button', {name: 'Continue', exact: true}).click();
     await notice.waitFor({state: 'hidden'});
+    // The browser dispatches the dialog close event after hiding the element.
+    await page.waitForFunction(hash => localStorage.getItem('newreading-mariner-license-' + hash) === 'shown', editionHash);
     const response = await page.request.get(base + root + 'library.json');
     assert.equal(response.status(), 200);
     assert.equal(createHash('sha256').update(await response.body()).digest('hex'), editionHash);
