@@ -468,6 +468,18 @@
       "alt": "Sor Juana y sor Filotea. Two letters overlap on a red jacket beside the title and bilingual subtitle.",
       "bytes": 82033,
       "sha256": "56f8bd5594df211098e98f415acab9ec54d1211a6e16a38ee535c556cc2e0f01"
+    },
+    "african-farm": {
+      "id": "african-farm",
+      "file": "assets/social-african-farm.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "The Story of an African Farm",
+      "author": "Olive Schreiner",
+      "feature": "A critic wanted lions",
+      "alt": "The Story of an African Farm by Olive Schreiner. A gold moon hangs over a low hill and a homestead in the Karoo.",
+      "bytes": 103216,
+      "sha256": "306a5c0ba25e39b615d5b4d88b904388c4fa9d230a02adc571e0c3d6d51a21b4"
     }
   }
 }

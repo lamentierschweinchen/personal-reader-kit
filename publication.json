@@ -2266,7 +2266,39 @@
     "examples/sor-juana/tests/edition.test.mjs",
     "examples/sor-juana/vercel.json",
     "showcase/assets/social-sor-juana.jpg",
-    "showcase/check-sor-juana.mjs"
+    "showcase/check-sor-juana.mjs",
+    "examples/african-farm/.vercelignore",
+    "examples/african-farm/LICENSE",
+    "examples/african-farm/README.md",
+    "examples/african-farm/docs/SOURCE-RIGHTS.md",
+    "examples/african-farm/edition-lock.json",
+    "examples/african-farm/edition/library.json",
+    "examples/african-farm/package.json",
+    "examples/african-farm/scripts/build.mjs",
+    "examples/african-farm/scripts/offline-worker.js",
+    "examples/african-farm/site/african-farm.css",
+    "examples/african-farm/site/african-farm.mjs",
+    "examples/african-farm/site/app.mjs",
+    "examples/african-farm/site/apple-touch-icon.png",
+    "examples/african-farm/site/bundle.mjs",
+    "examples/african-farm/site/core.mjs",
+    "examples/african-farm/site/db.mjs",
+    "examples/african-farm/site/farm-night.svg",
+    "examples/african-farm/site/icon-192.png",
+    "examples/african-farm/site/icon-512.png",
+    "examples/african-farm/site/icon.svg",
+    "examples/african-farm/site/index.html",
+    "examples/african-farm/site/library.mjs",
+    "examples/african-farm/site/manifest.webmanifest",
+    "examples/african-farm/site/robots.txt",
+    "examples/african-farm/site/share-card.css",
+    "examples/african-farm/site/share-card.mjs",
+    "examples/african-farm/site/share.mjs",
+    "examples/african-farm/site/style.css",
+    "examples/african-farm/site/text.mjs",
+    "examples/african-farm/vercel.json",
+    "showcase/assets/social-african-farm.jpg",
+    "showcase/check-african-farm.mjs"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -5301,6 +5333,12 @@
       "sha256": "5ba76a86b0c0970730e18b3b2c97d5d67f393882daddb93f6ac3c01504520825",
       "provenance": "examples/sor-juana/docs/SOURCE-RIGHTS.md",
       "reason": "Owner-approved pair of complete 1690 and 1691 letters in Spanish and English. Exact reviewed Madrid 1700 transcription and English adaptation, CC BY-SA 4.0."
+    },
+    {
+      "path": "examples/african-farm/edition/library.json",
+      "sha256": "d823457d9efebbc34b339d9b65b6ce8c68473c11eeb5425b791cc50c8d3fa6e7",
+      "provenance": "examples/african-farm/docs/SOURCE-RIGHTS.md",
+      "reason": "Owner-approved complete 1883 English novel, with a credited CC BY 4.0 transcription adaptation and two separately keyed historical supplements."
     }
   ],
   "reviewedSiteAssets": [
@@ -5747,6 +5785,12 @@
       "sha256": "56f8bd5594df211098e98f415acab9ec54d1211a6e16a38ee535c556cc2e0f01",
       "provenance": "showcase/ASSETS.md",
       "reason": "Original overlapping-letter emblem and jacket lettering for the Sor Juana edition."
+    },
+    {
+      "path": "showcase/assets/social-african-farm.jpg",
+      "sha256": "306a5c0ba25e39b615d5b4d88b904388c4fa9d230a02adc571e0c3d6d51a21b4",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "Original Karoo illustration and lettering for the African Farm share image."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -6693,6 +6737,24 @@
       "sha256": "1345f231f555bb250f85ed9c3e53bd2c35d39f1b0f81e382888eb360b507e44f",
       "provenance": "examples/sor-juana/docs/SOURCE-RIGHTS.md",
       "reason": "Original two letters on an opaque burgundy field."
+    },
+    {
+      "path": "examples/african-farm/site/apple-touch-icon.png",
+      "sha256": "41811ab4d30069720de3475fb5cfb4da2733c54cb09b5273dda8b89fa6337f96",
+      "provenance": "examples/african-farm/docs/SOURCE-RIGHTS.md",
+      "reason": "Original moon, hill and homestead on the edition’s opaque green field."
+    },
+    {
+      "path": "examples/african-farm/site/icon-192.png",
+      "sha256": "bd2d0a11a2d172639751708c9bfb209ebe32dfd3468f18431fd776ca45bd2145",
+      "provenance": "examples/african-farm/docs/SOURCE-RIGHTS.md",
+      "reason": "Original moon, hill and homestead on the edition’s opaque green field."
+    },
+    {
+      "path": "examples/african-farm/site/icon-512.png",
+      "sha256": "8c325d33606a38ffebdc9d5e9e21c841245e33faf6c6500f28c49c487c913f57",
+      "provenance": "examples/african-farm/docs/SOURCE-RIGHTS.md",
+      "reason": "Original moon, hill and homestead on the edition’s opaque green field."
     }
   ]
 }

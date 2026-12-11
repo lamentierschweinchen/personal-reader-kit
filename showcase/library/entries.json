@@ -1110,6 +1110,38 @@
         "Forage transcription and translation"
       ],
       "rightsPath": "examples/sor-juana/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "african-farm",
+      "exampleId": "african-farm",
+      "title": "The Story of an African Farm",
+      "author": "Olive Schreiner",
+      "shortAuthor": "Olive Schreiner",
+      "kind": "Novel",
+      "language": "English",
+      "edition": "The complete 1883 London first printing from Indiana University Libraries’ transcription. Also includes the later dedication and second-edition preface.",
+      "editionLabel": "London · 1883",
+      "feature": "A critic wanted lions",
+      "description": "On a Karoo farm, Waldo counts the ticks of his father’s watch. Em stands to inherit the farm and Lyndall means to go to school. Schreiner’s preface answers an early reviewer who wanted a different book.",
+      "categories": [
+        "words",
+        "ideas"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://purl.dlib.indiana.edu/iudl/vwwp/VAB7167",
+        "https://purl.dlib.indiana.edu/iudl/vwwp/VAB7168",
+        "https://archive.org/details/saturdayreviewof5518unse/page/n514/mode/1up"
+      ],
+      "sourceLabels": [
+        "First printing, volume I",
+        "First printing, volume II",
+        "The Saturday Review, April 1883"
+      ],
+      "rightsPath": "examples/african-farm/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

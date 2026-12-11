@@ -1,5 +1,9 @@
 # Kit status · 0.5.0
 
+## The Story of an African Farm · December 11, 2026
+
+Schreiner’s complete 1883 novel joins the library as edition 39. Her second-edition preface and the review she answered are available alongside the novel. [Read the novel](https://newreading.app/african-farm/) · [Library entry](https://newreading.app/library/african-farm/) · [Sources, credits, and licenses](../examples/african-farm/docs/SOURCE-RIGHTS.md)
+
 ## Sor Juana y sor Filotea · December 9, 2026
 
 The bishop of Puebla’s letter and Sor Juana’s reply join the library as edition 38. Both complete letters are available in Spanish and English, with introductions and aligned paragraphs. [Read the letters](https://newreading.app/sor-juana/) · [Library entry](https://newreading.app/library/sor-juana/) · [Sources, credits, and licenses](../examples/sor-juana/docs/SOURCE-RIGHTS.md)
@@ -34,7 +38,7 @@ Bartleby joins the library as edition 29. The reader contains the complete 1856 
 
 The kit builder’s adversarial pass and the existing Canetti builder’s independent review have both been incorporated. The external review inspected `4eaeec6`; its findings were reconciled against the self-review release `aa60a42` before this update. [Finding-by-finding response](REVIEW.md)
 
-The public destination remains [lamentierschweinchen/personal-reader-kit](https://github.com/lamentierschweinchen/personal-reader-kit), published on `main` as a GitHub template. The public entrance is now [newreading.app](https://newreading.app/) with thirty-eight library editions; `read.lookatseel.com` remains available. Live verification is recorded below. Personal reader applications, private records and raw preparation remain outside this repository. The thirty-six specifically reviewed readers are the bounded public exception. The specifically authorized map-only Canetti preview below is a separate, exact asset exception.
+The public destination remains [lamentierschweinchen/personal-reader-kit](https://github.com/lamentierschweinchen/personal-reader-kit), published on `main` as a GitHub template. The public entrance is now [newreading.app](https://newreading.app/) with thirty-nine library editions; `read.lookatseel.com` remains available. Live verification is recorded below. Personal reader applications, private records and raw preparation remain outside this repository. The thirty-six specifically reviewed readers are the bounded public exception. The specifically authorized map-only Canetti preview below is a separate, exact asset exception.
 
 ## Library title legibility · November 10, 2026
 

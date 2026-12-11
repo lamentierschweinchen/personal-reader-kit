@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "sourceCommit": "267d76653b581fa6783bd3ab88385a931a753f8b",
+  "sourceSha256": "8f61ef616aff9f0eeb807df31b52edddc4b38ddc8f6f60a96699c519a82a7ac1",
+  "editionSha256": "d823457d9efebbc34b339d9b65b6ce8c68473c11eeb5425b791cc50c8d3fa6e7",
+  "files": [
+    {
+      "path": "site/index.html",
+      "bytes": 3180,
+      "sha256": "6029762419cbdc1191b976cf85fb430eb90ebe1e393bdc69e575560ac43df7e7"
+    },
+    {
+      "path": "site/app.mjs",
+      "bytes": 84423,
+      "sha256": "48abaa40850bf01ed90965b0c1b84cc564eca0b693eecaf36b303daba53d1633"
+    },
+    {
+      "path": "site/core.mjs",
+      "bytes": 17935,
+      "sha256": "15700c44e8fe1aaec87be7bea0614b8fb6d91db67079c0212412d10f5e82984c"
+    },
+    {
+      "path": "site/db.mjs",
+      "bytes": 7274,
+      "sha256": "cf6b1ded731b43d2a7fb78da03d57b2595c8e00e57aa19699d3d666f4a3b03e9"
+    },
+    {
+      "path": "site/bundle.mjs",
+      "bytes": 4496,
+      "sha256": "14dfd6b8dcecce836a5a18a830a3c986ec8e0193641e1a38110edeeee44673ea"
+    },
+    {
+      "path": "site/library.mjs",
+      "bytes": 1088,
+      "sha256": "0e3b0d5250f5bd881c68d4882df9a4d04d86c3ea4c087d8088918e1a44f1c186"
+    },
+    {
+      "path": "site/text.mjs",
+      "bytes": 3549,
+      "sha256": "97261151d31b28111b98c8889336fad55a60639cdacb1b5787321cab7844e5f2"
+    },
+    {
+      "path": "site/share.mjs",
+      "bytes": 1369,
+      "sha256": "4cacbdd4c4bc27e18a3e6290ee89218b3f5f7b52bd6e73b954d19dc4a16522ac"
+    },
+    {
+      "path": "site/share-card.mjs",
+      "bytes": 16978,
+      "sha256": "8088d5e2ec1c593d8cc154ffb9e0f2536de85dea145e5dcdb986bc3ffab4f1ae"
+    },
+    {
+      "path": "site/share-card.css",
+      "bytes": 1800,
+      "sha256": "5eeab63b86e85fcab1f60241a50cd2616c171bbe675daecda2b4c49d9e86b188"
+    },
+    {
+      "path": "site/style.css",
+      "bytes": 24006,
+      "sha256": "c2bb2f52cbf1941d6f92011fee8de60fd529335d29440e7b1b3a52548315a474"
+    },
+    {
+      "path": "site/manifest.webmanifest",
+      "bytes": 642,
+      "sha256": "b6666ce74868591eee58188b5d901cad77b7cdcd7c08d0652ced9051a5886443"
+    },
+    {
+      "path": "site/icon.svg",
+      "bytes": 441,
+      "sha256": "d872874e5a3be9aa8e03a5f089806d6d772cb6d7b207836149fdc9c53d6b5e91"
+    },
+    {
+      "path": "site/apple-touch-icon.png",
+      "bytes": 3237,
+      "sha256": "41811ab4d30069720de3475fb5cfb4da2733c54cb09b5273dda8b89fa6337f96"
+    },
+    {
+      "path": "site/icon-192.png",
+      "bytes": 3399,
+      "sha256": "bd2d0a11a2d172639751708c9bfb209ebe32dfd3468f18431fd776ca45bd2145"
+    },
+    {
+      "path": "site/icon-512.png",
+      "bytes": 10299,
+      "sha256": "8c325d33606a38ffebdc9d5e9e21c841245e33faf6c6500f28c49c487c913f57"
+    },
+    {
+      "path": "site/robots.txt",
+      "bytes": 26,
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    },
+    {
+      "path": "site/african-farm.mjs",
+      "bytes": 3355,
+      "sha256": "754df68bb31199512efa7526641576f973b0297388b21c550a1d87adbeccdb06"
+    },
+    {
+      "path": "site/african-farm.css",
+      "bytes": 7296,
+      "sha256": "1eddaa384d54e73e635777c3c3bc96f9e5d5cd4379de4ec7d5ec63b3a71193f5"
+    },
+    {
+      "path": "site/farm-night.svg",
+      "bytes": 7233,
+      "sha256": "ab2d1fd0ced7ff46fa28916458f708dd25e3a0b3c894f779db542d7b81e72ffa"
+    },
+    {
+      "path": "edition/library.json",
+      "bytes": 713219,
+      "sha256": "d823457d9efebbc34b339d9b65b6ce8c68473c11eeb5425b791cc50c8d3fa6e7"
+    },
+    {
+      "path": "scripts/offline-worker.js",
+      "bytes": 2476,
+      "sha256": "f99ea9049dcf44997e3acb746fb0d244402deb89ec89e8722f871d0567293308"
+    }
+  ]
+}

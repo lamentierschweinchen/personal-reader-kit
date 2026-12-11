@@ -117,3 +117,5 @@ The five collections added in October 2026 carry a quiet, optional Made with new
 **[Darwin and Wallace, 1858](darwin-wallace/README.md)** follows the complete 1858 journal publication, with two paired readings. [Text, credits, and rights](darwin-wallace/docs/SOURCE-RIGHTS.md).
 
 **[Sor Juana y sor Filotea](sor-juana/README.md)** pairs the bishop of Puebla’s letter with Sor Juana’s reply in Spanish and English. [Sources, credits, and licenses](sor-juana/docs/SOURCE-RIGHTS.md).
+
+**[The Story of an African Farm](african-farm/README.md)** presents all 27 chapters of Schreiner’s 1883 novel with her preface and the review she answered. [Sources, credits, and licenses](african-farm/docs/SOURCE-RIGHTS.md).

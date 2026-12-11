@@ -171,3 +171,5 @@ The Woolf share image renders the edition’s original navy window jacket at 120
 `assets/social-darwin-wallace.jpg` uses the Darwin–Wallace reader’s original branching emblem and jacket typography. [Artwork and source credits](../examples/darwin-wallace/docs/SOURCE-RIGHTS.md).
 
 `assets/social-sor-juana.jpg` uses original jacket lettering and an emblem of two overlapping letters. [Artwork and source credits](../examples/sor-juana/docs/SOURCE-RIGHTS.md).
+
+`assets/social-african-farm.jpg` uses the edition’s original moonlit Karoo drawing and jacket lettering. [Artwork and source credits](../examples/african-farm/docs/SOURCE-RIGHTS.md).

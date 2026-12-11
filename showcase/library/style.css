@@ -237,3 +237,10 @@ dialog{padding:0;border:1px solid var(--line);background:var(--paper);color:var(
 .cover-sor-juana strong{inset:23% 6% auto;text-align:center;font:400 12.3cqw/1.04 Piazzolla,Georgia,serif;letter-spacing:-.042em;z-index:1}
 .cover-sor-juana img{position:absolute;inset:48% 24% auto;width:52%;height:auto;object-fit:contain}
 .cover-sor-juana .cover-bottom{bottom:8%}
+
+.cover-african-farm{background:#1c2520;color:#f1ebdc;border:1px solid #536057}
+.cover-african-farm .cover-meta{top:9%;font-size:5.1cqw;letter-spacing:.09em}
+.cover-african-farm strong{inset:23% 4% auto;text-align:center;font:400 12cqw/1 Georgia,serif;letter-spacing:-.043em;z-index:1}
+.cover-african-farm strong span{font-size:.77em}
+.cover-african-farm img{position:absolute;inset:52% 6% auto;width:88%;height:34%;object-fit:contain}
+.cover-african-farm .cover-bottom{bottom:6%;font-size:4cqw;color:#e3c88a}
