@@ -1,5 +1,11 @@
 # Kit status · 0.5.0
 
+## Sacred texts
+
+The library has 42 editions. Use its Sacred texts shelf to find the complete ecumenical World English Bible Updated, the Qur’an in Uthmani Arabic and Pickthall’s English, and the Dhammapada in Mahāsaṅgīti Pali and Sujato’s English. The Bible includes four accounts of the feeding of the five thousand and an illuminated Genesis leaf. The Qur’an includes a leaf from Herat. The Dhammapada pairs the two readings verse by verse. [Library](https://newreading.app/library/)
+
+These editions mount their reviewed files byte for byte. Their workers and browser records use separate names, and the Bible keeps a verified offline copy during an update. The deployment check rebuilds from the exact published input inventory and compares regenerated pages with their checked-in copies. The Open Boat now runs a browser check for its actual reading and note-saving controls. Other supported readers still run the passage card tests.
+
 ## The Story of an African Farm · December 11, 2026
 
 Schreiner’s complete 1883 novel joins the library as edition 39. Her second-edition preface and the review she answered are available alongside the novel. [Read the novel](https://newreading.app/african-farm/) · [Library entry](https://newreading.app/library/african-farm/) · [Sources, credits, and licenses](../examples/african-farm/docs/SOURCE-RIGHTS.md)

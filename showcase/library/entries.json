@@ -1142,6 +1142,98 @@
         "The Saturday Review, April 1883"
       ],
       "rightsPath": "examples/african-farm/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "bible",
+      "exampleId": "world-english-bible",
+      "title": "The Bible",
+      "author": "World English Bible Updated",
+      "shortAuthor": "World English Bible",
+      "kind": "Scripture",
+      "language": "English",
+      "edition": "The complete ecumenical World English Bible Updated, including the Deuterocanon and the publisher’s preface and glossary. The publisher releases the text into the public domain.",
+      "editionLabel": "World English Bible Updated",
+      "feature": "One meal, four Gospel accounts",
+      "description": "Read the complete World English Bible Updated. Compare the four accounts of the feeding of the five thousand, or open a leaf from a thirteenth-century Bible at the start of Genesis.",
+      "categories": [
+        "ideas",
+        "art"
+      ],
+      "sourceUrls": [
+        "https://ebible.org/bible/details.php?id=engwebu",
+        "https://www.clevelandart.org/art/2008.2.1.a"
+      ],
+      "sourceLabels": [
+        "World English Bible Updated",
+        "Cleveland Museum of Art · Genesis leaf"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "rightsPath": "examples/world-english-bible/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "quran",
+      "exampleId": "quran",
+      "title": "The Qur’an",
+      "author": "English translation by Marmaduke Pickthall",
+      "shortAuthor": "Marmaduke Pickthall",
+      "kind": "Scripture",
+      "language": "Arabic and English",
+      "edition": "All 114 surahs. Exact Tanzil Uthmani Arabic, with Marmaduke Pickthall’s 1930 English translation as transcribed by Wikisource and bayt.",
+      "editionLabel": "Uthmani Arabic · Pickthall 1930",
+      "feature": "Arabic and English, ayah by ayah",
+      "description": "Read the Arabic on its own or beside Pickthall’s English. A manuscript leaf from Herat shows how a single verse runs across the lines of the page.",
+      "categories": [
+        "ideas",
+        "art"
+      ],
+      "sourceUrls": [
+        "https://tanzil.net/docs/text_license",
+        "https://bayt.faith/sources",
+        "https://www.clevelandart.org/art/1924.746.1.b"
+      ],
+      "sourceLabels": [
+        "Tanzil Arabic text",
+        "Pickthall transcription and credits",
+        "Cleveland Museum of Art · Herat leaf"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "rightsPath": "examples/quran/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "dhammapada",
+      "exampleId": "dhammapada",
+      "title": "Dhammapada",
+      "author": "Pali with an English translation by Bhikkhu Sujato",
+      "shortAuthor": "Bhikkhu Sujato",
+      "kind": "Scripture",
+      "language": "Pali and English",
+      "edition": "All 26 chapters in the Mahāsaṅgīti Pali edition and Bhikkhu Sujato’s English translation, with his notes. Both texts are CC0.",
+      "editionLabel": "Mahāsaṅgīti · Sujato",
+      "feature": "423 verses in Pali and English",
+      "description": "The Dhammapada gathers Buddhist verse on attention, conduct and the mind. Read either language or compare the same verse in Pali and English.",
+      "categories": [
+        "words",
+        "ideas"
+      ],
+      "sourceUrls": [
+        "https://suttacentral.net/dhp1-20",
+        "https://suttacentral.net/licensing"
+      ],
+      "sourceLabels": [
+        "SuttaCentral · The Dhammapada",
+        "SuttaCentral · Text licensing"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "rightsPath": "examples/dhammapada/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

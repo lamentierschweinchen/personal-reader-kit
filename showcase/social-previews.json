@@ -480,6 +480,42 @@
       "alt": "The Story of an African Farm by Olive Schreiner. A gold moon hangs over a low hill and a homestead in the Karoo.",
       "bytes": 103216,
       "sha256": "306a5c0ba25e39b615d5b4d88b904388c4fa9d230a02adc571e0c3d6d51a21b4"
+    },
+    "bible": {
+      "id": "bible",
+      "file": "assets/social-bible.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "The Bible",
+      "author": "World English Bible",
+      "feature": "One meal, four Gospel accounts",
+      "alt": "The Bible jacket, with an illuminated Genesis leaf from a thirteenth-century Bible.",
+      "bytes": 51528,
+      "sha256": "16f4ad38df0049feacb4494cb93874bd2032060e535bb90df5ae6d1014e3c13d"
+    },
+    "quran": {
+      "id": "quran",
+      "file": "assets/social-quran.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "The Qur’an",
+      "author": "Marmaduke Pickthall",
+      "feature": "Arabic and English, ayah by ayah",
+      "alt": "The Qur’an jacket, with a manuscript leaf from Herat showing Arabic calligraphy.",
+      "bytes": 57439,
+      "sha256": "32e66b2e3cf15efa928cfd327dfa48405a3ea3060034cb68deb031a6b7250bb0"
+    },
+    "dhammapada": {
+      "id": "dhammapada",
+      "file": "assets/social-dhammapada.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "Dhammapada",
+      "author": "Bhikkhu Sujato",
+      "feature": "423 verses in Pali and English",
+      "alt": "The Dhammapada jacket, with dark and green letterforms on a cream field.",
+      "bytes": 44390,
+      "sha256": "2434aa95002d08eece2f0d35de2f053f64bd654c1c0d1e586c7e72aadd6d17d6"
     }
   }
 }

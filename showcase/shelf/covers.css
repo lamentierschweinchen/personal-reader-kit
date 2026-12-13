@@ -208,3 +208,13 @@
 .mixed-library .cover-african-farm strong span{font-size:.77em}
 .mixed-library .cover-african-farm img{position:absolute;inset:52% 6% auto;width:88%;height:34%;object-fit:contain}
 .mixed-library .cover-african-farm .cover-bottom{bottom:6%;font-size:4cqw;color:#e3c88a}
+.mixed-library .cover-bible,.mixed-library .cover-quran,.mixed-library .cover-dhammapada{background:var(--scripture-paper);color:var(--scripture-ink);text-align:center}
+.mixed-library .cover-bible{--scripture-paper:#382a26;--scripture-ink:#f5ead7}
+.mixed-library .cover-quran{--scripture-paper:#1e4136;--scripture-ink:#f1e7ce}
+.mixed-library .cover-dhammapada{--scripture-paper:#f8f6ef;--scripture-ink:#283733}
+.mixed-library .cover-bible strong,.mixed-library .cover-quran strong,.mixed-library .cover-dhammapada strong{position:absolute;inset:17% 5% auto;font:400 14cqw/1 Fell,Georgia,serif;letter-spacing:-.04em;z-index:1}
+.mixed-library .cover-dhammapada strong{font-size:12cqw}
+.mixed-library .cover-bible img,.mixed-library .cover-quran img,.mixed-library .cover-dhammapada img{position:absolute;inset:34% 14% 12%;width:72%;height:54%;object-fit:contain;filter:none;opacity:1}
+.mixed-library .cover-dhammapada img{inset:37% 21% 15%;width:58%;height:48%}
+.mixed-library .cover-bible .cover-meta,.mixed-library .cover-quran .cover-meta,.mixed-library .cover-dhammapada .cover-meta{position:absolute;inset:9% 5% auto;font:400 4.5cqw/1.1 Martian,monospace;letter-spacing:.09em}
+.mixed-library .cover-bible .cover-bottom,.mixed-library .cover-quran .cover-bottom,.mixed-library .cover-dhammapada .cover-bottom{position:absolute;inset:auto 4% 5%;font:400 4cqw/1.1 Martian,monospace;letter-spacing:.07em}

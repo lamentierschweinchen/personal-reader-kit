@@ -4,8 +4,8 @@ import {createHash} from 'node:crypto';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root = fileURLToPath(new URL('../',import.meta.url));
-const editionPattern=/^(?:examples\/[a-z0-9-]+\/editions?\/[a-zA-Z0-9_.-]+\.(?:json|png|jpg|jpeg|webp)|examples\/learning-to-see\/docs\/EDITION-INVENTORY\.json)$/;
-const fontPattern=/^(?:(?:site|examples\/(?:at-table|inward-life|music-and-feeling|learning-to-see|beside-the-bed|fall-of-the-house-of-usher|book-of-tea|the-yellow-wall-paper)\/site)\/[a-z0-9-]+\.woff2|examples\/sor-juana\/site\/piazzolla-(?:normal|italic)\.woff2|examples\/goblin-market\/site\/newsreader-(?:normal|italic)\.woff2|examples\/war-and-peace\/site\/Literata-(?:Roman|Italic)\.ttf)$/;
+const editionPattern=/^(?:examples\/[a-z0-9-]+\/editions?\/[a-zA-Z0-9_.-]+\.(?:json|png|jpg|jpeg|webp)|examples\/learning-to-see\/docs\/EDITION-INVENTORY\.json|examples\/world-english-bible\/edition\/data\/[0-9]{3}-[A-Z0-9]+\.json|examples\/quran\/edition\/quran-data\.xml)$/;
+const fontPattern=/^(?:(?:site|examples\/(?:at-table|inward-life|music-and-feeling|learning-to-see|beside-the-bed|fall-of-the-house-of-usher|book-of-tea|the-yellow-wall-paper)\/site)\/[a-z0-9-]+\.woff2|examples\/sor-juana\/site\/piazzolla-(?:normal|italic)\.woff2|examples\/goblin-market\/site\/newsreader-(?:normal|italic)\.woff2|examples\/war-and-peace\/site\/Literata-(?:Roman|Italic)\.ttf|examples\/quran\/site\/AmiriQuran-Regular\.ttf)$/;
 const iconPattern=/^(?:site|examples\/[a-z0-9-]+\/site)\/(?:apple-touch-icon|icon-(?:192|512))\.png$/;
 export function inspectFile(name,bytes,allowed,reviewedEditions=[],reviewedSiteAssets=[],reviewedFonts=[],reviewedIcons=[]) {
   const problems=[];

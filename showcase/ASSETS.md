@@ -173,3 +173,5 @@ The Woolf share image renders the edition’s original navy window jacket at 120
 `assets/social-sor-juana.jpg` uses original jacket lettering and an emblem of two overlapping letters. [Artwork and source credits](../examples/sor-juana/docs/SOURCE-RIGHTS.md).
 
 `assets/social-african-farm.jpg` uses the edition’s original moonlit Karoo drawing and jacket lettering. [Artwork and source credits](../examples/african-farm/docs/SOURCE-RIGHTS.md).
+
+The reviewed scripture jackets and their `assets/social-bible.jpg`, `assets/social-quran.jpg`, and `assets/social-dhammapada.jpg` cards use the credited Genesis and Herat leaves and the original Dhammapada letterforms. [Genesis folio](https://www.clevelandart.org/art/2008.2.1.a) · [Herat folio](https://www.clevelandart.org/art/1924.746.1.b) · [Dhammapada source and artwork credits](../examples/dhammapada/docs/SOURCE-RIGHTS.md)

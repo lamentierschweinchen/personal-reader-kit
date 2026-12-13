@@ -1,5 +1,8 @@
 // Cover compositions around the exact reviewed reader artwork.
 export const cover=(b,mini=false)=>`<div class="cover cover-${b.id}${mini?' mini':''}" aria-hidden="true">${{
+ 'bible':'<span class="cover-meta">WORLD ENGLISH BIBLE</span><strong>The Bible</strong><img src="/bible/folio.jpg" alt=""><span class="cover-bottom">UPDATED ECUMENICAL EDITION</span>',
+ 'quran':'<span class="cover-meta">ARABIC · ENGLISH</span><strong>The Qur’an</strong><img src="/quran/herat.jpg" alt=""><span class="cover-bottom">UTHMANI TEXT · PICKTHALL</span>',
+ 'dhammapada':'<span class="cover-meta">PALI · ENGLISH</span><strong>Dhammapada</strong><img src="/dhammapada/icon.svg" alt=""><span class="cover-bottom">TWENTY-SIX CHAPTERS</span>',
  'darwin-wallace':'<span class="cover-meta">LINNEAN JOURNAL</span><strong>Darwin &amp;<br><em>Wallace</em></strong><img src="/darwin-wallace/icon.svg" alt=""><span class="cover-bottom">ZOOLOGY · 1858</span>',
  'african-farm':'<span class="cover-meta">OLIVE SCHREINER</span><strong><span>The Story of an</span><br>African Farm</strong><img src="/african-farm/farm-night.svg" alt=""><span class="cover-bottom">1883</span>',
  'sor-juana':'<span class="cover-meta">DOS CARTAS</span><strong>Sor Juana<br><em>y sor Filotea</em></strong><img src="/sor-juana/icon.svg" alt=""><span class="cover-bottom">1690–1691</span>',

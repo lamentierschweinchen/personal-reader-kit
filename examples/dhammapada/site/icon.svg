@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Dhammapada">
+  <rect width="512" height="512" fill="#f8f6ef"/>
+  <!-- Two original letterforms, echoing the cover's upright dark and italic green. -->
+  <g fill="#283733">
+    <path fill-rule="evenodd" d="M223 68h-80v15l22 4v68c-14-10-29-15-47-15-50 0-84 37-84 94 0 58 31 94 79 94 22 0 39-8 52-24v18h80v-15l-22-4V68zm-58 110v96c-8 17-21 25-35 25-24 0-37-23-37-65 0-41 13-65 37-65 14 0 26 3 35 9z"/>
+    <path d="M143 68h100v15h-100zM146 307h99v15h-99z"/>
+  </g>
+  <g fill="#718a76" transform="translate(218 103) skewX(-8)">
+    <path fill-rule="evenodd" d="M64 89h79v20c14-17 30-25 51-25 47 0 76 35 76 90 0 57-34 95-84 95-17 0-31-4-43-13v72l25 5v15H64v-15l21-5V110l-21-5V89zm79 49v91c9 8 20 12 33 12 24 0 37-23 37-65 0-40-12-62-35-62-15 0-27 8-35 24z"/>
+    <path d="M62 333h110v15H62z"/>
+  </g>
+</svg>

@@ -71,11 +71,12 @@ test('optional public readers have distinct icons and retain standalone IDs; cat
   const id=entry.id==='odyssey'?'/odyssey-reader':entry.id==='beside-the-bed'?'/beside-the-bed':entry.id==='fall-of-the-house-of-usher'?'/usher-reader':entry.id==='a-room-of-ones-own'?'/woolf-room':'/';
   const site=path.join(root,entry.directory,'site');
   let result;
-  if(['dubliners-v1','flatland-v1','sor-juana-v1','african-farm-v1'].includes(entry.runtime)){
+  if(['dubliners-v1','flatland-v1','sor-juana-v1','african-farm-v1','route-native-v1'].includes(entry.runtime)){
    const mount=await mkdtemp(path.join(tmpdir(),'mounted-icon-test-'));
    try{
-    await cp(site,path.join(mount,entry.id),{recursive:true});
-    result=await checkHomeScreen(mount,{base:'/'+entry.id+'/'});
+    const base=entry.runtime==='route-native-v1'?new URL(entry.url).pathname:'/'+entry.id+'/';
+    await cp(site,path.join(mount,base),{recursive:true});
+    result=await checkHomeScreen(mount,{base});
    }finally{await rm(mount,{recursive:true,force:true});}
   }else result=await checkHomeScreen(site,{id});
   assert.ok(!identities.has(result.apple.sha256),'Public readers share a generic home-screen icon');identities.add(result.apple.sha256);

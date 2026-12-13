@@ -94,7 +94,7 @@ try{
     // Native macOS WebKit Tab skips buttons; Option-Tab traversal is checked separately.
     // Native selection keeps a visible keyboard baseline without a large focus box.
     await page.locator('[data-filter="game"]').focus();await page.keyboard.press('Tab');
-    const nextFilterTarget=await page.evaluate(()=>document.activeElement.dataset.filter||document.activeElement.id);assert.ok(engine==='webkit'?['stage','sort'].includes(nextFilterTarget):nextFilterTarget==='stage','Native filter navigation');await page.locator('[data-filter=outdoors]').focus();await page.keyboard.press('Tab');assert.equal(await page.locator('#sort').evaluate(e=>document.activeElement===e),true);
+    const nextFilterTarget=await page.evaluate(()=>document.activeElement.dataset.filter||document.activeElement.id);assert.ok(engine==='webkit'?['stage','sort'].includes(nextFilterTarget):nextFilterTarget==='stage','Native filter navigation');await page.locator('[data-filter=sacred]').focus();await page.keyboard.press('Tab');assert.equal(await page.locator('#sort').evaluate(e=>document.activeElement===e),true);
     const focus=await page.locator('#sort').evaluate(e=>({outline:getComputedStyle(e).outlineStyle,line:getComputedStyle(e.parentElement).borderBottomColor,width:getComputedStyle(e.parentElement).borderBottomWidth}));
     assert.equal(focus.outline,'none');assert.equal(focus.line,'rgb(173, 53, 37)');assert.equal(focus.width,'2px');
     await page.keyboard.press('ArrowDown');await page.keyboard.press('Enter');await page.locator('#sort').selectOption('shelf');

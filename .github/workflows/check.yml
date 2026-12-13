@@ -102,6 +102,10 @@ jobs:
         if: hashFiles('showcase/check-darwin-wallace.mjs') != ''
       - run: node showcase/check-sor-juana.mjs
         if: hashFiles('showcase/check-sor-juana.mjs') != ''
+      - run: node showcase/test-direct-scan.mjs
+        if: hashFiles('showcase/build.mjs') != ''
+      - run: node showcase/check-scripture.mjs --skip-build
+        if: hashFiles('showcase/static-readers.mjs') != ''
       - run: node showcase/check-african-farm.mjs
         if: hashFiles('showcase/check-african-farm.mjs') != ''
       - run: node showcase/check-oct26-readers.mjs --skip-build

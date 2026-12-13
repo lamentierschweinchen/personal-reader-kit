@@ -8,14 +8,16 @@ import {injectAnalytics,appendAnalyticsLoader} from './analytics.mjs';
 import {injectSocialMetadata,socialMetadata} from './social.mjs';
 import {createContinuationProfile,injectContinuation,adaptContinuationApp} from './continuation.mjs';
 
+import {mountRouteNative,routeNativeReaders} from './static-readers.mjs';
+
 const root=fileURLToPath(new URL('../',import.meta.url));
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
-export const readerPaths=Object.freeze({'pride-and-prejudice':'austen','alice-in-wonderland':'alice',walden:'walden','schopenhauer-hegel':'two-halls',odyssey:'odyssey',dracula:'dracula','at-table':'at-table','inward-life':'inward-life','beside-the-bed':'beside-the-bed','learning-to-see':'learning-to-see','music-and-feeling':'music-and-feeling','nietzsche-in-company':'nietzsche','mountains-and-heights':'mountains','war-and-peace':'war-and-peace','douglass-narrative':'douglass','fall-of-the-house-of-usher':'poe','ballads-and-a-play':'ballads','kingdom-for-a-stage':'shakespeare','pictures-after-dark':'pictures-after-dark','caesar-and-the-emperors':'rome',antigone:'antigone','a-dolls-house':'a-dolls-house','book-of-tea':'book-of-tea','writers-at-work':'writers','the-awakening':'awakening','little-clay-cart':'clay-cart',beowulf:'beowulf','dickinson-poems-1890':'dickinson',bartleby:'bartleby','the-yellow-wall-paper':'yellow-wall-paper','the-open-boat':'open-boat','a-room-of-ones-own':'woolf','goblin-market':'goblin-market',dubliners:'dubliners',flatland:'flatland','ancient-mariner':'ancient-mariner','darwin-wallace':'darwin-wallace','sor-juana':'sor-juana','african-farm':'african-farm'});
+export const readerPaths=Object.freeze({'pride-and-prejudice':'austen','alice-in-wonderland':'alice',walden:'walden','schopenhauer-hegel':'two-halls',odyssey:'odyssey',dracula:'dracula','at-table':'at-table','inward-life':'inward-life','beside-the-bed':'beside-the-bed','learning-to-see':'learning-to-see','music-and-feeling':'music-and-feeling','nietzsche-in-company':'nietzsche','mountains-and-heights':'mountains','war-and-peace':'war-and-peace','douglass-narrative':'douglass','fall-of-the-house-of-usher':'poe','ballads-and-a-play':'ballads','kingdom-for-a-stage':'shakespeare','pictures-after-dark':'pictures-after-dark','caesar-and-the-emperors':'rome',antigone:'antigone','a-dolls-house':'a-dolls-house','book-of-tea':'book-of-tea','writers-at-work':'writers','the-awakening':'awakening','little-clay-cart':'clay-cart',beowulf:'beowulf','dickinson-poems-1890':'dickinson',bartleby:'bartleby','the-yellow-wall-paper':'yellow-wall-paper','the-open-boat':'open-boat','a-room-of-ones-own':'woolf','goblin-market':'goblin-market',dubliners:'dubliners',flatland:'flatland','ancient-mariner':'ancient-mariner','darwin-wallace':'darwin-wallace','sor-juana':'sor-juana','african-farm':'african-farm',...routeNativeReaders});
 // Capabilities are explicit. A missing standard file must never silently select
 // another runtime, nor admit an unreviewed application through a generic fallback.
 export function readerRuntime(entry){
   const runtime=entry.runtime??'reader-kit-v1';
-  assert.ok(['reader-kit-v1','writing-workroom-v1','goblin-market-v1','dubliners-v1','flatland-v1','ancient-mariner-v1','darwin-wallace-v1','sor-juana-v1','african-farm-v1'].includes(runtime),'Unknown reader runtime: '+runtime);
+  assert.ok(['reader-kit-v1','writing-workroom-v1','goblin-market-v1','dubliners-v1','flatland-v1','ancient-mariner-v1','darwin-wallace-v1','sor-juana-v1','african-farm-v1','route-native-v1'].includes(runtime),'Unknown reader runtime: '+runtime);
   assert.ok(Object.hasOwn(readerPaths,entry.id),'Unknown reviewed reader: '+entry.id);
   assert.equal(runtime==='writing-workroom-v1',entry.id==='writers-at-work','The writing runtime is admitted only for its exact reviewed example');
   assert.equal(runtime==='goblin-market-v1',entry.id==='goblin-market','The illustrated poem runtime is admitted only for its exact reviewed example');
@@ -25,6 +27,7 @@ export function readerRuntime(entry){
   assert.equal(runtime==='darwin-wallace-v1',entry.id==='darwin-wallace','The journal runtime is admitted only for its exact reviewed example');
   assert.equal(runtime==='sor-juana-v1',entry.id==='sor-juana','The bilingual correspondence runtime is admitted only for its exact reviewed example');
   assert.equal(runtime==='african-farm-v1',entry.id==='african-farm','The African Farm runtime is admitted only for its exact reviewed example');
+  assert.equal(runtime==='route-native-v1',Object.hasOwn(routeNativeReaders,entry.id),'The exact route-native runtime is admitted only for its three reviewed examples');
   return runtime;
 }
 function replace(text,from,to,count=1){
@@ -81,11 +84,15 @@ export async function buildReaders(output){
     assert.equal(entry.directory,'examples/'+entry.id);
     const runtime=readerRuntime(entry);
     const slug=readerPaths[entry.id],base='/'+slug+'/',source=path.join(root,entry.directory),destination=path.join(output,slug);
+    await mkdir(destination,{recursive:false});
+    if(runtime==='route-native-v1'){
+      receipt.push(await mountRouteNative(entry,source,destination,base));
+      continue;
+    }
     const builder=await import(pathToFileURL(path.join(source,'scripts/build.mjs'))),built=await builder.build();
     assert.deepEqual([...built.files].sort(),entry.reviewedBuild.map(a=>a.path).sort(),'Reviewed output list changed: '+entry.id);
     const list=async(dir,prefix='')=>(await Promise.all((await readdir(dir,{withFileTypes:true})).map(async e=>e.isDirectory()?list(path.join(dir,e.name),prefix+e.name+'/'):[prefix+e.name]))).flat();
     assert.deepEqual((await list(path.join(source,'dist'))).sort(),entry.reviewedBuild.map(a=>a.path).sort());
-    await mkdir(destination,{recursive:true});
     if(runtime==='writing-workroom-v1'){
       receipt.push(await mountWritingReader(entry,source,destination,base));
       continue;

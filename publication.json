@@ -2298,7 +2298,159 @@
     "examples/african-farm/site/text.mjs",
     "examples/african-farm/vercel.json",
     "showcase/assets/social-african-farm.jpg",
-    "showcase/check-african-farm.mjs"
+    "showcase/check-african-farm.mjs",
+    "examples/world-english-bible/site/apple-touch-icon.png",
+    "examples/world-english-bible/site/bible.css",
+    "examples/world-english-bible/site/bible.mjs",
+    "examples/world-english-bible/edition/catalog.json",
+    "examples/world-english-bible/edition/data/000-FRT.json",
+    "examples/world-english-bible/edition/data/002-GEN.json",
+    "examples/world-english-bible/edition/data/003-EXO.json",
+    "examples/world-english-bible/edition/data/004-LEV.json",
+    "examples/world-english-bible/edition/data/005-NUM.json",
+    "examples/world-english-bible/edition/data/006-DEU.json",
+    "examples/world-english-bible/edition/data/007-JOS.json",
+    "examples/world-english-bible/edition/data/008-JDG.json",
+    "examples/world-english-bible/edition/data/009-RUT.json",
+    "examples/world-english-bible/edition/data/010-1SA.json",
+    "examples/world-english-bible/edition/data/011-2SA.json",
+    "examples/world-english-bible/edition/data/012-1KI.json",
+    "examples/world-english-bible/edition/data/013-2KI.json",
+    "examples/world-english-bible/edition/data/014-1CH.json",
+    "examples/world-english-bible/edition/data/015-2CH.json",
+    "examples/world-english-bible/edition/data/016-EZR.json",
+    "examples/world-english-bible/edition/data/017-NEH.json",
+    "examples/world-english-bible/edition/data/018-EST.json",
+    "examples/world-english-bible/edition/data/019-JOB.json",
+    "examples/world-english-bible/edition/data/020-PSA.json",
+    "examples/world-english-bible/edition/data/021-PRO.json",
+    "examples/world-english-bible/edition/data/022-ECC.json",
+    "examples/world-english-bible/edition/data/023-SNG.json",
+    "examples/world-english-bible/edition/data/024-ISA.json",
+    "examples/world-english-bible/edition/data/025-JER.json",
+    "examples/world-english-bible/edition/data/026-LAM.json",
+    "examples/world-english-bible/edition/data/027-EZK.json",
+    "examples/world-english-bible/edition/data/028-DAN.json",
+    "examples/world-english-bible/edition/data/029-HOS.json",
+    "examples/world-english-bible/edition/data/030-JOL.json",
+    "examples/world-english-bible/edition/data/031-AMO.json",
+    "examples/world-english-bible/edition/data/032-OBA.json",
+    "examples/world-english-bible/edition/data/033-JON.json",
+    "examples/world-english-bible/edition/data/034-MIC.json",
+    "examples/world-english-bible/edition/data/035-NAM.json",
+    "examples/world-english-bible/edition/data/036-HAB.json",
+    "examples/world-english-bible/edition/data/037-ZEP.json",
+    "examples/world-english-bible/edition/data/038-HAG.json",
+    "examples/world-english-bible/edition/data/039-ZEC.json",
+    "examples/world-english-bible/edition/data/040-MAL.json",
+    "examples/world-english-bible/edition/data/041-TOB.json",
+    "examples/world-english-bible/edition/data/042-JDT.json",
+    "examples/world-english-bible/edition/data/043-ESG.json",
+    "examples/world-english-bible/edition/data/045-WIS.json",
+    "examples/world-english-bible/edition/data/046-SIR.json",
+    "examples/world-english-bible/edition/data/047-BAR.json",
+    "examples/world-english-bible/edition/data/052-1MA.json",
+    "examples/world-english-bible/edition/data/053-2MA.json",
+    "examples/world-english-bible/edition/data/054-1ES.json",
+    "examples/world-english-bible/edition/data/055-MAN.json",
+    "examples/world-english-bible/edition/data/056-PS2.json",
+    "examples/world-english-bible/edition/data/057-3MA.json",
+    "examples/world-english-bible/edition/data/058-2ES.json",
+    "examples/world-english-bible/edition/data/059-4MA.json",
+    "examples/world-english-bible/edition/data/066-DAG.json",
+    "examples/world-english-bible/edition/data/070-MAT.json",
+    "examples/world-english-bible/edition/data/071-MRK.json",
+    "examples/world-english-bible/edition/data/072-LUK.json",
+    "examples/world-english-bible/edition/data/073-JHN.json",
+    "examples/world-english-bible/edition/data/074-ACT.json",
+    "examples/world-english-bible/edition/data/075-ROM.json",
+    "examples/world-english-bible/edition/data/076-1CO.json",
+    "examples/world-english-bible/edition/data/077-2CO.json",
+    "examples/world-english-bible/edition/data/078-GAL.json",
+    "examples/world-english-bible/edition/data/079-EPH.json",
+    "examples/world-english-bible/edition/data/080-PHP.json",
+    "examples/world-english-bible/edition/data/081-COL.json",
+    "examples/world-english-bible/edition/data/082-1TH.json",
+    "examples/world-english-bible/edition/data/083-2TH.json",
+    "examples/world-english-bible/edition/data/084-1TI.json",
+    "examples/world-english-bible/edition/data/085-2TI.json",
+    "examples/world-english-bible/edition/data/086-TIT.json",
+    "examples/world-english-bible/edition/data/087-PHM.json",
+    "examples/world-english-bible/edition/data/088-HEB.json",
+    "examples/world-english-bible/edition/data/089-JAS.json",
+    "examples/world-english-bible/edition/data/090-1PE.json",
+    "examples/world-english-bible/edition/data/091-2PE.json",
+    "examples/world-english-bible/edition/data/092-1JN.json",
+    "examples/world-english-bible/edition/data/093-2JN.json",
+    "examples/world-english-bible/edition/data/094-3JN.json",
+    "examples/world-english-bible/edition/data/095-JUD.json",
+    "examples/world-english-bible/edition/data/096-REV.json",
+    "examples/world-english-bible/edition/data/106-GLO.json",
+    "examples/world-english-bible/edition/folio-print.jpg",
+    "examples/world-english-bible/edition/folio.jpg",
+    "examples/world-english-bible/site/icon-192.png",
+    "examples/world-english-bible/site/icon-512.png",
+    "examples/world-english-bible/site/icon.svg",
+    "examples/world-english-bible/site/index.html",
+    "examples/world-english-bible/site/manifest.webmanifest",
+    "examples/world-english-bible/site/note-store.mjs",
+    "examples/world-english-bible/site/notes.mjs",
+    "examples/world-english-bible/site/offline-manifest.json",
+    "examples/world-english-bible/site/offline.mjs",
+    "examples/world-english-bible/edition/publisher-notice.json",
+    "examples/world-english-bible/site/sw.js",
+    "examples/world-english-bible/site/usfm.mjs",
+    "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+    "showcase/assets/social-bible.jpg",
+    "examples/quran/site/AmiriQuran-OFL.txt",
+    "examples/quran/site/AmiriQuran-Regular.ttf",
+    "examples/quran/site/app.mjs",
+    "examples/quran/site/apple-touch-icon.png",
+    "examples/quran/site/bundle.mjs",
+    "examples/quran/site/core.mjs",
+    "examples/quran/site/db.mjs",
+    "examples/quran/edition/herat.jpg",
+    "examples/quran/site/icon-192.png",
+    "examples/quran/site/icon-512.png",
+    "examples/quran/site/icon.svg",
+    "examples/quran/site/index.html",
+    "examples/quran/edition/library.json",
+    "examples/quran/site/library.mjs",
+    "examples/quran/site/manifest.webmanifest",
+    "examples/quran/edition/quran-data.xml",
+    "examples/quran/site/share-card.css",
+    "examples/quran/site/share-card.mjs",
+    "examples/quran/site/share.mjs",
+    "examples/quran/site/style.css",
+    "examples/quran/site/sw.js",
+    "examples/quran/site/text.mjs",
+    "examples/quran/docs/SOURCE-RIGHTS.md",
+    "showcase/assets/social-quran.jpg",
+    "examples/dhammapada/site/app.mjs",
+    "examples/dhammapada/site/apple-touch-icon.png",
+    "examples/dhammapada/site/bundle.mjs",
+    "examples/dhammapada/site/core.mjs",
+    "examples/dhammapada/site/db.mjs",
+    "examples/dhammapada/edition/dhammapada-alignment.json",
+    "examples/dhammapada/edition/dhammapada-data.json",
+    "examples/dhammapada/site/icon-192.png",
+    "examples/dhammapada/site/icon-512.png",
+    "examples/dhammapada/site/icon.svg",
+    "examples/dhammapada/site/index.html",
+    "examples/dhammapada/edition/library.json",
+    "examples/dhammapada/site/library.mjs",
+    "examples/dhammapada/site/manifest.webmanifest",
+    "examples/dhammapada/site/share-card.css",
+    "examples/dhammapada/site/share-card.mjs",
+    "examples/dhammapada/site/share.mjs",
+    "examples/dhammapada/site/style.css",
+    "examples/dhammapada/site/sw.js",
+    "examples/dhammapada/site/text.mjs",
+    "examples/dhammapada/docs/SOURCE-RIGHTS.md",
+    "showcase/assets/social-dhammapada.jpg",
+    "showcase/static-readers.mjs",
+    "showcase/check-scripture.mjs",
+    "tests/showcase-build-safety.test.mjs"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -5339,6 +5491,564 @@
       "sha256": "d823457d9efebbc34b339d9b65b6ce8c68473c11eeb5425b791cc50c8d3fa6e7",
       "provenance": "examples/african-farm/docs/SOURCE-RIGHTS.md",
       "reason": "Owner-approved complete 1883 English novel, with a credited CC BY 4.0 transcription adaptation and two separately keyed historical supplements."
+    },
+    {
+      "path": "examples/world-english-bible/edition/catalog.json",
+      "sha256": "7dd04ed4a6406dda20073ad2283832120ac660fb07e2cd4def77f441c59fd359",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/000-FRT.json",
+      "sha256": "22b0140065398953b9dd2e9b23195a6ee73fea523aca4651981b4ccf91682e5e",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/002-GEN.json",
+      "sha256": "1e3ac2bc8a686c348555e7c9f61c7ae73de2cf4e1770eb1e617dfa80dbf09d7f",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/003-EXO.json",
+      "sha256": "e34a138ad21851fd57396f48e99718f6ab7d0a66a4dfc5533cb3546dd1d27c50",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/004-LEV.json",
+      "sha256": "4b1457f7fd6eddf1fd39bd69c30c45c903bdcb6b3e60bb3400228d24eb2206f1",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/005-NUM.json",
+      "sha256": "3c32f40af91d41ac1b6da3edfaa7de7514b1a6cfeddbae87bd1dbf631a79927f",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/006-DEU.json",
+      "sha256": "e6aac0c8dea797e64959c1a0f99f8e341fbfda6234546caf007e23740b7878c5",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/007-JOS.json",
+      "sha256": "6fde825d70227a07586c6f2e89c92eb74f89ee2c0557f2ffc5960c74608d70a8",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/008-JDG.json",
+      "sha256": "3a455aa891e509a5041bbc703532b4d47c8e29b22bb9361eec3e22734ee8c493",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/009-RUT.json",
+      "sha256": "505872bb3408a655d43e67e8da4814d7a027f2673d512436113e4339dc8fcc84",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/010-1SA.json",
+      "sha256": "55112e27eef82afe25cbf9cd5888fd3633d6f8830dcff0c9177e8328b6904bab",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/011-2SA.json",
+      "sha256": "685d9fcbd435e2f4b549bd5d4e97ac92da45d32e2a978d31d7d04b7e8e8458e3",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/012-1KI.json",
+      "sha256": "3e29b72cd2ed6da4ebec4fb6e4bf2d32c2f1830afa5215f186886e575b19dde3",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/013-2KI.json",
+      "sha256": "40a77a3e59e70dd9a1386eded1b82e3ffa6bbb58ab51612b09c6d5536cbb22a5",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/014-1CH.json",
+      "sha256": "5dfe7022b87d63caf6555848418d3b0d84ff173a6aa804537f9b99155724b1fd",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/015-2CH.json",
+      "sha256": "92613adbc4e3ab954aee1272cb890a0c9a1b0788ed3159ce45f2591c3866296e",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/016-EZR.json",
+      "sha256": "ecb2eef1a7e28afef5694d807a8b842abcd7828aee52f65d6896fe65bf146e48",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/017-NEH.json",
+      "sha256": "2a0052acf5e6b7c52b88fe212f924a5408c5fb5b8fea5b30dca26f6789135471",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/018-EST.json",
+      "sha256": "b633c6dd28d5f85e1530ef78aa5ee7fa0e7d7e044c4762a853a33d381460158a",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/019-JOB.json",
+      "sha256": "4fafcebae9bb637e5e68fd734d5cf469ec19ce8dad91ba1fdcd3a1629f7d7b02",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/020-PSA.json",
+      "sha256": "7dc6bcd77d2452e3c9383dc0bd19c69e0547ea8e6d507213e3ee159fedcf10f9",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/021-PRO.json",
+      "sha256": "1cb8f9c57f23e6fb5c06fdc69ff64480649c0cdb5f9442437fd52b64081335c6",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/022-ECC.json",
+      "sha256": "c6fcd183f6528e832980e6b810048e4ed7d4fce3281379315d6f597f6a88eaa3",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/023-SNG.json",
+      "sha256": "8efdb0b9ef02148177db800ae5e17cb662830a7ba0b7d4f0c3c5ddfc6a8c4004",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/024-ISA.json",
+      "sha256": "c1da785b64ead309ddf495508682676522e3de1a9923fa645309f19d9fa5af7f",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/025-JER.json",
+      "sha256": "e3715557e37adcf5719840abcfbf1927d272b68eff954f54477a284f6d5a177a",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/026-LAM.json",
+      "sha256": "5fd2aec92d6dbfb3324e12a74f550d99eaa77b5ffdbe2a729665a27c7f607712",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/027-EZK.json",
+      "sha256": "9ec0fbc795c60f0b71ce1c61f3afcea1a7521e2933657ed97f1ffb021c1ccb54",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/028-DAN.json",
+      "sha256": "b9f7798db2cca8abc96a86f9104ca05310a8fc8dfc97a0b7cd017ad3cacfe82f",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/029-HOS.json",
+      "sha256": "f2af2ce0e3e26cc4396bcd03cf4ca3a4abc04efc85c2bf40691a8f5562d7d1c2",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/030-JOL.json",
+      "sha256": "c827eada9e397bf06842e94d34a8e6f069d155a443f0f2b503b7905dbdb2dba9",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/031-AMO.json",
+      "sha256": "31c38be2639ba2ff76d90c83b66cf0a279da3596848ea5bebf9d769104524a18",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/032-OBA.json",
+      "sha256": "5b79aeb03e9bb2cbc7dc6726786a3902e7a3b4af5bb2342dc33ba3b9d4c72fa3",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/033-JON.json",
+      "sha256": "e85115a59b583118e5890ee536e4a247fac503324b467f73cff7a678d922f5b3",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/034-MIC.json",
+      "sha256": "591e7dde011f48ce5ec1466ab3214e7c07af35d3ee9f00549c61d922f1869ea5",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/035-NAM.json",
+      "sha256": "71ee3c388ae223179b4b50197d7e885db6f290997b6038033915d6083dbd2fe5",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/036-HAB.json",
+      "sha256": "24c24abf24b99b728ffa40f5ba18194f83160e7f5f284300dd2562355698f5dc",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/037-ZEP.json",
+      "sha256": "4e21b3a0a4b27e460dccac563e8c0ae8dcb6f5c17f84437ff5004d571621843a",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/038-HAG.json",
+      "sha256": "cd362844a56092075ad938bf89dc77914396cc2766a57705ffa85bab5122140d",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/039-ZEC.json",
+      "sha256": "d3144ee99eb4732a53fdc41091831166bcdee72c64e423d0882464be431d2886",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/040-MAL.json",
+      "sha256": "69e50b54f25e7bbb946c9a9726eabc8dfd4f164677056339f9772590479991d2",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/041-TOB.json",
+      "sha256": "e9a14296c0dcf63adc83b361e8e854674630b2fce803ed81addc216cd7770bca",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/042-JDT.json",
+      "sha256": "a97bd68aab87327027c631a8eed1372eee13defb0eb1d25e1859920eb1b30296",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/043-ESG.json",
+      "sha256": "29b8c7d8c62a8a6c1544d24d4f9062272dcb13930cf5759569b2b239a3cefce2",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/045-WIS.json",
+      "sha256": "8ab8ab28f82a545b2b52cb5264b2e7a344f28abd3121e8e3715a1c54ce4814af",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/046-SIR.json",
+      "sha256": "ff69bbf70d2584ca8e1becb1e06468d6899668487a6e229c9c3cc671e75ec7e6",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/047-BAR.json",
+      "sha256": "5ca646f1ad850a5b4a90789000ae01bcec67952bd06a290440e087d7ee81353a",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/052-1MA.json",
+      "sha256": "c8b05c8319b575a80555885c0b4982bcf531f264c5ea08f6d3e1ca357b56d9b8",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/053-2MA.json",
+      "sha256": "5c348a59030495752ac1b73b63c387e968f001949e60903af03feaf1725ca600",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/054-1ES.json",
+      "sha256": "a5b8308e8b98a87ab49435e844981e8f0ca8a290bb5343b351afb374fc96774d",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/055-MAN.json",
+      "sha256": "8b461a1b0d4cde87651bf6af1445035ececb1d8f19e23d0324cd7648d117f155",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/056-PS2.json",
+      "sha256": "ea7809982c6baad8d01de5ac35480f0e76a98a92b398e41ef3d424950071c7cc",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/057-3MA.json",
+      "sha256": "6990e918e6605bdcd0b4699d033d63fc2deaa8b9e82350415142927a80edf2b9",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/058-2ES.json",
+      "sha256": "0d5189abdba4016d066ff2ad1345a2b564453f99cfe3452af7c3b2622a46677d",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/059-4MA.json",
+      "sha256": "a0de74e264bbd8bf605052662504baf3c3c8c2e18322ced01e29b221234a3b78",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/066-DAG.json",
+      "sha256": "d6cc204661d79c51bd1b25c6f0faa38716da318c509bd74e72d2f09d75bd05c6",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/070-MAT.json",
+      "sha256": "da12dcffa4c4c6a01ea4987d156351645a905cd141e74474acfb630d38415729",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/071-MRK.json",
+      "sha256": "2b926b530c156983d81402efbdd99024c2ee181b1b0d0d756e8ab8aa23b4697d",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/072-LUK.json",
+      "sha256": "103d0dfdc9478899f90c3023b5f9cd245c0194e2e66171fa88d9ffae5c960bc9",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/073-JHN.json",
+      "sha256": "64164b42d7091c21e4397e2506544ab629b7d562a72c7043262b37b59cd90d31",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/074-ACT.json",
+      "sha256": "237bc26ebac0d677a34d6e7624f4ca24e4955822211a95516e26479e58a5a298",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/075-ROM.json",
+      "sha256": "a181d2592f0cba19af88289e075082cdf3c941e28adad66d1ae5c32ecb4816fe",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/076-1CO.json",
+      "sha256": "93536eb0091d4e383ab26c60cd580bb387795cd8501206414ac6dc4aed342c6d",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/077-2CO.json",
+      "sha256": "7baf521efc1bba68cfa1f0f0ca3458ec0a79f3c932e3d3e60309dadfdf2c2cb5",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/078-GAL.json",
+      "sha256": "3c52f5fa439cd851fbd39c74a157206db0eabb6bd5656f7c51a45b051643b076",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/079-EPH.json",
+      "sha256": "91e9467aa57c2914c6108ae9f0273f618ac74fab9b200e03bf170b2b5cd4f076",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/080-PHP.json",
+      "sha256": "fa31debe2a874dd115ee1fa5e5cb65ed1cb0767f2d89a01b9366a6aae6daaa55",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/081-COL.json",
+      "sha256": "d72fc10863c61badac0a1f77060dca5643b04735d866a9ff522737b8332fb90d",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/082-1TH.json",
+      "sha256": "072a94007e35c5da2416228aba29e56cf4974e45c3e58f0997cb7d587371f414",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/083-2TH.json",
+      "sha256": "91e5095cb94d3d967a42db1786be6676ae1628a5594ed2130ee9fd8e03a9a099",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/084-1TI.json",
+      "sha256": "b4ce814a91d04fbd9823d1a82a9f7f4c68c8964224bf6d140f790b6705770cc3",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/085-2TI.json",
+      "sha256": "dc9af4345ac1a2167483aa34c5b4785cd65d2c5733c1ceaebedbd61fbac45d97",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/086-TIT.json",
+      "sha256": "527618ead982472c68df1a9d90bfa8e2f0cd2cda7782648fd15b02873f40dcc3",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/087-PHM.json",
+      "sha256": "fb0056cc1df7429da33434f02c7a0115b1f819d6329ff50b6e2ac6ed112e7496",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/088-HEB.json",
+      "sha256": "a20ca195b5ab1721ee3c86d889c5153e36751fdacc333da52d620d8de9bfb807",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/089-JAS.json",
+      "sha256": "8cd06d72fac9ff85ef2a86f838d6eba105c128753e87934a5eabe1f89bcc90e5",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/090-1PE.json",
+      "sha256": "655d3dadad16987f2be79ce7f51daae9e973439d15e7f0b480370c443d22efaa",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/091-2PE.json",
+      "sha256": "30fcee71d6d6538535729aa18209e973979336ac0c7e23501ac75027ceca890b",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/092-1JN.json",
+      "sha256": "5e582ee9eb1c3a10b14e558ba852f7d12b294a39fced45605b60c61411e3d7c3",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/093-2JN.json",
+      "sha256": "7050c94b17f15903350228ae9df911d5fc1921e1a4a073f652963fa2138ef53a",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/094-3JN.json",
+      "sha256": "465abe82e94e501a3c0ab81ccc9253974bfd5436cb3423a345c561f96040aa89",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/095-JUD.json",
+      "sha256": "9d17a3b3bc63c3e79b8e75af1e40157b4b441348ec4a8142b30bfbbf7b9c4689",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/096-REV.json",
+      "sha256": "79bb47828279ac73366ff5916630ca0a98efb844d96d5e859672e9c92f5b702c",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/data/106-GLO.json",
+      "sha256": "588a9453d448cf2d1f28ff44d57d0425938b8bf30315c3c8e311a1750ad71a07",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/folio-print.jpg",
+      "sha256": "43df8e6fa6cefecc996891e726d28a9392cb52ffecc7df9605d473e6e03bc283",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/folio.jpg",
+      "sha256": "d09deb08bbf104e3021fd851a8c22e146d48a95472ce97b5c1dce74b699f4b4f",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/world-english-bible/edition/publisher-notice.json",
+      "sha256": "96f92af01333c6fea8e45e39d38ae3047c9a82be11b29b7ce53de707f0ccab9c",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Bible edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/quran/edition/herat.jpg",
+      "sha256": "ce4a08e19079aa9f9131a7f3cc7df6fbe0b8f77cf04699e0aee360f7804aab8b",
+      "provenance": "examples/quran/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Qur’an edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/quran/edition/library.json",
+      "sha256": "ea026b8f7b08fb26a4faf3bc837315afbefeb82cb1dfa95f85076b2e0f4bcd42",
+      "provenance": "examples/quran/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Qur’an edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/quran/edition/quran-data.xml",
+      "sha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a",
+      "provenance": "examples/quran/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved The Qur’an edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/dhammapada/edition/dhammapada-alignment.json",
+      "sha256": "e9e434637236fca82be9074a65a0f5cb91f2ed5b471eda7c03831bf808f11914",
+      "provenance": "examples/dhammapada/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved Dhammapada edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/dhammapada/edition/dhammapada-data.json",
+      "sha256": "4b0d7d320067001fc5d6a2362ac37a2471069d9fa957bdd3e57e219839ae4f9b",
+      "provenance": "examples/dhammapada/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved Dhammapada edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/dhammapada/edition/library.json",
+      "sha256": "646f6d1ee399f0be8fc57c16896884cf094a5d631d5080e61b336004af6cae1d",
+      "provenance": "examples/dhammapada/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved Dhammapada edition input. See source credits for text and media terms."
     }
   ],
   "reviewedSiteAssets": [
@@ -5791,6 +6501,24 @@
       "sha256": "306a5c0ba25e39b615d5b4d88b904388c4fa9d230a02adc571e0c3d6d51a21b4",
       "provenance": "showcase/ASSETS.md",
       "reason": "Original Karoo illustration and lettering for the African Farm share image."
+    },
+    {
+      "path": "showcase/assets/social-bible.jpg",
+      "sha256": "16f4ad38df0049feacb4494cb93874bd2032060e535bb90df5ae6d1014e3c13d",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "The Bible jacket, with an illuminated Genesis leaf from a thirteenth-century Bible."
+    },
+    {
+      "path": "showcase/assets/social-quran.jpg",
+      "sha256": "32e66b2e3cf15efa928cfd327dfa48405a3ea3060034cb68deb031a6b7250bb0",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "The Qur’an jacket, with a manuscript leaf from Herat showing Arabic calligraphy."
+    },
+    {
+      "path": "showcase/assets/social-dhammapada.jpg",
+      "sha256": "2434aa95002d08eece2f0d35de2f053f64bd654c1c0d1e586c7e72aadd6d17d6",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "The Dhammapada jacket, with dark and green letterforms on a cream field."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -6033,6 +6761,14 @@
       "license": "examples/sor-juana/site/OFL-Piazzolla.txt",
       "licenseSha256": "eb54463ef24368895c812c9117e677a59bd2379f80da85515e19b473f310e4ed",
       "reason": "Same Piazzolla font as the reviewed showcase asset with its SIL OFL 1.1 notice."
+    },
+    {
+      "path": "examples/quran/site/AmiriQuran-Regular.ttf",
+      "sha256": "e2a47644762d16bdfb6d33e0d8db8c6ff30beae84150ef5a705316bbd829455c",
+      "provenance": "examples/quran/docs/SOURCE-RIGHTS.md",
+      "license": "examples/quran/site/AmiriQuran-OFL.txt",
+      "licenseSha256": "b32e3b24e2a943b8acbf6ab8d5499bfed737d5176091b7341a8c1e7fbcdeb0fa",
+      "reason": "Amiri Quran with its complete SIL OFL 1.1 notice."
     }
   ],
   "reviewedIconFiles": [
@@ -6755,6 +7491,60 @@
       "sha256": "8c325d33606a38ffebdc9d5e9e21c841245e33faf6c6500f28c49c487c913f57",
       "provenance": "examples/african-farm/docs/SOURCE-RIGHTS.md",
       "reason": "Original moon, hill and homestead on the edition’s opaque green field."
+    },
+    {
+      "path": "examples/world-english-bible/site/apple-touch-icon.png",
+      "sha256": "bd13f4542cd21eea01159b694a8ba0b714cd9c614118b882df113eed4812b53b",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Original The Bible home-screen artwork."
+    },
+    {
+      "path": "examples/world-english-bible/site/icon-192.png",
+      "sha256": "0be64eef79dca7ad67772e1a78be8fe61e6e796f9c00eff3193f17b52c379b79",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Original The Bible home-screen artwork."
+    },
+    {
+      "path": "examples/world-english-bible/site/icon-512.png",
+      "sha256": "9caec4f321ad5718b611c6c61a34d60a116171f706988b7d0b3b8303f1ad931c",
+      "provenance": "examples/world-english-bible/docs/SOURCE-RIGHTS.md",
+      "reason": "Original The Bible home-screen artwork."
+    },
+    {
+      "path": "examples/quran/site/apple-touch-icon.png",
+      "sha256": "a09232529bcae4fef734a99fc5007f30fcc2e1c2af49940857f0d0f9dd203257",
+      "provenance": "examples/quran/docs/SOURCE-RIGHTS.md",
+      "reason": "Original The Qur’an home-screen artwork."
+    },
+    {
+      "path": "examples/quran/site/icon-192.png",
+      "sha256": "6a83d8fae0d2ecf56bde937163fa882155ea8d832a0e3c9d10f64c24ffd2af99",
+      "provenance": "examples/quran/docs/SOURCE-RIGHTS.md",
+      "reason": "Original The Qur’an home-screen artwork."
+    },
+    {
+      "path": "examples/quran/site/icon-512.png",
+      "sha256": "83a65406b48414a75e9368aed0890efb687969084ca1c9b1bc8a2ee9cb219c35",
+      "provenance": "examples/quran/docs/SOURCE-RIGHTS.md",
+      "reason": "Original The Qur’an home-screen artwork."
+    },
+    {
+      "path": "examples/dhammapada/site/apple-touch-icon.png",
+      "sha256": "8c60b5cde0b6b9a934fabeae4e5d3b29e87baad6ae8e14247c0816b567adf66d",
+      "provenance": "examples/dhammapada/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Dhammapada home-screen artwork."
+    },
+    {
+      "path": "examples/dhammapada/site/icon-192.png",
+      "sha256": "acd7b75049ef754b797bfd815819e50d88aa7451b078f3267228ddce1dd365d4",
+      "provenance": "examples/dhammapada/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Dhammapada home-screen artwork."
+    },
+    {
+      "path": "examples/dhammapada/site/icon-512.png",
+      "sha256": "726e66ca5441ec6556eb9e7ee3e6c78e8191acb91f88476c0a3a25c821462152",
+      "provenance": "examples/dhammapada/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Dhammapada home-screen artwork."
     }
   ]
 }

@@ -7,7 +7,8 @@ const expected=[
  {id:'stage',label:'On stage',editions:['shakespeare','ballads','antigone','a-dolls-house','clay-cart']},
  {id:'table',label:'At the table',editions:['at-table','book-of-tea']},
  {id:'dark',label:'After dark',editions:['dracula','poe','goblin-market','pictures-after-dark']},
- {id:'outdoors',label:'Out of doors',editions:['walden','mountains','odyssey']}
+ {id:'outdoors',label:'Out of doors',editions:['walden','mountains','odyssey']},
+ {id:'sacred',label:'Sacred texts',editions:['bible','quran','dhammapada']}
 ];
 test('curated shelves keep deliberate memberships separate from existing edition categories',()=>{
  assert.deepEqual(libraryShelves,expected);
@@ -20,16 +21,16 @@ test('curated shelves keep deliberate memberships separate from existing edition
  }
  assert.equal(renderLibrary(data),html,'Stable public output');
 });
-test('all four existing filters and all four named shelves retain explicit toggle names',()=>{
+test('the main filters and all named shelves retain explicit toggle names',()=>{
  const html=renderLibrary(data);
  for(const [id,label]of [['all','All editions'],['words','Words &amp; ideas'],['art','Art &amp; observation'],['game','With a game'],...expected.map(s=>[s.id,s.label])])assert.ok(html.includes(`data-filter="${id}" aria-pressed="${id==='all'}">${label}</button>`));
- assert.equal((html.match(/data-filter=/g)||[]).length,8);
+ assert.equal((html.match(/data-filter=/g)||[]).length,9);
  assert.equal((html.match(/aria-pressed="true"/g)||[]).length,1);
  assert.ok(html.includes('class="browse-tools" aria-label="Find an edition" hidden'),'Static catalogue does not expose inert controls');
 });
 
 test('default library order matches the physical shelf and assigns exact reset ranks',()=>{
- const expected=["alice","mountains","antigone","at-table","awakening","ballads", "bartleby", "beowulf", "beside-the-bed","book-of-tea","rome","darwin-wallace","a-dolls-house","dracula", "dubliners", "poe", "flatland", "goblin-market", "writers", "inward-life","shakespeare","learning-to-see","clay-cart","douglass","nietzsche","odyssey","open-boat","pictures-after-dark","dickinson", "austen", "ancient-mariner", "woolf", "sor-juana", "african-farm", "two-halls","walden","war-and-peace","music-and-feeling", "yellow-wall-paper"];
+ const expected=["alice","mountains","antigone","at-table","awakening","ballads", "bartleby", "beowulf", "beside-the-bed", "bible","book-of-tea","rome","darwin-wallace", "dhammapada","a-dolls-house","dracula", "dubliners", "poe", "flatland", "goblin-market", "writers", "inward-life","shakespeare","learning-to-see","clay-cart","douglass","nietzsche","odyssey","open-boat","pictures-after-dark","dickinson", "austen", "quran", "ancient-mariner", "woolf", "sor-juana", "african-farm", "two-halls","walden","war-and-peace","music-and-feeling", "yellow-wall-paper"];
  const cards=[...renderLibrary(data).matchAll(/<article class="book" data-edition="([^"]+)" data-order="([0-9]+)"/g)];
  assert.deepEqual(cards.map(c=>c[1]),expected);
  assert.deepEqual(cards.map(c=>Number(c[2])),expected.map((_,i)=>i));

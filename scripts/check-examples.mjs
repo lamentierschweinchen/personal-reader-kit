@@ -63,6 +63,19 @@ async function checkDeploymentInputs(directory){
 if(publication.files.includes('showcase/.vercelignore'))await checkDeploymentInputs('showcase');
 for(const example of catalogue.examples){
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(example.id)||example.directory!=='examples/'+example.id||!(/^[a-f0-9]{40}$/).test(example.sourceCommit))throw Error('Unsafe example entry.');
+  if(example.runtime==='route-native-v1'){
+    const {readerRuntime}=await import('../showcase/readers.mjs');
+    const {readRouteNative,routeNativeInput}=await import('../showcase/static-readers.mjs');
+    readerRuntime(example);
+    const files=await readRouteNative(example,path.join(root,example.directory));
+    for(const name of files.keys())if(!publication.files.includes(example.directory+'/'+routeNativeInput(example.id,name)))throw Error(example.id+': route-native output is missing from the public inventory.');
+    const manifest=JSON.parse(files.get('manifest.webmanifest'));
+    const base=new URL(example.url).pathname;
+    if([manifest.id,manifest.start_url,manifest.scope].some(value=>value!==base))throw Error(example.id+': wrong installables scope.');
+    const report={id:example.id,outputs:files.size,sourceCommit:example.sourceCommit,exactReviewedBuild:true,deploymentInputs:true};
+    reports.push(report);console.log(JSON.stringify(report));
+    continue;
+  }
   const cwd=path.join(root,example.directory);
   if(!(await lstat(cwd)).isDirectory()||!publication.files.includes(example.directory+'/package.json'))throw Error('Example is not in the publication inventory.');
   const pkg=JSON.parse(await readFile(path.join(cwd,'package.json'),'utf8'));
