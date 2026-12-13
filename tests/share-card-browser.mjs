@@ -13,13 +13,17 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const defaultOutput=new URL('../test-results/share-card/',import.meta.url);
 const projects=['.'];
-// Reviewed single-story editions on the standard runtime. Their <html data-edition>
-// pins every #read route to the edition's own story, so a generated fixture book
-// can never open, and their Keep passage dialog deliberately offers no share,
-// copy or card controls (the-open-boat site/app.mjs parseRoute and noteDialog).
-// They stay enumerated and run storyEditionChecks, which fails if either
-// capability changes, so they are not silently exempt from the card suite.
-const singleStoryEditions=new Set(['examples/the-open-boat']);
+// Reviewed standard-runtime editions whose passage dialog differs from the PNG card
+// suite. They stay enumerated and run their own capability check, which fails if
+// the capability changes, so they are never silently exempt.
+//  single-story: <html data-edition> pins every #read route to the edition's own
+//    story, so a fixture book never opens, and Keep passage offers no share, copy
+//    or card controls (the-open-boat site/app.mjs parseRoute and noteDialog).
+//  text-share: Share passage and Copy passage hand off the exact quotation and
+//    attribution as text, with no PNG card (a-room-of-ones-own site/app.mjs
+//    noteDialog and sendPassage).
+const capabilityProfiles=new Map([['examples/the-open-boat','single-story'],['examples/a-room-of-ones-own','text-share']]);
+const profileOf=project=>capabilityProfiles.get(project)??'card';
 try{
   const catalog=JSON.parse(await readFile(new URL('../examples/catalog.json',import.meta.url),'utf8'));
   const {readerRuntime}=await import('../showcase/readers.mjs');
@@ -27,7 +31,7 @@ try{
     if(readerRuntime(entry)==='reader-kit-v1')projects.push(entry.directory);
     else assert.ok(entry.runtime==='route-native-v1'||['writers-at-work','goblin-market','dubliners','flatland','ancient-mariner','darwin-wallace','sor-juana','african-farm'].includes(entry.id),'Custom readers can omit passage cards');
   }
-  for(const project of singleStoryEditions)assert.ok(projects.includes(project),'Single-story capability names an enumerated standard reader: '+project);
+  for(const project of capabilityProfiles.keys())assert.ok(projects.includes(project),'A capability profile names an enumerated standard reader: '+project);
 }
 catch(error){if(error.code!=='ENOENT'||error.path!==fileURLToPath(new URL('../examples/catalog.json',import.meta.url)))throw error;}
 
@@ -43,7 +47,7 @@ const longText=Array.from({length:6},(_,i)=>`Original sentence ${i+1} keeps the 
 let visit=0;
 
 function installObservers() {
-  const qa=window.cardQA={mode:'success',canShare:true,shares:[],copies:[],urls:[],files:[],draws:[],rasters:[],pending:[],pendingShares:[],pendingPreviews:[],delayBlob:false,failBlob:false,delayPreview:false,activation:null,clicks:0};
+  const qa=window.cardQA={mode:'success',canShare:true,canShareText:false,shares:[],copies:[],urls:[],files:[],draws:[],rasters:[],pending:[],pendingShares:[],pendingPreviews:[],delayBlob:false,failBlob:false,delayPreview:false,activation:null,clicks:0};
   // Observe the actual synchronous click-listener stack. A microtask/timer before
   // navigator.share loses this marker even when transient userActivation remains.
   const add=EventTarget.prototype.addEventListener,remove=EventTarget.prototype.removeEventListener,wrapped=new WeakMap();
@@ -78,7 +82,11 @@ function installObservers() {
     if(qa.mode==='blocked')return Promise.reject(new DOMException('Original test denial','NotAllowedError'));
     return Promise.resolve();
   }});
-  Object.defineProperty(navigator,'canShare',{configurable:true,value:data=>qa.canShare&&Array.isArray(data.files)&&data.files.length===1&&data.files[0] instanceof NativeFile&&data.files[0].type==='image/png'&&data.files[0].size>0});
+  // File data keeps the PNG card rule. Text-only data is refused unless a
+  // text-sharing check opts in, exactly as before for the card suite.
+  Object.defineProperty(navigator,'canShare',{configurable:true,value:data=>Array.isArray(data.files)
+    ?qa.canShare&&data.files.length===1&&data.files[0] instanceof NativeFile&&data.files[0].type==='image/png'&&data.files[0].size>0
+    :qa.canShareText&&typeof data.text==='string'});
   Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>qa.copies.push(text)}});
   const create=URL.createObjectURL.bind(URL),revoke=URL.revokeObjectURL.bind(URL);
   URL.createObjectURL=blob=>{
@@ -188,20 +196,30 @@ async function openFixture(page,base,item) {
   assert.equal(text,item.text);
 }
 
-async function selectAll(page) {
-  const quote=await page.evaluate(()=>{
-    const blocks=[...document.querySelectorAll('#reading-text [data-block]')],range=document.createRange();
-    range.setStart(blocks[0],0);range.setEnd(blocks.at(-1),blocks.at(-1).childNodes.length);
+// Select the rendered section (or only its first block) and open Keep passage.
+async function keepPassage(page,{whole=true}={}) {
+  const quote=await page.evaluate(whole=>{
+    const blocks=[...document.querySelectorAll('#reading-text [data-block]')],last=whole?blocks.at(-1):blocks[0],range=document.createRange();
+    range.setStart(blocks[0],0);range.setEnd(last,last.childNodes.length);
     const selection=getSelection();selection.removeAllRanges();selection.addRange(range);
     return range.toString();
-  });
+  },whole);
   await page.locator('#selection-save:not([hidden])').click();
   if(await page.locator('[data-action="selection-new"]').isVisible())await page.locator('[data-action="selection-new"]').click();
   await page.locator('#note-text').waitFor();
-  assert.equal(await page.locator('.dialog-quote').textContent(),quote);
+  assert.equal(await page.locator('.dialog-quote').textContent(),quote,'The kept passage retains the exact source words');
+  return quote;
+}
+
+async function selectAll(page) {
+  const quote=await keepPassage(page);
   await action(page,'make').waitFor();
   return quote;
 }
+
+// Observers are reinstalled on every navigation; read them before navigating.
+const handoffCounts=(page,keys)=>page.evaluate(keys=>Object.fromEntries(keys.map(key=>[key,cardQA[key].length])),keys);
+const privateHandoff=/PRIVATE_UNSAVED_CARD_NOTE|PRIVATE_CARD_SOURCE_DESCRIPTION|private\.invalid|private-card-device|127\.0\.0\.1/;
 
 async function makeCard(page) {
   await action(page,'make').click();
@@ -477,12 +495,10 @@ export async function shareCardChecks({browser,base,engine,output=defaultOutput,
   } finally {await context.close();}
 }
 
-// The supported passage path of a single-story edition: keep an exact passage from
-// the edition's own text with a private note. Assert the capability boundary the
-// generic card suite cannot exercise: routes stay pinned to the story, and neither
-// the new nor the saved passage exposes a card, share or copy route, nor rasterizes,
-// shares or copies anything. If the edition later enables cards, this fails.
-export async function storyEditionChecks({browser,base,engine,output=defaultOutput,project}) {
+// Shared setup for the capability profiles: the same isolated context, observers,
+// CSP, error and network recording as the card suite, a started application with
+// any first-use notice dismissed, failure evidence, and clean-page assertions.
+async function withReaderPage({browser,base,engine,output=defaultOutput,project,profile},run) {
   await mkdir(output,{recursive:true});
   const context=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true,acceptDownloads:true,serviceWorkers:'block',reducedMotion:'reduce'});
   const page=await context.newPage(),errors=[],external=[],securityViolations=[];
@@ -492,15 +508,36 @@ export async function storyEditionChecks({browser,base,engine,output=defaultOutp
   await page.exposeFunction('recordCardSecurityViolation',event=>securityViolations.push(event));
   await page.addInitScript(()=>document.addEventListener('securitypolicyviolation',event=>window.recordCardSecurityViolation({directive:event.effectiveDirective,blockedURI:event.blockedURI})));
   await page.addInitScript(installObservers);
-  const shareRoutes='#dialog [data-card-action],#dialog .passage-sharing,#dialog [data-action="share-passage"],#dialog [data-action="copy-passage"]';
-  // Observers are reinstalled on every navigation; check before each one.
-  const assertNoHandoff=async phase=>assert.deepEqual(await page.evaluate(()=>({rasters:cardQA.rasters.length,urls:cardQA.urls.length,shares:cardQA.shares.length,copies:cardQA.copies.length})),
-    {rasters:0,urls:0,shares:0,copies:0},phase+': keeping a passage never rasterizes, shares or copies it');
   try {
     const response=await page.goto(base+'/');await page.locator('#main h1').waitFor();await appReady(page);
     const contentSecurityPolicy=response.headers()['content-security-policy'];
     assert.ok(contentSecurityPolicy,'Regression server sends the actual deployment CSP');
     await dismissStartupNotice(page,project);
+    const report=await run(page);
+    assert.deepEqual(errors,[]);assert.deepEqual(external,[]);assert.deepEqual(securityViolations,[]);
+    return {engine,project,profile,...report,contentSecurityPolicy,securityViolations,errors,external,physicalDeviceShareSheetTested:false};
+  } catch(error) {
+    const name=`${engine}-${project.replaceAll('/','-')}-${profile}-failure`;
+    await page.screenshot({path:new URL(name+'.png',output).pathname,animations:'disabled'}).catch(()=>{});
+    await writeFile(new URL(name+'.json',output),JSON.stringify({error:error.message,errors,external,securityViolations,state:await page.evaluate(()=>({
+      url:location.href,edition:document.documentElement.dataset.edition,readingBook:document.querySelector('#reading-text')?.dataset.book,
+      dialogOpen:document.querySelector('#dialog')?.open,dialog:document.querySelector('#dialog')?.textContent,
+      shareStatus:document.querySelector('#share-status')?.textContent
+    })).catch(()=>null)},null,2)+'\n');
+    throw error;
+  } finally {await context.close();}
+}
+
+// The supported passage path of a single-story edition: keep an exact passage from
+// the edition's own text with a private note. Assert the capability boundary the
+// generic card suite cannot exercise: routes stay pinned to the story, and neither
+// the new nor the saved passage exposes a card, share or copy route, nor rasterizes,
+// shares or copies anything. If the edition later enables cards, this fails.
+export async function storyEditionChecks({browser,base,engine,output,project}) {
+  return withReaderPage({browser,base,engine,output,project,profile:'single-story'},async page=>{
+    const shareRoutes='#dialog [data-card-action],#dialog .passage-sharing,#dialog [data-action="share-passage"],#dialog [data-action="copy-passage"]';
+    const assertNoHandoff=async phase=>assert.deepEqual(await handoffCounts(page,['rasters','urls','shares','copies']),
+      {rasters:0,urls:0,shares:0,copies:0},phase+': keeping a passage never rasterizes, shares or copies it');
     const story=await page.evaluate(()=>document.documentElement.dataset.edition||null);
     assert.ok(story,'A single-story edition declares its story on the document');
     const storyText=page.locator(`#reading-text[data-book="${story}"][data-position-ready="true"]`);
@@ -510,17 +547,8 @@ export async function storyEditionChecks({browser,base,engine,output=defaultOutp
     await storyText.waitFor();
     assert.equal(await page.locator(`#reading-text[data-book="${other.id}"]`).count(),0,'Single-story routing never opens another stored book');
     await settle(page);
-    const quote=await page.evaluate(()=>{
-      const block=document.querySelector('#reading-text [data-block]'),range=document.createRange();
-      range.setStart(block,0);range.setEnd(block,block.childNodes.length);
-      const selection=getSelection();selection.removeAllRanges();selection.addRange(range);
-      return range.toString();
-    });
+    const quote=await keepPassage(page,{whole:false});
     assert.ok(quote.trim(),'The edition renders selectable source text');
-    await page.locator('#selection-save:not([hidden])').click();
-    if(await page.locator('[data-action="selection-new"]').isVisible())await page.locator('[data-action="selection-new"]').click();
-    await page.locator('#note-text').waitFor();
-    assert.equal(await page.locator('.dialog-quote').textContent(),quote,'The kept passage retains the exact source words');
     assert.equal(await page.locator(shareRoutes).count(),0,'This reviewed story edition offers no passage card, share or copy route');
     await page.locator('#note-text').fill(privateNote);
     await assertNoHandoff('new passage');
@@ -535,18 +563,81 @@ export async function storyEditionChecks({browser,base,engine,output=defaultOutp
     assert.equal(await page.locator(shareRoutes).count(),0,'A saved story passage gains no card, share or copy route');
     await assertNoHandoff('reopened passage');
     await page.locator('#dialog [data-action="close"]').click();await page.locator('#dialog').waitFor({state:'hidden'});
-    assert.deepEqual(errors,[]);assert.deepEqual(external,[]);assert.deepEqual(securityViolations,[]);
-    return {engine,project,story,singleStoryEdition:true,passageCards:false,shareOrCopyRoutes:false,storyRoutePinned:true,exactKeptPassage:true,privateNoteSaved:true,
-      noRasterShareOrCopy:true,contentSecurityPolicy,securityViolations,errors,external,physicalDeviceShareSheetTested:false};
-  } catch(error) {
-    const name=`${engine}-${project.replaceAll('/','-')}-story-failure`;
-    await page.screenshot({path:new URL(name+'.png',output).pathname,animations:'disabled'}).catch(()=>{});
-    await writeFile(new URL(name+'.json',output),JSON.stringify({error:error.message,errors,external,securityViolations,state:await page.evaluate(()=>({
-      url:location.href,edition:document.documentElement.dataset.edition,readingBook:document.querySelector('#reading-text')?.dataset.book,
-      dialogOpen:document.querySelector('#dialog')?.open,dialog:document.querySelector('#dialog')?.textContent
-    })).catch(()=>null)},null,2)+'\n');
-    throw error;
-  } finally {await context.close();}
+    return {story,singleStoryEdition:true,passageCards:false,shareOrCopyRoutes:false,storyRoutePinned:true,exactKeptPassage:true,privateNoteSaved:true,noRasterShareOrCopy:true};
+  });
+}
+
+// Text sharing through the edition's real Share passage and Copy passage handlers.
+const textControls='#dialog [data-action="share-passage"],#dialog [data-action="copy-passage"]';
+async function sendText(page,name,activation,status) {
+  const control=page.locator(`#dialog [data-action="${name}"]`);
+  if(activation==='touch')await control.tap();
+  else if(activation==='keyboard'){await control.focus();await page.keyboard.press('Enter');}
+  else await control.click();
+  await page.locator('#share-status').filter({hasText:status}).waitFor();
+  await page.waitForFunction(selector=>[...document.querySelectorAll(selector)].every(button=>!button.disabled),textControls);
+}
+async function assertTextFallback(page,expected) {
+  if(expected===null)assert.equal(await page.locator('#share-fallback').isHidden(),true,'No manual fallback after a handled share or copy');
+  else {
+    assert.equal(await page.locator('#share-fallback').isVisible(),true,'An unavailable share offers the select-to-copy text');
+    assert.equal(await page.locator('#share-text').inputValue(),expected,'The fallback holds exactly the quotation and attribution');
+  }
+}
+async function shareText(page,expected,mode,activation,status) {
+  await page.evaluate(mode=>cardQA.mode=mode,mode);
+  const before=await page.evaluate(()=>cardQA.shares.length);
+  await sendText(page,'share-passage',activation,status);
+  const calls=await page.evaluate(count=>cardQA.shares.slice(count).map(call=>({keys:Object.keys(call.data).sort(),data:call.data,activation:call.activation})),before);
+  assert.equal(calls.length,1,`${mode}: one native share call`);
+  assert.deepEqual(calls[0].keys,['text','title'],'Only the quotation and its attribution are handed off, without files or a URL');
+  assert.deepEqual(calls[0].data,expected,`${mode}: exact quotation and source attribution`);
+  assert.equal(calls[0].activation?.trusted,true,'navigator.share runs synchronously inside the genuine activation');
+  await assertTextFallback(page,mode==='blocked'?expected.text:null);
+  await assertDraft(page);
+}
+async function copyText(page,expected) {
+  const before=await page.evaluate(()=>cardQA.copies.length);
+  await sendText(page,'copy-passage','click',/copied/);
+  assert.deepEqual(await page.evaluate(count=>cardQA.copies.slice(count),before),[expected.text],'Copy writes exactly the quotation and attribution');
+  await assertTextFallback(page,null);
+  await assertDraft(page);
+}
+
+// A text-sharing edition offers no PNG card. Assert the shared text exactly, the
+// share outcomes the dialog distinguishes (opened, dismissed, unavailable with its
+// select-to-copy fallback) and copying, for a new and a saved passage, without the
+// note, source description or device URL. If the edition later adds cards, this fails.
+export async function textShareChecks({browser,base,engine,output,project}) {
+  return withReaderPage({browser,base,engine,output,project,profile:'text-share'},async page=>{
+    const noPNG=async phase=>assert.deepEqual(await handoffCounts(page,['rasters','urls','files']),{rasters:0,urls:0,files:0},phase+': text sharing allocates no PNG, file or object URL');
+    const assertPrivate=async phase=>assert.doesNotMatch(await page.evaluate(()=>JSON.stringify({shares:cardQA.shares.map(call=>call.data),copies:cardQA.copies})),privateHandoff,phase+': no note, source description or device URL');
+    const item=await fixture(page,shortText,'A passage shared as text',{kind:'verse'});
+    const expected={title:item.title,text:`${item.text}\n\n— ${[`${item.author} · ${item.title}`,item.sectionTitle,item.edition].join('\n')}`};
+    await openFixture(page,base,item);
+    assert.equal(await keepPassage(page),item.text);
+    assert.equal(await page.locator('#dialog [data-card-action],#dialog .passage-card-preview').count(),0,'No PNG card action is offered');
+    await page.locator('#note-text').fill(privateNote);
+    await page.evaluate(()=>cardQA.canShareText=true);
+    await shareText(page,expected,'success','click',/Share menu opened/);
+    await shareText(page,expected,'cancel','touch',/dismissed/);
+    await shareText(page,expected,'blocked','keyboard',/unavailable/);
+    await copyText(page,expected);
+    await assertPrivate('new passage');await noPNG('new passage');
+    await page.getByRole('button',{name:'Save on this device',exact:true}).click();
+    await page.locator('#dialog').waitFor({state:'hidden'});
+    const notes=await page.evaluate(async()=>(await (await import('/db.mjs')).loadState()).notes);
+    assert.equal(notes.length,1);assert.equal(notes[0].quote,item.text);assert.equal(notes[0].note,privateNote);
+    await openRoute(page,base,'#passages');await page.locator('[data-action="edit-note"]').first().click();
+    await assertDraft(page);
+    await page.evaluate(()=>cardQA.canShareText=true);
+    await shareText(page,expected,'success','click',/Share menu opened/);
+    await copyText(page,expected);
+    await assertPrivate('saved passage');await noPNG('saved passage');
+    await page.locator('#dialog [data-action="close"]').click();await page.locator('#dialog').waitFor({state:'hidden'});
+    return {textShare:true,passageCards:false,exactTextAndAttribution:true,shareOutcomes:['opened','dismissed','unavailable-fallback'],copied:true,savedPassage:true,
+      synchronousShare:true,noPrivateNoteSourceOrURL:true,noPNG:true,OSShareStubbed:true};
+  });
 }
 
 export async function offlineCardChecks({browser,base,engine,stopOrigin,project='.'}) {
@@ -656,10 +747,15 @@ async function main() {
         const executablePath=engine==='chromium'?process.env.CHROME_PATH:process.env.WEBKIT_PATH;
         const browser=await playwright[engine].launch({headless:true,...(executablePath?{executablePath}:{})});
         try {
-          const story=singleStoryEditions.has(project);
-          const report=offlineOnly?{engine,project}:story?await storyEditionChecks({browser,base,engine,project}):await shareCardChecks({browser,base,engine,project});
-          report.moduleSha256=hash(await readFile(path.join(root,project,'dist/share-card.mjs')));
-          report.cssSha256=hash(await readFile(path.join(root,project,'dist/share-card.css')));
+          const profile=profileOf(project);
+          const checks={card:shareCardChecks,'single-story':storyEditionChecks,'text-share':textShareChecks}[profile];
+          const report=offlineOnly?{engine,project}:await checks({browser,base,engine,project});
+          // A text-sharing edition ships no card module; record the share module it uses.
+          if(profile==='text-share')report.shareModuleSha256=hash(await readFile(path.join(root,project,'dist/share.mjs')));
+          else {
+            report.moduleSha256=hash(await readFile(path.join(root,project,'dist/share-card.mjs')));
+            report.cssSha256=hash(await readFile(path.join(root,project,'dist/share-card.css')));
+          }
           if(project==='.'||project==='examples/music-and-feeling') {
             const offline=await serve(project,true);
             try{report.offline=await offlineCardChecks({browser,base:offline.base,engine,project,stopOrigin:offline.stop});}
@@ -667,7 +763,10 @@ async function main() {
           }
           receipts.push(report);
           await writeFile(new URL('receipt.json',defaultOutput),JSON.stringify({suite,complete:false,receipts},null,2)+'\n');
-          console.log(`${engine} ${project}: ${offlineOnly?'offline first-card PNG, download, saved note, reading place and network negative control':story?'single-story edition: pinned story route, exact kept passage and private note, and no card, share or copy route':'PNG, source attribution, private draft, synchronous share, download, responsive layout and cleanup'} passed.`);
+          const summary={card:'PNG, source attribution, private draft, synchronous share, download, responsive layout and cleanup',
+            'single-story':'single-story edition: pinned story route, exact kept passage and private note, and no card, share or copy route',
+            'text-share':'text-sharing edition: exact quotation and attribution through share (opened, dismissed, unavailable fallback) and copy, new and saved passage, private note excluded, no PNG'}[profile];
+          console.log(`${engine} ${project}: ${offlineOnly?'offline first-card PNG, download, saved note, reading place and network negative control':summary} passed.`);
         } finally {await browser.close();}
       }
     } finally {await stop();}
