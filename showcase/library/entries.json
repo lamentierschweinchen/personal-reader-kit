@@ -1234,6 +1234,36 @@
         "url": "https://newreading.app/"
       },
       "rightsPath": "examples/dhammapada/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "torah",
+      "exampleId": "torah",
+      "title": "The Torah",
+      "author": "Leningrad Codex",
+      "shortAuthor": "Leningrad Codex",
+      "kind": "Scripture",
+      "language": "Biblical Hebrew",
+      "editionLabel": "Leningrad Codex · UXLC 2.6",
+      "edition": "All five books in Biblical Hebrew, with vowels, cantillation, written and read variants, and 54 weekly portions.",
+      "feature": "Five books in Biblical Hebrew",
+      "description": "Read the five books by chapter or by weekly portion. On one illuminated page, see how a scribe set the Hebrew text beside its Aramaic translation, Rashi’s commentary, and notes in the margins.",
+      "categories": [
+        "ideas",
+        "art"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://www.tanach.us/License.html",
+        "https://www.getty.edu/art/collection/object/109P6A"
+      ],
+      "sourceLabels": [
+        "Unicode/XML Leningrad Codex",
+        "Getty Museum · Rothschild Pentateuch"
+      ],
+      "rightsPath": "examples/torah/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

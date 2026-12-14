@@ -1,0 +1,76 @@
+@font-face{font-family:Ezra;src:url(SILEOT.ttf)}
+:root{--ink:#221c18;--blue:#193e79;--gold:#b28840;--rubric:#913e26;--paper:#fcf7e9;--line:#d7c6a5;--mark:#f5dc8f;--size:clamp(26px,4vw,32px);--leading:1.95}
+.dark{--ink:#f4ead3;--blue:#a5c9ff;--paper:#171e29;--gold:#d8aa59;--rubric:#f7b190;--line:#566177;--mark:#604828;color-scheme:dark}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 system-ui}
+button,select,textarea{color:var(--blue);font:inherit;background:transparent;border:none;min-height:44px;min-width:44px;cursor:pointer;border-radius:4px;padding:5px 10px}
+button:hover,select,textarea{background:color-mix(in srgb,var(--gold) 12%,transparent)}
+header{display:flex;align-items:center;position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line);padding:4px max(3vw,(100vw - 940px)/2)}
+header button{display:flex;align-items:center;justify-content:center}
+#jump{margin-left:auto;gap:12px}
+#place,#settings{font:23px Ezra}
+#settings small{font-size:16px;align-self:end}
+svg{fill:none;stroke:currentColor;stroke-width:1.5}
+button svg{width:21px}
+main{width:min(89%,790px);margin:auto;padding-bottom:22vh}
+#heading{text-align:center;color:var(--blue);margin:clamp(22px,6vh,68px) 0 1.2em}
+#heading svg{stroke:var(--gold);stroke-width:1;max-width:95%}
+#kicker{color:var(--rubric);font:21px Ezra}
+h1{font:clamp(48px,8vw,72px)/1.28 Ezra;margin:3px 0}
+article,.excerpt{font:var(--size)/var(--leading) Ezra;overflow-wrap:anywhere}
+.verse{scroll-margin:80px}
+.verse:before{content:attr(data-v) '\2060';font:500 14px Georgia;color:var(--rubric);vertical-align:.32em;margin-left:.5em}
+.large{font-size:1.45em;line-height:0}
+.k{color:var(--rubric);border-bottom:1px dotted}
+.q,.division{color:var(--blue)}
+.division{font-size:.77em;padding-inline:.55em}
+.closed{margin-inline-end:2em}
+.open:after{content:"\A";white-space:pre}
+.portion:before{content:attr(data-name);display:block;text-align:center;color:var(--rubric);font:22px/2.5 Ezra}
+footer{border-top:1px solid var(--line);margin-top:42px;padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap}
+dialog{background:var(--paper);color:var(--ink);border:1px solid var(--gold);padding:0 24px 24px;width:min(460px,78vw);max-height:80dvh}
+dialog::backdrop{background:#121c3280}
+form{text-align:left;position:sticky;top:0;background:var(--paper)}
+h2{font:34px Ezra;margin:0 0 12px;color:var(--blue)}
+label{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+select{min-width:55%}
+textarea{width:100%;box-sizing:border-box;cursor:text}
+.row{width:100%;display:flex;justify-content:space-between;border-top:1px solid var(--line);text-align:right;gap:8px;overflow-wrap:anywhere}
+.primary,#keep{background:var(--blue);color:var(--paper);padding:7px 20px}
+#keep{position:fixed;bottom:5vh;left:50%;transform:translateX(-50%)}
+#warning,#error{position:sticky;top:54px;background:var(--paper);color:var(--rubric);z-index:3;bottom:0}
+#warning{text-align:center}
+a{color:var(--blue)}
+article::highlight(saved),article *::highlight(saved){background:var(--mark);color:var(--ink)}
+.focus header>:not(#quiet){display:none}
+.focus header{position:fixed;left:4px;top:4px;border:0;padding:0}
+.focus #quiet{background:var(--blue);color:var(--paper)}
+@media(max-height:500px){header{position:static}}
+.portion{display:block;scroll-margin-top:60px}
+.folio{width:min(660px,82vw);padding-inline:16px}
+#layers{display:flex;flex-wrap:wrap;justify-content:center;margin-bottom:12px}
+#layers button{font-size:16px;padding-inline:8px}
+[aria-pressed=true]{color:var(--paper);background:var(--blue)}
+#leaf{position:relative;overflow:hidden;margin:auto;width:100%}
+#leaf img{position:absolute;height:auto;max-width:none}
+#reading{font-size:19px;margin:15px 0}
+details{border-top:1px solid var(--line);padding-block:10px}
+summary{cursor:pointer;color:var(--blue)}
+#layers button[aria-pressed=true],.primary:hover{color:var(--paper);background:var(--blue)}
+#layers{display:grid;grid-template-columns:repeat(3,1fr)}
+#leaf.whole{max-width:30vh}
+.folio h2{font-size:29px}
+dialog{overscroll-behavior:contain}
+body:has(dialog[open]){overflow:hidden}
+dialog form{z-index:2}
+#place{white-space:nowrap}
+@media(max-width:370px){
+  header{padding-inline:3px}
+  #jump{padding-inline:5px;gap:4px}
+  #place{font-size:19px}
+  header button{padding-inline:6px}
+}
+
+.folio .primary{margin-bottom:14px}
+.folio form{height:44px}
+.folio h2{margin-bottom:5px}
+#reading{margin:10px 0;font-size:18px}

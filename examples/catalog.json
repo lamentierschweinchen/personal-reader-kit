@@ -8251,6 +8251,89 @@
           "sha256": "9d54662d6cbe0bed57c64c8b4681940fe5c1b0252bdfd65f34547f33237b072c"
         }
       ]
+    },
+    {
+      "id": "torah",
+      "title": "The Torah",
+      "description": "Read the five books by chapter or by weekly portion. On one illuminated page, see how a scribe set the Hebrew text beside its Aramaic translation, Rashi’s commentary, and notes in the margins.",
+      "directory": "examples/torah",
+      "sourceCommit": "b217130f85d38e5a281378627287ada3caee3485",
+      "sourceFileCount": 13,
+      "runtime": "route-native-v1",
+      "packagingChanges": [
+        "Static release with canonical social metadata, a route-scoped install identity and exact reviewed offline assets.",
+        "The installed icons keep the exact original colors and dimensions; the PNGs use RGB encoding."
+      ],
+      "rights": "docs/SOURCE-RIGHTS.md",
+      "browserCommands": [],
+      "url": "https://newreading.app/torah/",
+      "reviewedBuild": [
+        {
+          "path": "478r.jpg",
+          "bytes": 586670,
+          "sha256": "bee4546abd44f2b0e33d7c0ca3aebd1f2919ad0705b371a4eb7605c8158e4c28"
+        },
+        {
+          "path": "Licenses.txt",
+          "bytes": 5693,
+          "sha256": "cd29dbb1528a3ce89e66e76c7287b0866e93c43d49a8cf8a1c73804109c28214"
+        },
+        {
+          "path": "SILEOT.ttf",
+          "bytes": 155584,
+          "sha256": "53c98ab95d2b5bd615527cdd05da42d7dd77f2690b79c043e9f90753d4930dce"
+        },
+        {
+          "path": "apple-touch-icon.png",
+          "bytes": 1376,
+          "sha256": "51f873dd7b8e8e1a5f41634cbc37f8519457d313dbf7a51f8dd8ae7025220e63"
+        },
+        {
+          "path": "icon-192.png",
+          "bytes": 1442,
+          "sha256": "4eea0c1017aa5918a17a2f4d8bd187a14056058f52124b748452475c5525d3df"
+        },
+        {
+          "path": "icon-512.png",
+          "bytes": 3735,
+          "sha256": "715a7f34524db3c1aac10170dbc8b78f43cec487cdfaf2e02a9f75ace68d9061"
+        },
+        {
+          "path": "icon.svg",
+          "bytes": 295,
+          "sha256": "e8eeec689b12d0dedd116a93b8c894ab7e608dfc83aeb5ce4805b3e562b87662"
+        },
+        {
+          "path": "index.html",
+          "bytes": 3695,
+          "sha256": "7dd34ccec25769ceaebc5c4e88537f4035ce71016baa85d88eec84f3368300a7"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 474,
+          "sha256": "1fa01d2ca6140ae0aee54d6604ffe5280d4d59a245361a5b78c67cb44f1eb152"
+        },
+        {
+          "path": "reader.css",
+          "bytes": 4494,
+          "sha256": "13511c46cd3eda14013e301dd0ec2e75e0f3b84c315ed7fb945befde9071b443"
+        },
+        {
+          "path": "reader.js",
+          "bytes": 19103,
+          "sha256": "b591c1c3bf8aa2e1d9c634d7d84f16e7dec84dad1ec83a90fc2562d1c0b3c137"
+        },
+        {
+          "path": "torah.json",
+          "bytes": 1634168,
+          "sha256": "3229515fc7fb4a3ffa713fb0cf54e222d83993904efbd2ebea64d6326f07c39e"
+        },
+        {
+          "path": "sw.js",
+          "bytes": 963,
+          "sha256": "cda8bc20aad2ad69ceceb03a2764cb033c32a1dc180de2d3c2fce633c5bb168f"
+        }
+      ]
     }
   ],
   "showcaseUrl": "https://read.lookatseel.com/"

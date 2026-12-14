@@ -9,8 +9,8 @@ const playwright=createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODULE||'
 const captures=new URL('../test-results/scripture/',import.meta.url);
 await mkdir(captures,{recursive:true});
 const engines=process.env.QA_ENGINE?[process.env.QA_ENGINE]:['chromium','webkit'];
-const routes={bible:'/bible/',quran:'/quran/#read/quran-uthmani-pickthall-1930/surah-1',dhammapada:'/dhammapada/#read/dhammapada-english/ch1'};
-const mounted=(page,slug)=>page.locator({bible:'#verse-1',quran:'[data-block="ar-1-1"]',dhammapada:'#reading-text[data-book="dhammapada-english"][data-position-ready="true"]'}[slug]).first();
+const routes={bible:'/bible/',quran:'/quran/#read/quran-uthmani-pickthall-1930/surah-1',dhammapada:'/dhammapada/#read/dhammapada-english/ch1',torah:'/torah/'};
+const mounted=(page,slug)=>page.locator({bible:'#verse-1',quran:'[data-block="ar-1-1"]',dhammapada:'#reading-text[data-book="dhammapada-english"][data-position-ready="true"]',torah:'article [id="1.1.1"]'}[slug]).first();
 const counts=[];
 for(const engine of engines){
   const server=await serve();
@@ -24,7 +24,7 @@ for(const engine of engines){
     const library=await context.newPage();
     await library.goto(base+'/library/');
     await library.locator('[data-filter=sacred]').click();
-    assert.deepEqual(await library.locator('[data-edition]:visible').evaluateAll(nodes=>nodes.map(node=>node.dataset.edition)),['bible','dhammapada','quran']);
+    assert.deepEqual(await library.locator('[data-edition]:visible').evaluateAll(nodes=>nodes.map(node=>node.dataset.edition)),['bible','dhammapada','quran','torah']);
     await library.screenshot({path:new URL(`${engine}-shelf.png`,captures).pathname});
     const pages=new Map(),errors=[];
     for(const [slug,route] of Object.entries(routes)){
@@ -35,7 +35,8 @@ for(const engine of engines){
         const url=new URL(request.url());
         if(['http:','https:'].includes(url.protocol)&&!(url.origin===base&&url.pathname.startsWith(`/${slug}/`)))escaped.push(url.pathname);
       });
-      const response=await page.goto(base+route);
+      const target=slug==='torah'?await library.getByRole('link',{name:'Read The Torah',exact:true}).getAttribute('href'):route;
+      const response=await page.goto(base+target);
       assert.equal(response.status(),200);
       await mounted(page,slug).waitFor();
       await page.evaluate(()=>document.fonts.ready);
@@ -52,6 +53,17 @@ for(const engine of engines){
         const toggle=page.getByRole('button',{name:'Arabic only'});
         await toggle.click();assert.equal(await toggle.getAttribute('aria-pressed'),'true');
         await toggle.click();assert.equal(await toggle.getAttribute('aria-pressed'),'false');
+      }else if(slug==='torah'){
+        assert.equal(await page.locator('html').getAttribute('dir'),'rtl');
+        assert.ok(await page.evaluate(()=>document.fonts.check('28px Ezra')));
+        await page.locator('#settings').click();
+        await page.locator('dialog').getByRole('button',{name:/חומש רוטשילד/}).click();
+        await page.locator('dialog[open] #leaf img').waitFor();
+        await page.waitForFunction(()=>document.querySelector('#leaf img').naturalWidth===1200);
+        await page.locator('dialog').getByRole('button',{name:'מסורה',exact:true}).click();
+        assert.match(await page.locator('dialog #reading').innerText(),/ראשיכם/);
+        await page.keyboard.press('Escape');
+        await page.locator('dialog').waitFor({state:'hidden'});
       }else{
         await page.locator('[data-action=dhp-both]').click();
         await page.locator('#dhp-pi [data-block]').first().waitFor();
@@ -67,7 +79,7 @@ for(const engine of engines){
       assert.deepEqual(escaped,[],`${slug} requested an asset outside its own route`);
     }
     const scopes=await library.evaluate(async()=>(await navigator.serviceWorker.getRegistrations()).map(reg=>new URL(reg.scope).pathname).sort());
-    assert.deepEqual(scopes,['/bible/','/dhammapada/','/quran/']);
+    assert.deepEqual(scopes,['/bible/','/dhammapada/','/quran/','/torah/']);
     await stop();
     await assert.rejects(fetch(base+'/library/'));
     for(const [slug,page] of pages){

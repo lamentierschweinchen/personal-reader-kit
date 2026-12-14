@@ -218,3 +218,9 @@
 .mixed-library .cover-dhammapada img{inset:37% 21% 15%;width:58%;height:48%}
 .mixed-library .cover-bible .cover-meta,.mixed-library .cover-quran .cover-meta,.mixed-library .cover-dhammapada .cover-meta{position:absolute;inset:9% 5% auto;font:400 4.5cqw/1.1 Martian,monospace;letter-spacing:.09em}
 .mixed-library .cover-bible .cover-bottom,.mixed-library .cover-quran .cover-bottom,.mixed-library .cover-dhammapada .cover-bottom{position:absolute;inset:auto 4% 5%;font:400 4cqw/1.1 Martian,monospace;letter-spacing:.07em}
+.mixed-library .cover-torah{background:#eee3cf;color:#193e79;text-align:center;border-color:#967a50}
+.mixed-library .cover-torah:after{content:"";position:absolute;inset:4%;border:1px solid #a34a3a80;pointer-events:none}
+.mixed-library .cover-torah strong{position:absolute;inset:17% 5% auto;font:400 16cqw/1 Fell,Georgia,serif;letter-spacing:-.04em;z-index:1}
+.mixed-library .cover-torah img{position:absolute;inset:34% 10% 12%;width:80%;height:54%;object-fit:contain;filter:none;opacity:1}
+.mixed-library .cover-torah .cover-meta{position:absolute;inset:9% 5% auto;font:400 4.5cqw/1.1 Martian,monospace;letter-spacing:.09em}
+.mixed-library .cover-torah .cover-bottom{position:absolute;inset:auto 4% 5.7%;font:400 4cqw/1.1 Martian,monospace;letter-spacing:.07em}

@@ -27,7 +27,7 @@ export function readerRuntime(entry){
   assert.equal(runtime==='darwin-wallace-v1',entry.id==='darwin-wallace','The journal runtime is admitted only for its exact reviewed example');
   assert.equal(runtime==='sor-juana-v1',entry.id==='sor-juana','The bilingual correspondence runtime is admitted only for its exact reviewed example');
   assert.equal(runtime==='african-farm-v1',entry.id==='african-farm','The African Farm runtime is admitted only for its exact reviewed example');
-  assert.equal(runtime==='route-native-v1',Object.hasOwn(routeNativeReaders,entry.id),'The exact route-native runtime is admitted only for its three reviewed examples');
+  assert.equal(runtime==='route-native-v1',Object.hasOwn(routeNativeReaders,entry.id),'The exact route-native runtime is admitted only for its explicitly reviewed examples');
   return runtime;
 }
 function replace(text,from,to,count=1){

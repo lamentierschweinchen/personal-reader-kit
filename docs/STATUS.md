@@ -1,6 +1,10 @@
 # Kit status · 0.5.0
 
-## Sacred texts
+## The Torah
+
+The library’s 43rd edition contains all five books in Biblical Hebrew, organized by chapter and weekly portion. The Rothschild Pentateuch companion shows how Torah, translation, commentary, and scribal notes share one illuminated page. [Read the Torah](https://newreading.app/torah/) · [Library entry](https://newreading.app/library/torah/) · [Sources and rights](../examples/torah/docs/SOURCE-RIGHTS.md)
+
+## Sacred texts · Initial release
 
 The library has 42 editions. Use its Sacred texts shelf to find the complete ecumenical World English Bible Updated, the Qur’an in Uthmani Arabic and Pickthall’s English, and the Dhammapada in Mahāsaṅgīti Pali and Sujato’s English. The Bible includes four accounts of the feeding of the five thousand and an illuminated Genesis leaf. The Qur’an includes a leaf from Herat. The Dhammapada pairs the two readings verse by verse. [Library](https://newreading.app/library/)
 

@@ -1,9 +1,10 @@
-# Thirty-four readers and three small games
+# Reader examples and games
 
 These are complete, runnable examples of what an agent can build with the kit. Each starts with faithful reading and takes its visual character from its edition. They are separate applications, with source-aware adapters; they are not presets for the stock importer.
 
 | Reader | Character and optional companion | Source |
 | --- | --- | --- |
+| [The Torah](https://newreading.app/torah/) | All five books in Biblical Hebrew with an illuminated Rothschild Pentateuch folio | [Edition and reuse terms](torah/docs/SOURCE-RIGHTS.md) |
 | [Beowulf](beowulf/README.md) | Hall’s complete translation with an illustrated exploration of early medieval buildings, feasting, armor and making | [Source and image licenses](beowulf/docs/SOURCE-RIGHTS.md) |
 | [The Little Clay Cart](little-clay-cart/README.md) | Ryder’s complete translation with historical objects and scholarly essays | [Source and rights](little-clay-cart/docs/SOURCE-RIGHTS.md) |
 | [The Awakening](the-awakening/README.md) | The complete novel and a short reading of the calls and obligations in Chapter XVII, beside Sherwood’s 1897 etiquette manual | Chopin; [Gutenberg 160](https://www.gutenberg.org/ebooks/160); [Sherwood scan](https://archive.org/details/mannerssocialusa01sher) |
@@ -54,7 +55,7 @@ Where the edition supports faithful image export, **Make card** creates a quotat
 
 ## What is public
 
-The user selected these thirty-four reviewed editions for this public repository. The original four examples were packaged from committed source snapshots. Odyssey and Dracula add narrowly selected application files and exactly pinned prepared editions from their recorded local source commits; no independent project history, original archive, private intake, personal note, device link or browser capture was copied. [catalog.json](catalog.json) records the source revision, packaging changes, source evidence and exact reviewed build bytes. Those snapshots establish the initial editions and designs. Later reviewed maintenance is listed in `maintenanceChanges`, with updated exact build bytes; it does not silently replace the source snapshots or their rights evidence.
+The user approved each packaged edition for this public repository. The original four examples were packaged from committed source snapshots. Odyssey and Dracula add narrowly selected application files and exactly pinned prepared editions from their recorded local source commits; no independent project history, original archive, private intake, personal note, device link or browser capture was copied. [catalog.json](catalog.json) records the source revision, packaging changes, source evidence and exact reviewed build bytes. Those snapshots establish the initial editions and designs. Later reviewed maintenance is listed in `maintenanceChanges`, with updated exact build bytes; it does not silently replace the source snapshots or their rights evidence.
 
 Each example retains its edition-specific rights, fidelity and builder-feedback documents. Historical public-domain claims are scoped to the named edition and territory. Modern Folger texts retain **CC BY-NC 3.0**; admitted Wikisource and Perseus transcriptions retain **CC BY-SA 4.0**. The MIT software license does not relicense them. No declaration establishes worldwide clearance. Translations, prefaces, illustrations, publisher devices and required notices are part of that review. Code and original samples use MIT; third-party editions retain their own source terms. The examples are free independent adaptations, without source-provider endorsement. Consult [the rights guide](../docs/RIGHTS.md) before redistributing in a different territory or context.
 

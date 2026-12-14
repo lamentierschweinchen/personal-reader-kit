@@ -8,7 +8,7 @@ const expected=[
  {id:'table',label:'At the table',editions:['at-table','book-of-tea']},
  {id:'dark',label:'After dark',editions:['dracula','poe','goblin-market','pictures-after-dark']},
  {id:'outdoors',label:'Out of doors',editions:['walden','mountains','odyssey']},
- {id:'sacred',label:'Sacred texts',editions:['bible','quran','dhammapada']}
+ {id:'sacred',label:'Sacred texts',editions:['bible','quran','dhammapada','torah']}
 ];
 test('curated shelves keep deliberate memberships separate from existing edition categories',()=>{
  assert.deepEqual(libraryShelves,expected);
@@ -30,7 +30,7 @@ test('the main filters and all named shelves retain explicit toggle names',()=>{
 });
 
 test('default library order matches the physical shelf and assigns exact reset ranks',()=>{
- const expected=["alice","mountains","antigone","at-table","awakening","ballads", "bartleby", "beowulf", "beside-the-bed", "bible","book-of-tea","rome","darwin-wallace", "dhammapada","a-dolls-house","dracula", "dubliners", "poe", "flatland", "goblin-market", "writers", "inward-life","shakespeare","learning-to-see","clay-cart","douglass","nietzsche","odyssey","open-boat","pictures-after-dark","dickinson", "austen", "quran", "ancient-mariner", "woolf", "sor-juana", "african-farm", "two-halls","walden","war-and-peace","music-and-feeling", "yellow-wall-paper"];
+ const expected=["alice","mountains","antigone","at-table","awakening","ballads", "bartleby", "beowulf", "beside-the-bed", "bible","book-of-tea","rome","darwin-wallace", "dhammapada","a-dolls-house","dracula", "dubliners", "poe", "flatland", "goblin-market", "writers", "inward-life","shakespeare","learning-to-see","clay-cart","douglass","nietzsche","odyssey","open-boat","pictures-after-dark","dickinson", "austen", "quran", "ancient-mariner", "woolf", "sor-juana", "african-farm", "torah", "two-halls","walden","war-and-peace","music-and-feeling", "yellow-wall-paper"];
  const cards=[...renderLibrary(data).matchAll(/<article class="book" data-edition="([^"]+)" data-order="([0-9]+)"/g)];
  assert.deepEqual(cards.map(c=>c[1]),expected);
  assert.deepEqual(cards.map(c=>Number(c[2])),expected.map((_,i)=>i));

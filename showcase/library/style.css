@@ -255,3 +255,10 @@ dialog{padding:0;border:1px solid var(--line);background:var(--paper);color:var(
 .cover-dhammapada img{inset:37% 21% 15%;width:58%;height:48%}
 .cover-bible .cover-meta,.cover-quran .cover-meta,.cover-dhammapada .cover-meta{position:absolute;inset:9% 5% auto;font:400 4.5cqw/1.1 Martian,monospace;letter-spacing:.09em}
 .cover-bible .cover-bottom,.cover-quran .cover-bottom,.cover-dhammapada .cover-bottom{position:absolute;inset:auto 4% 5%;font:400 4cqw/1.1 Martian,monospace;letter-spacing:.07em}
+
+.cover-torah{background:#eee3cf;color:#193e79;text-align:center;border-color:#967a50}
+.cover-torah:after{content:"";position:absolute;inset:4%;border:1px solid #a34a3a80;pointer-events:none}
+.cover-torah strong{position:absolute;inset:17% 5% auto;font:400 16cqw/1 Fell,Georgia,serif;letter-spacing:-.04em;z-index:1}
+.cover-torah img{position:absolute;inset:34% 10% 12%;width:80%;height:54%;object-fit:contain;filter:none;opacity:1}
+.cover-torah .cover-meta{position:absolute;inset:9% 5% auto;font:400 4.5cqw/1.1 Martian,monospace;letter-spacing:.09em}
+.cover-torah .cover-bottom{position:absolute;inset:auto 4% 5.7%;font:400 4cqw/1.1 Martian,monospace;letter-spacing:.07em}

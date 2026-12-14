@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="reader.css">
+<link rel="preload" href="SILEOT.ttf" as="font" crossorigin>
+
+<title>תורה · The Torah</title>
+<meta name="description" content="Leningrad Codex. Read the five books by chapter or by weekly portion. On one illuminated page, see how a scribe set the Hebrew text beside its Aramaic translation, Rashi’s commentary, and notes in the margins.">
+<link rel="canonical" href="https://newreading.app/torah/">
+<meta property="og:title" content="The Torah · New reading">
+<meta property="og:description" content="Leningrad Codex. Read the five books by chapter or by weekly portion. On one illuminated page, see how a scribe set the Hebrew text beside its Aramaic translation, Rashi’s commentary, and notes in the margins.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://newreading.app/torah/">
+<meta property="og:site_name" content="New reading">
+<meta property="og:image" content="https://newreading.app/assets/social-torah.jpg?v=4f0c3a236b6d">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Torah jacket, with an illuminated Rothschild Pentateuch page, beside the title and edition details.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Torah · New reading">
+<meta name="twitter:description" content="Leningrad Codex. Read the five books by chapter or by weekly portion. On one illuminated page, see how a scribe set the Hebrew text beside its Aramaic translation, Rashi’s commentary, and notes in the margins.">
+<meta name="twitter:image" content="https://newreading.app/assets/social-torah.jpg?v=4f0c3a236b6d">
+<meta name="twitter:image:alt" content="The Torah jacket, with an illuminated Rothschild Pentateuch page, beside the title and edition details.">
+</head>
+<body>
+<header>
+<button id="jump" aria-label="תוכן העניינים"><svg viewBox="0 0 24 24"><path d="M2 5Q7 3 12 6Q17 3 22 5V20Q17 18 12 21Q7 18 2 20ZM12 6V21"/></svg><span id="place">תורה</span></button>
+<button id="notes" aria-label="הערות"><svg viewBox="0 0 24 24"><path d="M5 3H19V21L12 16L5 21Z"/></svg></button>
+<button id="settings" aria-label="אפשרויות קריאה">א<small>א</small></button>
+<button id="quiet" aria-label="קריאה שקטה"><svg viewBox="0 0 24 24"><path d="M9 4H4V9M15 4H20V9M9 20H4V15M15 20H20V15"/></svg></button>
+</header>
+<div id="warning" role="alert"></div>
+<main>
+<section id="heading"><div id="kicker"></div><h1></h1>
+<svg viewBox="0 0 280 32" width="270" aria-hidden="true">
+<path d="M0 16H100L110 6L130 26L140 16L150 26L170 6L180 16H280M60 19H95L110 10L126 26M220 19H185L170 10L154 26"/>
+<path fill="currentColor" d="M140 1L155 16L140 31L125 16ZM110 13L115 18L110 23L105 18ZM170 13L175 18L170 23L165 18Z"/>
+<path fill="var(--gold)" d="M140 7L149 16L140 25L131 16Z"/>
+</svg></section>
+<article>טוען את הספר…</article>
+<footer></footer>
+</main>
+<button id="keep" hidden>שמירת קטע</button>
+<dialog><form method="dialog"><button aria-label="סגירה"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19"/></svg></button></form>
+<div id="panel"></div><div role="alert" id="error"></div></dialog>
+<script type="module" src="reader.js"></script>
+</body>
+</html>

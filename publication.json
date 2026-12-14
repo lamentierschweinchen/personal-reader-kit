@@ -2450,7 +2450,22 @@
     "showcase/assets/social-dhammapada.jpg",
     "showcase/static-readers.mjs",
     "showcase/check-scripture.mjs",
-    "tests/showcase-build-safety.test.mjs"
+    "tests/showcase-build-safety.test.mjs",
+    "examples/torah/edition/478r.jpg",
+    "examples/torah/site/Licenses.txt",
+    "examples/torah/site/SILEOT.ttf",
+    "examples/torah/site/apple-touch-icon.png",
+    "examples/torah/site/icon-192.png",
+    "examples/torah/site/icon-512.png",
+    "examples/torah/site/icon.svg",
+    "examples/torah/site/index.html",
+    "examples/torah/site/manifest.webmanifest",
+    "examples/torah/site/reader.css",
+    "examples/torah/site/reader.js",
+    "examples/torah/edition/torah.json",
+    "examples/torah/site/sw.js",
+    "showcase/assets/social-torah.jpg",
+    "examples/torah/docs/SOURCE-RIGHTS.md"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -6049,6 +6064,18 @@
       "sha256": "646f6d1ee399f0be8fc57c16896884cf094a5d631d5080e61b336004af6cae1d",
       "provenance": "examples/dhammapada/docs/SOURCE-RIGHTS.md",
       "reason": "Exact approved Dhammapada edition input. See source credits for text and media terms."
+    },
+    {
+      "path": "examples/torah/edition/478r.jpg",
+      "sha256": "bee4546abd44f2b0e33d7c0ca3aebd1f2919ad0705b371a4eb7605c8158e4c28",
+      "provenance": "examples/torah/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact Getty Open Content image of the Rothschild Pentateuch folio 478r, CC0 1.0."
+    },
+    {
+      "path": "examples/torah/edition/torah.json",
+      "sha256": "3229515fc7fb4a3ffa713fb0cf54e222d83993904efbd2ebea64d6326f07c39e",
+      "provenance": "examples/torah/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact approved Unicode/XML Leningrad Codex Torah transcription represented as ordered reading data."
     }
   ],
   "reviewedSiteAssets": [
@@ -6519,6 +6546,12 @@
       "sha256": "2434aa95002d08eece2f0d35de2f053f64bd654c1c0d1e586c7e72aadd6d17d6",
       "provenance": "showcase/ASSETS.md",
       "reason": "The Dhammapada jacket, with dark and green letterforms on a cream field."
+    },
+    {
+      "path": "showcase/assets/social-torah.jpg",
+      "sha256": "4f0c3a236b6d476bd28c99d2a1ada28099d15c854e73f7e33fd3ad063cc19cc2",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "The Torah jacket, with an illuminated Rothschild Pentateuch page, beside the title and edition details."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -6769,6 +6802,14 @@
       "license": "examples/quran/site/AmiriQuran-OFL.txt",
       "licenseSha256": "b32e3b24e2a943b8acbf6ab8d5499bfed737d5176091b7341a8c1e7fbcdeb0fa",
       "reason": "Amiri Quran with its complete SIL OFL 1.1 notice."
+    },
+    {
+      "path": "examples/torah/site/SILEOT.ttf",
+      "sha256": "53c98ab95d2b5bd615527cdd05da42d7dd77f2690b79c043e9f90753d4930dce",
+      "provenance": "examples/torah/docs/SOURCE-RIGHTS.md",
+      "license": "examples/torah/site/Licenses.txt",
+      "licenseSha256": "cd29dbb1528a3ce89e66e76c7287b0866e93c43d49a8cf8a1c73804109c28214",
+      "reason": "Unmodified Ezra SIL with the full redistributed font notice."
     }
   ],
   "reviewedIconFiles": [
@@ -7545,6 +7586,24 @@
       "sha256": "726e66ca5441ec6556eb9e7ee3e6c78e8191acb91f88476c0a3a25c821462152",
       "provenance": "examples/dhammapada/docs/SOURCE-RIGHTS.md",
       "reason": "Original Dhammapada home-screen artwork."
+    },
+    {
+      "path": "examples/torah/site/apple-touch-icon.png",
+      "sha256": "51f873dd7b8e8e1a5f41634cbc37f8519457d313dbf7a51f8dd8ae7025220e63",
+      "provenance": "examples/torah/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Torah Home Screen artwork."
+    },
+    {
+      "path": "examples/torah/site/icon-192.png",
+      "sha256": "4eea0c1017aa5918a17a2f4d8bd187a14056058f52124b748452475c5525d3df",
+      "provenance": "examples/torah/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Torah Home Screen artwork."
+    },
+    {
+      "path": "examples/torah/site/icon-512.png",
+      "sha256": "715a7f34524db3c1aac10170dbc8b78f43cec487cdfaf2e02a9f75ace68d9061",
+      "provenance": "examples/torah/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Torah Home Screen artwork."
     }
   ]
 }

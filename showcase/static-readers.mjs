@@ -7,9 +7,10 @@ import assert from 'node:assert/strict';
 const sourceAssets = Object.freeze({
   'world-english-bible': /^(?:data\/[0-9A-Za-z_-]+\.json|catalog\.json|publisher-notice\.json|folio(?:-print)?\.jpg)$/,
   quran: /^(?:library\.json|quran-data\.xml|herat\.jpg)$/,
-  dhammapada: /^(?:library|dhammapada-(?:data|alignment))\.json$/
+  dhammapada: /^(?:library|dhammapada-(?:data|alignment))\.json$/,
+  torah: /^(?:torah\.json|478r\.jpg)$/
 });
-export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada'});
+export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada', torah:'torah'});
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 
 export function routeNativeInput(id, name) {

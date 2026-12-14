@@ -516,6 +516,18 @@
       "alt": "The Dhammapada jacket, with dark and green letterforms on a cream field.",
       "bytes": 44390,
       "sha256": "2434aa95002d08eece2f0d35de2f053f64bd654c1c0d1e586c7e72aadd6d17d6"
+    },
+    "torah": {
+      "id": "torah",
+      "file": "assets/social-torah.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "The Torah",
+      "author": "Leningrad Codex",
+      "feature": "Five books in Biblical Hebrew",
+      "alt": "The Torah jacket, with an illuminated Rothschild Pentateuch page, beside the title and edition details.",
+      "bytes": 52855,
+      "sha256": "4f0c3a236b6d476bd28c99d2a1ada28099d15c854e73f7e33fd3ad063cc19cc2"
     }
   }
 }
