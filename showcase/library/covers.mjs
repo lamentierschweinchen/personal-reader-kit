@@ -2,6 +2,7 @@
 export const cover=(b,mini=false)=>`<div class="cover cover-${b.id}${mini?' mini':''}" aria-hidden="true">${{
  'bible':'<span class="cover-meta">WORLD ENGLISH BIBLE</span><strong>The Bible</strong><img src="/bible/folio.jpg" alt=""><span class="cover-bottom">UPDATED ECUMENICAL EDITION</span>',
  'quran':'<span class="cover-meta">ARABIC · ENGLISH</span><strong>The Qur’an</strong><img src="/quran/herat.jpg" alt=""><span class="cover-bottom">UTHMANI TEXT · PICKTHALL</span>',
+ 'kant':"<span class=\"cover-meta\">SELECTED WORKS</span><strong>Immanuel<br>Kant</strong><img src=\"/kant/orrery.jpg\" alt=\"\"><span class=\"cover-bottom\">ENGLISH · DEUTSCH</span>",
  'torah':"<span class=\"cover-meta\">BIBLICAL HEBREW</span><strong>The Torah</strong><img src=\"/torah/478r.jpg\" alt=\"\"><span class=\"cover-bottom\">ROTHSCHILD PENTATEUCH</span>",
  'dhammapada':'<span class="cover-meta">PALI · ENGLISH</span><strong>Dhammapada</strong><img src="/dhammapada/icon.svg" alt=""><span class="cover-bottom">TWENTY-SIX CHAPTERS</span>',
  'darwin-wallace':'<span class="cover-meta">LINNEAN JOURNAL</span><strong>Darwin &amp;<br><em>Wallace</em></strong><img src="/darwin-wallace/icon.svg" alt=""><span class="cover-bottom">ZOOLOGY · 1858</span>',

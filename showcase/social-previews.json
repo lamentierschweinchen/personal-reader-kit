@@ -528,6 +528,18 @@
       "alt": "The Torah jacket, with an illuminated Rothschild Pentateuch page, beside the title and edition details.",
       "bytes": 52855,
       "sha256": "4f0c3a236b6d476bd28c99d2a1ada28099d15c854e73f7e33fd3ad063cc19cc2"
+    },
+    "kant": {
+      "id": "kant",
+      "file": "assets/social-kant.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "Immanuel Kant · Selected Works",
+      "author": "Immanuel Kant",
+      "feature": "Five works in English and German",
+      "alt": "Immanuel Kant’s selected works jacket, with William Pether’s print of an orrery lecture.",
+      "bytes": 63265,
+      "sha256": "23bcfa07ab25f7eab85b6853b44856890c1b0198c561f895e3fb0b4e7689ac9a"
     }
   }
 }

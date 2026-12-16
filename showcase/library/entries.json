@@ -1264,6 +1264,39 @@
         "Getty Museum · Rothschild Pentateuch"
       ],
       "rightsPath": "examples/torah/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "kant",
+      "exampleId": "kant",
+      "title": "Immanuel Kant · Selected Works",
+      "author": "Immanuel Kant",
+      "shortAuthor": "Immanuel Kant",
+      "kind": "Philosophy",
+      "language": "English and German",
+      "editionLabel": "Historical English translations · German originals",
+      "edition": "The three Critiques, Prolegomena, and Groundwork in English and German, including both German versions of the first Critique.",
+      "feature": "Five works in English and German",
+      "description": "Read Kant in English and German, compare translation choices, and follow arguments by Patricia Kitcher, Paul Guyer, and their fellow Kant scholars.",
+      "categories": [
+        "ideas",
+        "words",
+        "art"
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/ebooks/4280",
+        "https://kant.bbaw.de/de/abt-i/die-drei-kritiken",
+        "https://doi.org/10.1515/9783111544731"
+      ],
+      "sourceLabels": [
+        "Critique of Pure Reason · J. M. D. Meiklejohn",
+        "Berlin-Brandenburg Academy · The three Critiques",
+        "Knowledge, Freedom, and Taste · Kant scholarship"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "rightsPath": "examples/kant/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

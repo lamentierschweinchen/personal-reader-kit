@@ -2465,7 +2465,31 @@
     "examples/torah/edition/torah.json",
     "examples/torah/site/sw.js",
     "showcase/assets/social-torah.jpg",
-    "examples/torah/docs/SOURCE-RIGHTS.md"
+    "examples/torah/docs/SOURCE-RIGHTS.md",
+    "examples/kant/site/LICENSE.txt",
+    "examples/kant/site/bundle.mjs",
+    "examples/kant/edition/collection.json",
+    "examples/kant/site/core.mjs",
+    "examples/kant/site/db.mjs",
+    "examples/kant/site/gallery.mjs",
+    "examples/kant/site/icon-192.png",
+    "examples/kant/site/icon-512.png",
+    "examples/kant/site/index.html",
+    "examples/kant/site/kant-import.mjs",
+    "examples/kant/site/manifest.webmanifest",
+    "examples/kant/site/map.mjs",
+    "examples/kant/edition/moon.jpg",
+    "examples/kant/edition/orrery.jpg",
+    "examples/kant/site/reader.css",
+    "examples/kant/site/reader.mjs",
+    "examples/kant/edition/shell.jpg",
+    "examples/kant/site/studies.mjs",
+    "examples/kant/site/sw.js",
+    "examples/kant/site/text.mjs",
+    "examples/kant/edition/waterfall.jpg",
+    "examples/kant/site/apple-touch-icon.png",
+    "showcase/assets/social-kant.jpg",
+    "examples/kant/docs/SOURCE-RIGHTS.md"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -6076,6 +6100,36 @@
       "sha256": "3229515fc7fb4a3ffa713fb0cf54e222d83993904efbd2ebea64d6326f07c39e",
       "provenance": "examples/torah/docs/SOURCE-RIGHTS.md",
       "reason": "Exact approved Unicode/XML Leningrad Codex Torah transcription represented as ordered reading data."
+    },
+    {
+      "path": "examples/kant/edition/collection.json",
+      "sha256": "d65fc589e0eda614eb2c9949846d06ef7fffefc376332d56103b3a0ad3fb143d",
+      "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed publication edition data and separately attributed scholarship."
+    },
+    {
+      "path": "examples/kant/edition/moon.jpg",
+      "sha256": "6f7912ce7808ea7347cd9e4a9a04100fc5917de1eba4d0c7d95b6d398f23e34e",
+      "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact credited collection artwork."
+    },
+    {
+      "path": "examples/kant/edition/orrery.jpg",
+      "sha256": "d5b4834d81df118af02edf4aaf84cd02f3b4e63fcfc8c4cb8dcaa43a4b3e4a7d",
+      "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact credited collection artwork."
+    },
+    {
+      "path": "examples/kant/edition/shell.jpg",
+      "sha256": "51a6877766fe4fff2cd3dd2a17609dc39bad37ccf2d30f814862eb3a243637c8",
+      "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact credited collection artwork."
+    },
+    {
+      "path": "examples/kant/edition/waterfall.jpg",
+      "sha256": "9b9e16ee9f3148f1f5e004159da891cff8cb9ed37160e25d2b19450b59cd946a",
+      "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact credited collection artwork."
     }
   ],
   "reviewedSiteAssets": [
@@ -6552,6 +6606,12 @@
       "sha256": "4f0c3a236b6d476bd28c99d2a1ada28099d15c854e73f7e33fd3ad063cc19cc2",
       "provenance": "showcase/ASSETS.md",
       "reason": "The Torah jacket, with an illuminated Rothschild Pentateuch page, beside the title and edition details."
+    },
+    {
+      "path": "showcase/assets/social-kant.jpg",
+      "sha256": "23bcfa07ab25f7eab85b6853b44856890c1b0198c561f895e3fb0b4e7689ac9a",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "Immanuel Kant’s selected works jacket, with William Pether’s print of an orrery lecture."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -7604,6 +7664,24 @@
       "sha256": "715a7f34524db3c1aac10170dbc8b78f43cec487cdfaf2e02a9f75ace68d9061",
       "provenance": "examples/torah/docs/SOURCE-RIGHTS.md",
       "reason": "Original Torah Home Screen artwork."
+    },
+    {
+      "path": "examples/kant/site/icon-192.png",
+      "sha256": "96ffe3bfb4f01e1c5baecd4a86d80a8ed2ebcf4b7dbcfda2cdb0e1a367b6a84a",
+      "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Home Screen artwork for Immanuel Kant."
+    },
+    {
+      "path": "examples/kant/site/icon-512.png",
+      "sha256": "16f2109151e310fb93a6946624c7ef04dc58b81750bd88f9e1191507b0a7a895",
+      "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Home Screen artwork for Immanuel Kant."
+    },
+    {
+      "path": "examples/kant/site/apple-touch-icon.png",
+      "sha256": "a9b884ed90aa6d458a9cccd33cfe09e012d2d90427c5677eae9eff20d2c27cd1",
+      "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Home Screen artwork for Immanuel Kant."
     }
   ]
 }

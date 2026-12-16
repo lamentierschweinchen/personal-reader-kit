@@ -106,7 +106,13 @@ try{
     await page.locator('[data-preview="dracula"]').click();assert.equal(await page.locator('dialog').evaluate(e=>e.scrollTop),0,'A different edition starts at the top');await page.locator('.close-dialog').click();await page.locator('#contribute .button-dark').focus();assert.match(await page.locator('#contribute .button-dark').getAttribute('href'),/issues\/new\?template=edition.yml$/);
     // Browser reading storage is unaffected by catalogue actions.
     assert.deepEqual(await page.evaluate(async()=>({dbs:(await indexedDB.databases()).map(d=>d.name),local:localStorage.length,session:sessionStorage.length})),{dbs:[],local:0,session:0});
-    await page.locator('h1').click();await page.screenshot({path:fileURLToPath(new URL(`${engine}-${viewport.width}x${viewport.height}.png`,out)),fullPage:true,animations:'disabled'});
+    // Capture both ends without depending on the browser's maximum bitmap height.
+    // The layout assertions above still inspect every card in the catalogue.
+    await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+    const captureName=`${engine}-${viewport.width}x${viewport.height}`;
+    await page.screenshot({path:fileURLToPath(new URL(`${captureName}.png`,out)),animations:'disabled'});
+    await page.evaluate(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
+    await page.screenshot({path:fileURLToPath(new URL(`${captureName}-end.png`,out)),animations:'disabled'});
     const originalSize=await page.locator('.book-feature').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize));await page.evaluate(()=>document.documentElement.style.fontSize='200%');assert.ok(await page.locator('.book-feature').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize))>=originalSize*1.9);await layout(page,'200% text');await alignedCards(page,'200% text');await jacketFit(page,`${engine}/${viewport.width} enlarged`);
     assert.deepEqual(unexpected,[]);assert.deepEqual(errors,[]);receipts.push({engine,viewport,search:true,filter:true,sort:true,dialogExit:true,focusReturn:true,previewReopen:true,stableFilterWidth:true,noReadingStorage:true,...(typography?{typography}:{})});await context.close();
    }

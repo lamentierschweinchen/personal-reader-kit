@@ -8334,6 +8334,133 @@
           "sha256": "cda8bc20aad2ad69ceceb03a2764cb033c32a1dc180de2d3c2fce633c5bb168f"
         }
       ]
+    },
+    {
+      "id": "kant",
+      "title": "Immanuel Kant · Selected Works",
+      "description": "Read Kant in English and German, compare translation choices, and follow arguments by Patricia Kitcher, Paul Guyer, and their fellow Kant scholars.",
+      "directory": "examples/kant",
+      "sourceCommit": "4039def55994bbd01c5422da19b424f3ae5e62e9",
+      "sourceFileCount": 22,
+      "runtime": "route-native-v1",
+      "packagingChanges": [
+        "Exact route-mounted collection with canonical social metadata and a pinned offline shell."
+      ],
+      "rights": "docs/SOURCE-RIGHTS.md",
+      "browserCommands": [],
+      "url": "https://newreading.app/kant/",
+      "reviewedBuild": [
+        {
+          "path": "LICENSE.txt",
+          "bytes": 1317,
+          "sha256": "4a524722276a36b2438093c03dd8961f8afd65987eb603d91c5cf549e446650e"
+        },
+        {
+          "path": "bundle.mjs",
+          "bytes": 4496,
+          "sha256": "14dfd6b8dcecce836a5a18a830a3c986ec8e0193641e1a38110edeeee44673ea"
+        },
+        {
+          "path": "collection.json",
+          "bytes": 8310611,
+          "sha256": "d65fc589e0eda614eb2c9949846d06ef7fffefc376332d56103b3a0ad3fb143d"
+        },
+        {
+          "path": "core.mjs",
+          "bytes": 17935,
+          "sha256": "15700c44e8fe1aaec87be7bea0614b8fb6d91db67079c0212412d10f5e82984c"
+        },
+        {
+          "path": "db.mjs",
+          "bytes": 7266,
+          "sha256": "45e58a0e5107ba21115965fa855247cc158c488acd3ce7da838bd8dc62d3ac5e"
+        },
+        {
+          "path": "gallery.mjs",
+          "bytes": 3272,
+          "sha256": "335780fd5f1f3ad8f0ea6c7339daff07a6e31f1c9be768692cd1a62f2cbdd2f5"
+        },
+        {
+          "path": "icon-192.png",
+          "bytes": 11783,
+          "sha256": "96ffe3bfb4f01e1c5baecd4a86d80a8ed2ebcf4b7dbcfda2cdb0e1a367b6a84a"
+        },
+        {
+          "path": "icon-512.png",
+          "bytes": 34276,
+          "sha256": "16f2109151e310fb93a6946624c7ef04dc58b81750bd88f9e1191507b0a7a895"
+        },
+        {
+          "path": "index.html",
+          "bytes": 3169,
+          "sha256": "7dde4257ed81e65581d5526cab3a82588d8b1efc1c0b6c2f3ba0d406ab234fc7"
+        },
+        {
+          "path": "kant-import.mjs",
+          "bytes": 1342,
+          "sha256": "2a01fc59b4f302ccf4e3c2f5968ea7065212736f1b5c5a121c742581fb4e41d1"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 496,
+          "sha256": "7ffb92e26d5939b4fa0412cb0f330ec830702aad27732b6b6d3acdfbc562b173"
+        },
+        {
+          "path": "map.mjs",
+          "bytes": 6489,
+          "sha256": "9f9954187cce35affbf2ab971ef12aa3a8b1a485fb52900a79cf0e77649d37ab"
+        },
+        {
+          "path": "moon.jpg",
+          "bytes": 214820,
+          "sha256": "6f7912ce7808ea7347cd9e4a9a04100fc5917de1eba4d0c7d95b6d398f23e34e"
+        },
+        {
+          "path": "orrery.jpg",
+          "bytes": 861484,
+          "sha256": "d5b4834d81df118af02edf4aaf84cd02f3b4e63fcfc8c4cb8dcaa43a4b3e4a7d"
+        },
+        {
+          "path": "reader.css",
+          "bytes": 9759,
+          "sha256": "4f4d0dff738be22dd6d81a58e0755836a3985026fa7fc335f6b8c3c969f17263"
+        },
+        {
+          "path": "reader.mjs",
+          "bytes": 33412,
+          "sha256": "5942b24817ea8f44ada78b82f0514517bde756815f1ccc9a7d487eed113ac82b"
+        },
+        {
+          "path": "shell.jpg",
+          "bytes": 602110,
+          "sha256": "51a6877766fe4fff2cd3dd2a17609dc39bad37ccf2d30f814862eb3a243637c8"
+        },
+        {
+          "path": "studies.mjs",
+          "bytes": 5088,
+          "sha256": "2e55b5cce82f681e6f56bec76a7fd787f5fe45f73aa227acfae94415e5b466e7"
+        },
+        {
+          "path": "sw.js",
+          "bytes": 3702,
+          "sha256": "b0399266176a29e09ef932975beb17e45f39a43da66dcc52dda681d8e6ef8639"
+        },
+        {
+          "path": "text.mjs",
+          "bytes": 3489,
+          "sha256": "0d8f19406b7c0e9e635ecffc1067e4578fc92df0a7a5939f698e7aff2b8a9fe5"
+        },
+        {
+          "path": "waterfall.jpg",
+          "bytes": 1950811,
+          "sha256": "9b9e16ee9f3148f1f5e004159da891cff8cb9ed37160e25d2b19450b59cd946a"
+        },
+        {
+          "path": "apple-touch-icon.png",
+          "bytes": 11112,
+          "sha256": "a9b884ed90aa6d458a9cccd33cfe09e012d2d90427c5677eae9eff20d2c27cd1"
+        }
+      ]
     }
   ],
   "showcaseUrl": "https://read.lookatseel.com/"

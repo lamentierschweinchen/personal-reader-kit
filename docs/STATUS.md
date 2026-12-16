@@ -1,5 +1,9 @@
 # Kit status · 0.5.0
 
+## Immanuel Kant
+
+Read Kant in English and German, compare translation choices, and follow arguments by Patricia Kitcher, Paul Guyer, and their fellow Kant scholars. [Read the collection](https://newreading.app/kant/) · [Sources and rights](../examples/kant/docs/SOURCE-RIGHTS.md)
+
 ## The Torah
 
 The library’s 43rd edition contains all five books in Biblical Hebrew, organized by chapter and weekly portion. The Rothschild Pentateuch companion shows how Torah, translation, commentary, and scribal notes share one illuminated page. [Read the Torah](https://newreading.app/torah/) · [Library entry](https://newreading.app/library/torah/) · [Sources and rights](../examples/torah/docs/SOURCE-RIGHTS.md)

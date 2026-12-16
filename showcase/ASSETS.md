@@ -177,3 +177,5 @@ The Woolf share image renders the edition’s original navy window jacket at 120
 The reviewed scripture jackets and their `assets/social-bible.jpg`, `assets/social-quran.jpg`, and `assets/social-dhammapada.jpg` cards use the credited Genesis and Herat leaves and the original Dhammapada letterforms. [Genesis folio](https://www.clevelandart.org/art/2008.2.1.a) · [Herat folio](https://www.clevelandart.org/art/1924.746.1.b) · [Dhammapada source and artwork credits](../examples/dhammapada/docs/SOURCE-RIGHTS.md)
 
 The Torah jacket and `assets/social-torah.jpg` use the exact Getty Open Content image of the Rothschild Pentateuch, folio 478r. [Folio and attribution](https://www.getty.edu/art/collection/object/109P6A) · [Edition sources and rights](../examples/torah/docs/SOURCE-RIGHTS.md)
+
+The Kant jacket and `assets/social-kant.jpg` crop William Pether’s *A Philosopher Giving a Lecture on the Orrery*, after Joseph Wright. The National Gallery of Art marks the [object and image](https://www.nga.gov/artworks/119599-philosopher-giving-lecture-orrery) public domain.

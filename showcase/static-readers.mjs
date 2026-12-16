@@ -5,12 +5,13 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 
 const sourceAssets = Object.freeze({
+  kant: /^(?:collection\.json|orrery\.jpg|moon\.jpg|shell\.jpg|waterfall\.jpg)$/,
   'world-english-bible': /^(?:data\/[0-9A-Za-z_-]+\.json|catalog\.json|publisher-notice\.json|folio(?:-print)?\.jpg)$/,
   quran: /^(?:library\.json|quran-data\.xml|herat\.jpg)$/,
   dhammapada: /^(?:library|dhammapada-(?:data|alignment))\.json$/,
   torah: /^(?:torah\.json|478r\.jpg)$/
 });
-export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada', torah:'torah'});
+export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada', torah:'torah', kant:'kant'});
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 
 export function routeNativeInput(id, name) {
