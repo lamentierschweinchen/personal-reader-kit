@@ -1297,6 +1297,36 @@
         "url": "https://newreading.app/"
       },
       "rightsPath": "examples/kant/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "candide",
+      "exampleId": "candide",
+      "title": "Candide",
+      "author": "Voltaire",
+      "shortAuthor": "Voltaire",
+      "kind": "Fiction",
+      "language": "English",
+      "editionLabel": "Boni & Liveright · 1918",
+      "edition": "The complete anonymous English translation, with Philip Littell’s introduction and the printed notes.",
+      "feature": "Lisbon, before Candide",
+      "description": "The 1755 Lisbon earthquake tested the claim that all was well. Read Voltaire’s poem alongside his satire, with an eyewitness letter and Rousseau’s reply.",
+      "categories": [
+        "ideas",
+        "art"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://www.gutenberg.org/ebooks/19942",
+        "https://www.gutenberg.org/ebooks/64858"
+      ],
+      "sourceLabels": [
+        "Candide · 1918 English edition",
+        "Poem on the Lisbon Disaster · Joseph McCabe translation"
+      ],
+      "rightsPath": "examples/candide/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

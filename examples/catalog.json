@@ -8461,6 +8461,163 @@
           "sha256": "a9b884ed90aa6d458a9cccd33cfe09e012d2d90427c5677eae9eff20d2c27cd1"
         }
       ]
+    },
+    {
+      "id": "candide",
+      "title": "Candide",
+      "description": "The 1755 Lisbon earthquake tested the claim that all was well. Read Voltaire’s poem alongside his satire, with an eyewitness letter and Rousseau’s reply.",
+      "directory": "examples/candide",
+      "sourceCommit": "509fd7dc2f364ab341d4c93df011211704d6d4ce",
+      "sourceFileCount": 28,
+      "runtime": "route-native-v1",
+      "packagingChanges": [
+        "Exact route-mounted reader with canonical social metadata and a route-scoped offline install."
+      ],
+      "rights": "docs/SOURCE-RIGHTS.md",
+      "browserCommands": [],
+      "url": "https://newreading.app/candide/",
+      "reviewedBuild": [
+        {
+          "path": "RECOVERY-FORMAT.md",
+          "bytes": 1514,
+          "sha256": "c0485c0ddc12313ec1b05d77af34ed0d38f27ad46968e8fd8f26ed927b2063fa"
+        },
+        {
+          "path": "SOURCE-RIGHTS.md",
+          "bytes": 2119,
+          "sha256": "86953865632d593e71e59805cf62630c630317ef7433fbb580b499a220a113ad"
+        },
+        {
+          "path": "app.mjs",
+          "bytes": 91186,
+          "sha256": "956e69c632599306da24252c54710c4c8ffcae8dbaf518306fe94997f58e1776"
+        },
+        {
+          "path": "apple-touch-icon.png",
+          "bytes": 4235,
+          "sha256": "75cfcf6619d9d0de210d285ebf3cbd957062ee49fe1babce50557ffc88482784"
+        },
+        {
+          "path": "bundle.mjs",
+          "bytes": 4496,
+          "sha256": "14dfd6b8dcecce836a5a18a830a3c986ec8e0193641e1a38110edeeee44673ea"
+        },
+        {
+          "path": "candide-portrait.jpg",
+          "bytes": 317739,
+          "sha256": "1455cbbba3cf97bc4cb8fd370049c15e261bfed7d3c1c65fad57011f945eae49"
+        },
+        {
+          "path": "candide-title.png",
+          "bytes": 136104,
+          "sha256": "6eae1f88b555922e3d0a27c60818459bf2fadf56c9514d135810d9b14d51b2de"
+        },
+        {
+          "path": "core.mjs",
+          "bytes": 17935,
+          "sha256": "15700c44e8fe1aaec87be7bea0614b8fb6d91db67079c0212412d10f5e82984c"
+        },
+        {
+          "path": "db.mjs",
+          "bytes": 7265,
+          "sha256": "1f7f01856e878b952d78c7985b03454322e647bdb5fc7a4a331bb6dd05e5eda8"
+        },
+        {
+          "path": "gutenberg-candide.txt",
+          "bytes": 16901,
+          "sha256": "c65088ecc09429a5511bd9e8f8a3706f548644a5f30813e95a8321de4af6d228"
+        },
+        {
+          "path": "gutenberg-lisbon.txt",
+          "bytes": 16921,
+          "sha256": "32d542a80c3880f4471d750ad18075b01636553523d09042e0ae7a38ed92d618"
+        },
+        {
+          "path": "icon-192.png",
+          "bytes": 4444,
+          "sha256": "bf4da0f28485173b3884c4d1d9fd4e49f500b28a7c9d3cf11794971b0dd98173"
+        },
+        {
+          "path": "icon-512.png",
+          "bytes": 12578,
+          "sha256": "0b8ea64253db2931afaee5c588a5268874cf5cfde44453717ef340ce129397d9"
+        },
+        {
+          "path": "icon.svg",
+          "bytes": 297,
+          "sha256": "d5bb95b60e82d32722161ab154b5abaec678676c40f953e3cc2fd12ec8bc8646"
+        },
+        {
+          "path": "index.html",
+          "bytes": 6010,
+          "sha256": "b5181bcdae840d4337d8c26c3f69182ee003a82e4e5dccae66a7ed7bf6ce8aba"
+        },
+        {
+          "path": "library.json",
+          "bytes": 327382,
+          "sha256": "76cfdb48d2db77b0a18ac69c01100b05e4b7f647a2754ba2a8351887a28a8775"
+        },
+        {
+          "path": "library.mjs",
+          "bytes": 1088,
+          "sha256": "0e3b0d5250f5bd881c68d4882df9a4d04d86c3ea4c087d8088918e1a44f1c186"
+        },
+        {
+          "path": "lisbon-rijks.jpg",
+          "bytes": 382773,
+          "sha256": "b4bfae5f34cf9b097c6393d1d2187ae8bb2f4421a6c2e114cfe1345259200779"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 452,
+          "sha256": "d2c17357f0b72f431cee6093342ad80cdf97329a5964bedd217aa2f8175b8e68"
+        },
+        {
+          "path": "notice.mjs",
+          "bytes": 1568,
+          "sha256": "0b0b464cec00f211dc5abe6998c7e8517a2d6cad53c8101387b4af7529328ae5"
+        },
+        {
+          "path": "recovery-codec.mjs",
+          "bytes": 5365,
+          "sha256": "ed64cd81706bf63a4b9da257989910271530c8bdbdeb4963b9a53d60fcf5056c"
+        },
+        {
+          "path": "recovery-terms.mjs",
+          "bytes": 35182,
+          "sha256": "efef9bfd2abd83766376fee71f03be10cebc7111f6a3b3a7a2e7cb8559d42750"
+        },
+        {
+          "path": "share-card.css",
+          "bytes": 1800,
+          "sha256": "5eeab63b86e85fcab1f60241a50cd2616c171bbe675daecda2b4c49d9e86b188"
+        },
+        {
+          "path": "share-card.mjs",
+          "bytes": 16900,
+          "sha256": "f9a63736d6a513afb2876b716c71c842b920d3e7a8278e72130d1677d4957a5b"
+        },
+        {
+          "path": "share.mjs",
+          "bytes": 1591,
+          "sha256": "059d2dbcd48460391fbfb4195d4173a29878bf5bc2c382194a82cd70cf34635a"
+        },
+        {
+          "path": "style.css",
+          "bytes": 31105,
+          "sha256": "9f6fe6d0d9772f77938e5e055376cd25941db69a7aef7e41a5dafd49e4271321"
+        },
+        {
+          "path": "sw.js",
+          "bytes": 1721,
+          "sha256": "5bba99ba0d9d2f3e9c17db98fec707b338afdcdfa3d26fe11353380dae284836"
+        },
+        {
+          "path": "text.mjs",
+          "bytes": 3489,
+          "sha256": "0d8f19406b7c0e9e635ecffc1067e4578fc92df0a7a5939f698e7aff2b8a9fe5"
+        }
+      ]
     }
   ],
   "showcaseUrl": "https://read.lookatseel.com/"

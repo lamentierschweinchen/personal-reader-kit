@@ -179,3 +179,5 @@ The reviewed scripture jackets and their `assets/social-bible.jpg`, `assets/soci
 The Torah jacket and `assets/social-torah.jpg` use the exact Getty Open Content image of the Rothschild Pentateuch, folio 478r. [Folio and attribution](https://www.getty.edu/art/collection/object/109P6A) · [Edition sources and rights](../examples/torah/docs/SOURCE-RIGHTS.md)
 
 The Kant jacket and `assets/social-kant.jpg` crop William Pether’s *A Philosopher Giving a Lecture on the Orrery*, after Joseph Wright. The National Gallery of Art marks the [object and image](https://www.nga.gov/artworks/119599-philosopher-giving-lecture-orrery) public domain.
+
+The Candide jacket and `assets/social-candide.jpg` use original lettering and colors adapted from this reader’s entrance. The historical artwork inside the reader is credited in its [source record](../examples/candide/docs/SOURCE-RIGHTS.md).

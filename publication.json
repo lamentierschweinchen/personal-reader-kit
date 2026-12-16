@@ -2489,7 +2489,37 @@
     "examples/kant/edition/waterfall.jpg",
     "examples/kant/site/apple-touch-icon.png",
     "showcase/assets/social-kant.jpg",
-    "examples/kant/docs/SOURCE-RIGHTS.md"
+    "examples/kant/docs/SOURCE-RIGHTS.md",
+    "examples/candide/site/RECOVERY-FORMAT.md",
+    "examples/candide/site/SOURCE-RIGHTS.md",
+    "examples/candide/site/app.mjs",
+    "examples/candide/site/apple-touch-icon.png",
+    "examples/candide/site/bundle.mjs",
+    "examples/candide/edition/candide-portrait.jpg",
+    "examples/candide/edition/candide-title.png",
+    "examples/candide/site/core.mjs",
+    "examples/candide/site/db.mjs",
+    "examples/candide/site/gutenberg-candide.txt",
+    "examples/candide/site/gutenberg-lisbon.txt",
+    "examples/candide/site/icon-192.png",
+    "examples/candide/site/icon-512.png",
+    "examples/candide/site/icon.svg",
+    "examples/candide/site/index.html",
+    "examples/candide/edition/library.json",
+    "examples/candide/site/library.mjs",
+    "examples/candide/edition/lisbon-rijks.jpg",
+    "examples/candide/site/manifest.webmanifest",
+    "examples/candide/site/notice.mjs",
+    "examples/candide/site/recovery-codec.mjs",
+    "examples/candide/site/recovery-terms.mjs",
+    "examples/candide/site/share-card.css",
+    "examples/candide/site/share-card.mjs",
+    "examples/candide/site/share.mjs",
+    "examples/candide/site/style.css",
+    "examples/candide/site/sw.js",
+    "examples/candide/site/text.mjs",
+    "showcase/assets/social-candide.jpg",
+    "examples/candide/docs/SOURCE-RIGHTS.md"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -6130,6 +6160,30 @@
       "sha256": "9b9e16ee9f3148f1f5e004159da891cff8cb9ed37160e25d2b19450b59cd946a",
       "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
       "reason": "Exact credited collection artwork."
+    },
+    {
+      "path": "examples/candide/edition/candide-portrait.jpg",
+      "sha256": "1455cbbba3cf97bc4cb8fd370049c15e261bfed7d3c1c65fad57011f945eae49",
+      "provenance": "examples/candide/docs/SOURCE-RIGHTS.md",
+      "reason": "The exact artwork credited in this edition."
+    },
+    {
+      "path": "examples/candide/edition/candide-title.png",
+      "sha256": "6eae1f88b555922e3d0a27c60818459bf2fadf56c9514d135810d9b14d51b2de",
+      "provenance": "examples/candide/docs/SOURCE-RIGHTS.md",
+      "reason": "The exact artwork credited in this edition."
+    },
+    {
+      "path": "examples/candide/edition/library.json",
+      "sha256": "76cfdb48d2db77b0a18ac69c01100b05e4b7f647a2754ba2a8351887a28a8775",
+      "provenance": "examples/candide/docs/SOURCE-RIGHTS.md",
+      "reason": "The exact reviewed historical texts and source notices."
+    },
+    {
+      "path": "examples/candide/edition/lisbon-rijks.jpg",
+      "sha256": "b4bfae5f34cf9b097c6393d1d2187ae8bb2f4421a6c2e114cfe1345259200779",
+      "provenance": "examples/candide/docs/SOURCE-RIGHTS.md",
+      "reason": "The exact artwork credited in this edition."
     }
   ],
   "reviewedSiteAssets": [
@@ -6612,6 +6666,12 @@
       "sha256": "23bcfa07ab25f7eab85b6853b44856890c1b0198c561f895e3fb0b4e7689ac9a",
       "provenance": "showcase/ASSETS.md",
       "reason": "Immanuel Kant’s selected works jacket, with William Pether’s print of an orrery lecture."
+    },
+    {
+      "path": "showcase/assets/social-candide.jpg",
+      "sha256": "e25fd3a8a3dbc5069590a36103828fc1aba7ae111f2aaf89674fea95e1a65f75",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "Candide’s yellow and red jacket beside the title and its companion, the Poem on the Lisbon Disaster."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -7682,6 +7742,24 @@
       "sha256": "a9b884ed90aa6d458a9cccd33cfe09e012d2d90427c5677eae9eff20d2c27cd1",
       "provenance": "examples/kant/docs/SOURCE-RIGHTS.md",
       "reason": "Original Home Screen artwork for Immanuel Kant."
+    },
+    {
+      "path": "examples/candide/site/apple-touch-icon.png",
+      "sha256": "75cfcf6619d9d0de210d285ebf3cbd957062ee49fe1babce50557ffc88482784",
+      "provenance": "examples/candide/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Candide Home Screen artwork."
+    },
+    {
+      "path": "examples/candide/site/icon-192.png",
+      "sha256": "bf4da0f28485173b3884c4d1d9fd4e49f500b28a7c9d3cf11794971b0dd98173",
+      "provenance": "examples/candide/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Candide Home Screen artwork."
+    },
+    {
+      "path": "examples/candide/site/icon-512.png",
+      "sha256": "0b8ea64253db2931afaee5c588a5268874cf5cfde44453717ef340ce129397d9",
+      "provenance": "examples/candide/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Candide Home Screen artwork."
     }
   ]
 }

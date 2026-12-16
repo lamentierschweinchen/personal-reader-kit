@@ -4,6 +4,10 @@
 
 Read Kant in English and German, compare translation choices, and follow arguments by Patricia Kitcher, Paul Guyer, and their fellow Kant scholars. [Read the collection](https://newreading.app/kant/) · [Sources and rights](../examples/kant/docs/SOURCE-RIGHTS.md)
 
+## Candide
+
+The complete 1918 English edition, with a reading on the Lisbon earthquake and Voltaire’s poem. [Read Candide](https://newreading.app/candide/) · [Sources and rights](../examples/candide/docs/SOURCE-RIGHTS.md)
+
 ## The Torah
 
 The library’s 43rd edition contains all five books in Biblical Hebrew, organized by chapter and weekly portion. The Rothschild Pentateuch companion shows how Torah, translation, commentary, and scribal notes share one illuminated page. [Read the Torah](https://newreading.app/torah/) · [Library entry](https://newreading.app/library/torah/) · [Sources and rights](../examples/torah/docs/SOURCE-RIGHTS.md)

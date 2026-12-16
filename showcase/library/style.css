@@ -269,3 +269,11 @@ dialog{padding:0;border:1px solid var(--line);background:var(--paper);color:var(
 .cover-kant img{position:absolute;inset:44% 0 12%;width:100%;height:44%;object-fit:cover;object-position:55% 52%;filter:none;opacity:1}
 .cover-kant .cover-meta{position:absolute;inset:7% 4% auto;font:400 4.8cqw/1.1 Martian,monospace;letter-spacing:.08em}
 .cover-kant .cover-bottom{position:absolute;inset:auto 4% 5%;font:400 4.5cqw/1.1 Martian,monospace;letter-spacing:.05em}
+
+.cover-candide{background:#dfc24d;color:#29271e;border-color:#967927}
+.cover-candide:before{content:"";position:absolute;inset:23% 10% auto;height:2.5%;background:#a83125}
+.cover-candide strong{position:absolute;inset:34% 10% auto;font:400 18cqw/.96 Fell,Georgia,serif;letter-spacing:-.05em}
+.cover-candide strong b{color:#982e22;font:inherit}
+.cover-candide .cover-meta{position:absolute;inset:12% 10% auto;font:600 5cqw/1.1 Martian,monospace;letter-spacing:.13em}
+.cover-candide .cover-bottom{position:absolute;inset:51% 10% auto;font:italic 10cqw/1.15 Fell,Georgia,serif}
+.cover-candide:after{content:"";position:absolute;inset:auto 10% 12%;height:1px;background:#a83125}
