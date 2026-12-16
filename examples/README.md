@@ -6,6 +6,7 @@ These are complete, runnable examples of what an agent can build with the kit. E
 | --- | --- | --- |
 | [Immanuel Kant · Selected Works](https://newreading.app/kant/) | The three Critiques, Prolegomena, and Groundwork in English and German, including both German versions of the first Critique. | [Edition and reuse terms](kant/docs/SOURCE-RIGHTS.md) |
 | [Candide](https://newreading.app/candide/) | The complete satire and Voltaire’s poem on the Lisbon earthquake. | [Edition and reuse terms](candide/docs/SOURCE-RIGHTS.md) |
+| [Aristotle · Selected Works](https://newreading.app/aristotle/) | Eleven complete works in English and Ancient Greek, including Metaphysics and the six treatises of the Organon. | [Edition and reuse terms](aristotle/docs/SOURCE-RIGHTS.md) |
 | [The Torah](https://newreading.app/torah/) | All five books in Biblical Hebrew with an illuminated Rothschild Pentateuch folio | [Edition and reuse terms](torah/docs/SOURCE-RIGHTS.md) |
 | [Beowulf](beowulf/README.md) | Hall’s complete translation with an illustrated exploration of early medieval buildings, feasting, armor and making | [Source and image licenses](beowulf/docs/SOURCE-RIGHTS.md) |
 | [The Little Clay Cart](little-clay-cart/README.md) | Ryder’s complete translation with historical objects and scholarly essays | [Source and rights](little-clay-cart/docs/SOURCE-RIGHTS.md) |

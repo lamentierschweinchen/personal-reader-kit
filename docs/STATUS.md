@@ -8,6 +8,10 @@ Read Kant in English and German, compare translation choices, and follow argumen
 
 The complete 1918 English edition, with a reading on the Lisbon earthquake and Voltaire’s poem. [Read Candide](https://newreading.app/candide/) · [Sources and rights](../examples/candide/docs/SOURCE-RIGHTS.md)
 
+## Aristotle
+
+Read Aristotle’s works on ethics, politics, poetry, the soul, first philosophy, and logic. Four scholars trace how he reasons about concepts, appearances, and tragedy. [Read the collection](https://newreading.app/aristotle/) · [Sources and rights](../examples/aristotle/docs/SOURCE-RIGHTS.md)
+
 ## The Torah
 
 The library’s 43rd edition contains all five books in Biblical Hebrew, organized by chapter and weekly portion. The Rothschild Pentateuch companion shows how Torah, translation, commentary, and scribal notes share one illuminated page. [Read the Torah](https://newreading.app/torah/) · [Library entry](https://newreading.app/library/torah/) · [Sources and rights](../examples/torah/docs/SOURCE-RIGHTS.md)

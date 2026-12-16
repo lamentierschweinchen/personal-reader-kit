@@ -181,3 +181,5 @@ The Torah jacket and `assets/social-torah.jpg` use the exact Getty Open Content 
 The Kant jacket and `assets/social-kant.jpg` crop William Pether’s *A Philosopher Giving a Lecture on the Orrery*, after Joseph Wright. The National Gallery of Art marks the [object and image](https://www.nga.gov/artworks/119599-philosopher-giving-lecture-orrery) public domain.
 
 The Candide jacket and `assets/social-candide.jpg` use original lettering and colors adapted from this reader’s entrance. The historical artwork inside the reader is credited in its [source record](../examples/candide/docs/SOURCE-RIGHTS.md).
+
+The Aristotle jacket and `assets/social-aristotle.jpg` use original lettering and rules derived from the edition’s Greek and English title treatment.

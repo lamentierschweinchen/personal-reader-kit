@@ -2519,7 +2519,372 @@
     "examples/candide/site/sw.js",
     "examples/candide/site/text.mjs",
     "showcase/assets/social-candide.jpg",
-    "examples/candide/docs/SOURCE-RIGHTS.md"
+    "examples/candide/docs/SOURCE-RIGHTS.md",
+    "examples/aristotle/site/LICENSE",
+    "examples/aristotle/site/SOURCE-RIGHTS.md",
+    "examples/aristotle/edition/app.mjs",
+    "examples/aristotle/site/apple-touch-icon.png",
+    "examples/aristotle/site/bundle.mjs",
+    "examples/aristotle/site/core.mjs",
+    "examples/aristotle/site/db.mjs",
+    "examples/aristotle/site/icon-192.png",
+    "examples/aristotle/site/icon-512.png",
+    "examples/aristotle/site/icon.svg",
+    "examples/aristotle/site/index.html",
+    "examples/aristotle/edition/library.json",
+    "examples/aristotle/site/library.mjs",
+    "examples/aristotle/site/manifest.webmanifest",
+    "examples/aristotle/edition/plates/1000.png",
+    "examples/aristotle/edition/plates/1001.png",
+    "examples/aristotle/edition/plates/1002.png",
+    "examples/aristotle/edition/plates/1003.png",
+    "examples/aristotle/edition/plates/1004.png",
+    "examples/aristotle/edition/plates/1005.png",
+    "examples/aristotle/edition/plates/1006.png",
+    "examples/aristotle/edition/plates/1007.png",
+    "examples/aristotle/edition/plates/1008.png",
+    "examples/aristotle/edition/plates/1009.png",
+    "examples/aristotle/edition/plates/1010.png",
+    "examples/aristotle/edition/plates/1011.png",
+    "examples/aristotle/edition/plates/1012.png",
+    "examples/aristotle/edition/plates/1013.png",
+    "examples/aristotle/edition/plates/1014.png",
+    "examples/aristotle/edition/plates/1015.png",
+    "examples/aristotle/edition/plates/1016.png",
+    "examples/aristotle/edition/plates/1017.png",
+    "examples/aristotle/edition/plates/1018.png",
+    "examples/aristotle/edition/plates/1019.png",
+    "examples/aristotle/edition/plates/1020.png",
+    "examples/aristotle/edition/plates/1021.png",
+    "examples/aristotle/edition/plates/1022.png",
+    "examples/aristotle/edition/plates/1023.png",
+    "examples/aristotle/edition/plates/1024.png",
+    "examples/aristotle/edition/plates/1025.png",
+    "examples/aristotle/edition/plates/1026.png",
+    "examples/aristotle/edition/plates/1027.png",
+    "examples/aristotle/edition/plates/1028.png",
+    "examples/aristotle/edition/plates/1029.png",
+    "examples/aristotle/edition/plates/1030.png",
+    "examples/aristotle/edition/plates/1031.png",
+    "examples/aristotle/edition/plates/1032.png",
+    "examples/aristotle/edition/plates/1033.png",
+    "examples/aristotle/edition/plates/1034.png",
+    "examples/aristotle/edition/plates/1035.png",
+    "examples/aristotle/edition/plates/1036.png",
+    "examples/aristotle/edition/plates/1037.png",
+    "examples/aristotle/edition/plates/1038.png",
+    "examples/aristotle/edition/plates/1039.png",
+    "examples/aristotle/edition/plates/1040.png",
+    "examples/aristotle/edition/plates/1041.png",
+    "examples/aristotle/edition/plates/1042.png",
+    "examples/aristotle/edition/plates/1043.png",
+    "examples/aristotle/edition/plates/1044.png",
+    "examples/aristotle/edition/plates/1045.png",
+    "examples/aristotle/edition/plates/1046.png",
+    "examples/aristotle/edition/plates/1047.png",
+    "examples/aristotle/edition/plates/1048.png",
+    "examples/aristotle/edition/plates/1049.png",
+    "examples/aristotle/edition/plates/1050.png",
+    "examples/aristotle/edition/plates/1051.png",
+    "examples/aristotle/edition/plates/1052.png",
+    "examples/aristotle/edition/plates/1053.png",
+    "examples/aristotle/edition/plates/1054.png",
+    "examples/aristotle/edition/plates/1055.png",
+    "examples/aristotle/edition/plates/1056.png",
+    "examples/aristotle/edition/plates/1057.png",
+    "examples/aristotle/edition/plates/1058.png",
+    "examples/aristotle/edition/plates/1059.png",
+    "examples/aristotle/edition/plates/1060.png",
+    "examples/aristotle/edition/plates/1061.png",
+    "examples/aristotle/edition/plates/1062.png",
+    "examples/aristotle/edition/plates/1063.png",
+    "examples/aristotle/edition/plates/1064.png",
+    "examples/aristotle/edition/plates/1065.png",
+    "examples/aristotle/edition/plates/1066.png",
+    "examples/aristotle/edition/plates/1067.png",
+    "examples/aristotle/edition/plates/1068.png",
+    "examples/aristotle/edition/plates/1069.png",
+    "examples/aristotle/edition/plates/1070.png",
+    "examples/aristotle/edition/plates/1071.png",
+    "examples/aristotle/edition/plates/1072.png",
+    "examples/aristotle/edition/plates/1073.png",
+    "examples/aristotle/edition/plates/1074.png",
+    "examples/aristotle/edition/plates/1075.png",
+    "examples/aristotle/edition/plates/1076.png",
+    "examples/aristotle/edition/plates/1077.png",
+    "examples/aristotle/edition/plates/1078.png",
+    "examples/aristotle/edition/plates/1079.png",
+    "examples/aristotle/edition/plates/1080.png",
+    "examples/aristotle/edition/plates/1081.png",
+    "examples/aristotle/edition/plates/1082.png",
+    "examples/aristotle/edition/plates/1083.png",
+    "examples/aristotle/edition/plates/1084.png",
+    "examples/aristotle/edition/plates/1085.png",
+    "examples/aristotle/edition/plates/1086.png",
+    "examples/aristotle/edition/plates/1087.png",
+    "examples/aristotle/edition/plates/1088.png",
+    "examples/aristotle/edition/plates/1089.png",
+    "examples/aristotle/edition/plates/1090.png",
+    "examples/aristotle/edition/plates/1091.png",
+    "examples/aristotle/edition/plates/1092.png",
+    "examples/aristotle/edition/plates/1093.png",
+    "examples/aristotle/edition/plates/1094.png",
+    "examples/aristotle/edition/plates/1095.png",
+    "examples/aristotle/edition/plates/1096.png",
+    "examples/aristotle/edition/plates/1097.png",
+    "examples/aristotle/edition/plates/1098.png",
+    "examples/aristotle/edition/plates/1099.png",
+    "examples/aristotle/edition/plates/1100.png",
+    "examples/aristotle/edition/plates/1101.png",
+    "examples/aristotle/edition/plates/1102.png",
+    "examples/aristotle/edition/plates/1103.png",
+    "examples/aristotle/edition/plates/1104.png",
+    "examples/aristotle/edition/plates/1105.png",
+    "examples/aristotle/edition/plates/1106.png",
+    "examples/aristotle/edition/plates/1107.png",
+    "examples/aristotle/edition/plates/1108.png",
+    "examples/aristotle/edition/plates/1109.png",
+    "examples/aristotle/edition/plates/1110.png",
+    "examples/aristotle/edition/plates/1111.png",
+    "examples/aristotle/edition/plates/1112.png",
+    "examples/aristotle/edition/plates/1113.png",
+    "examples/aristotle/edition/plates/1114.png",
+    "examples/aristotle/edition/plates/1115.png",
+    "examples/aristotle/edition/plates/1116.png",
+    "examples/aristotle/edition/plates/1117.png",
+    "examples/aristotle/edition/plates/1118.png",
+    "examples/aristotle/edition/plates/1119.png",
+    "examples/aristotle/edition/plates/1120.png",
+    "examples/aristotle/edition/plates/1121.png",
+    "examples/aristotle/edition/plates/1122.png",
+    "examples/aristotle/edition/plates/1123.png",
+    "examples/aristotle/edition/plates/1124.png",
+    "examples/aristotle/edition/plates/1125.png",
+    "examples/aristotle/edition/plates/1126.png",
+    "examples/aristotle/edition/plates/1127.png",
+    "examples/aristotle/edition/plates/1128.png",
+    "examples/aristotle/edition/plates/1129.png",
+    "examples/aristotle/edition/plates/1130.png",
+    "examples/aristotle/edition/plates/1131.png",
+    "examples/aristotle/edition/plates/1132.png",
+    "examples/aristotle/edition/plates/1133.png",
+    "examples/aristotle/edition/plates/1134.png",
+    "examples/aristotle/edition/plates/1135.png",
+    "examples/aristotle/edition/plates/1136.png",
+    "examples/aristotle/edition/plates/1137.png",
+    "examples/aristotle/edition/plates/1138.png",
+    "examples/aristotle/edition/plates/1139.png",
+    "examples/aristotle/edition/plates/1140.png",
+    "examples/aristotle/edition/plates/1141.png",
+    "examples/aristotle/edition/plates/1142.png",
+    "examples/aristotle/edition/plates/1143.png",
+    "examples/aristotle/edition/plates/1144.png",
+    "examples/aristotle/edition/plates/1145.png",
+    "examples/aristotle/edition/plates/1146.png",
+    "examples/aristotle/edition/plates/1147.png",
+    "examples/aristotle/edition/plates/1148.png",
+    "examples/aristotle/edition/plates/1149.png",
+    "examples/aristotle/edition/plates/1150.png",
+    "examples/aristotle/edition/plates/1151.png",
+    "examples/aristotle/edition/plates/1152.png",
+    "examples/aristotle/edition/plates/1153.png",
+    "examples/aristotle/edition/plates/1154.png",
+    "examples/aristotle/edition/plates/1155.png",
+    "examples/aristotle/edition/plates/1156.png",
+    "examples/aristotle/edition/plates/1157.png",
+    "examples/aristotle/edition/plates/1158.png",
+    "examples/aristotle/edition/plates/1159.png",
+    "examples/aristotle/edition/plates/1160.png",
+    "examples/aristotle/edition/plates/1161.png",
+    "examples/aristotle/edition/plates/1162.png",
+    "examples/aristotle/edition/plates/1163.png",
+    "examples/aristotle/edition/plates/1164.png",
+    "examples/aristotle/edition/plates/1165.png",
+    "examples/aristotle/edition/plates/1166.png",
+    "examples/aristotle/edition/plates/1167.png",
+    "examples/aristotle/edition/plates/1168.png",
+    "examples/aristotle/edition/plates/1169.png",
+    "examples/aristotle/edition/plates/1170.png",
+    "examples/aristotle/edition/plates/1171.png",
+    "examples/aristotle/edition/plates/1172.png",
+    "examples/aristotle/edition/plates/1173.png",
+    "examples/aristotle/edition/plates/1174.png",
+    "examples/aristotle/edition/plates/1175.png",
+    "examples/aristotle/edition/plates/1176.png",
+    "examples/aristotle/edition/plates/1177.png",
+    "examples/aristotle/edition/plates/1178.png",
+    "examples/aristotle/edition/plates/1179.png",
+    "examples/aristotle/edition/plates/1180.png",
+    "examples/aristotle/edition/plates/1181.png",
+    "examples/aristotle/edition/plates/1252.png",
+    "examples/aristotle/edition/plates/1253.png",
+    "examples/aristotle/edition/plates/1254.png",
+    "examples/aristotle/edition/plates/1255.png",
+    "examples/aristotle/edition/plates/1256.png",
+    "examples/aristotle/edition/plates/1257.png",
+    "examples/aristotle/edition/plates/1258.png",
+    "examples/aristotle/edition/plates/1259.png",
+    "examples/aristotle/edition/plates/1260.png",
+    "examples/aristotle/edition/plates/1261.png",
+    "examples/aristotle/edition/plates/1262.png",
+    "examples/aristotle/edition/plates/1263.png",
+    "examples/aristotle/edition/plates/1264.png",
+    "examples/aristotle/edition/plates/1265.png",
+    "examples/aristotle/edition/plates/1266.png",
+    "examples/aristotle/edition/plates/1267.png",
+    "examples/aristotle/edition/plates/1268.png",
+    "examples/aristotle/edition/plates/1269.png",
+    "examples/aristotle/edition/plates/1270.png",
+    "examples/aristotle/edition/plates/1271.png",
+    "examples/aristotle/edition/plates/1272.png",
+    "examples/aristotle/edition/plates/1273.png",
+    "examples/aristotle/edition/plates/1274.png",
+    "examples/aristotle/edition/plates/1275.png",
+    "examples/aristotle/edition/plates/1276.png",
+    "examples/aristotle/edition/plates/1277.png",
+    "examples/aristotle/edition/plates/1278.png",
+    "examples/aristotle/edition/plates/1279.png",
+    "examples/aristotle/edition/plates/1280.png",
+    "examples/aristotle/edition/plates/1281.png",
+    "examples/aristotle/edition/plates/1282.png",
+    "examples/aristotle/edition/plates/1283.png",
+    "examples/aristotle/edition/plates/1284.png",
+    "examples/aristotle/edition/plates/1285.png",
+    "examples/aristotle/edition/plates/1286.png",
+    "examples/aristotle/edition/plates/1287.png",
+    "examples/aristotle/edition/plates/1288.png",
+    "examples/aristotle/edition/plates/1289.png",
+    "examples/aristotle/edition/plates/1290.png",
+    "examples/aristotle/edition/plates/1291.png",
+    "examples/aristotle/edition/plates/1292.png",
+    "examples/aristotle/edition/plates/1293.png",
+    "examples/aristotle/edition/plates/1294.png",
+    "examples/aristotle/edition/plates/1295.png",
+    "examples/aristotle/edition/plates/1296.png",
+    "examples/aristotle/edition/plates/1297.png",
+    "examples/aristotle/edition/plates/1298.png",
+    "examples/aristotle/edition/plates/1299.png",
+    "examples/aristotle/edition/plates/1300.png",
+    "examples/aristotle/edition/plates/1301.png",
+    "examples/aristotle/edition/plates/1302.png",
+    "examples/aristotle/edition/plates/1303.png",
+    "examples/aristotle/edition/plates/1304.png",
+    "examples/aristotle/edition/plates/1305.png",
+    "examples/aristotle/edition/plates/1306.png",
+    "examples/aristotle/edition/plates/1307.png",
+    "examples/aristotle/edition/plates/1308.png",
+    "examples/aristotle/edition/plates/1309.png",
+    "examples/aristotle/edition/plates/1310.png",
+    "examples/aristotle/edition/plates/1311.png",
+    "examples/aristotle/edition/plates/1312.png",
+    "examples/aristotle/edition/plates/1313.png",
+    "examples/aristotle/edition/plates/1314.png",
+    "examples/aristotle/edition/plates/1315.png",
+    "examples/aristotle/edition/plates/1316.png",
+    "examples/aristotle/edition/plates/1317.png",
+    "examples/aristotle/edition/plates/1318.png",
+    "examples/aristotle/edition/plates/1319.png",
+    "examples/aristotle/edition/plates/1320.png",
+    "examples/aristotle/edition/plates/1321.png",
+    "examples/aristotle/edition/plates/1322.png",
+    "examples/aristotle/edition/plates/1323.png",
+    "examples/aristotle/edition/plates/1324.png",
+    "examples/aristotle/edition/plates/1325.png",
+    "examples/aristotle/edition/plates/1326.png",
+    "examples/aristotle/edition/plates/1327.png",
+    "examples/aristotle/edition/plates/1328.png",
+    "examples/aristotle/edition/plates/1329.png",
+    "examples/aristotle/edition/plates/1330.png",
+    "examples/aristotle/edition/plates/1331.png",
+    "examples/aristotle/edition/plates/1332.png",
+    "examples/aristotle/edition/plates/1333.png",
+    "examples/aristotle/edition/plates/1334.png",
+    "examples/aristotle/edition/plates/1335.png",
+    "examples/aristotle/edition/plates/1336.png",
+    "examples/aristotle/edition/plates/1337.png",
+    "examples/aristotle/edition/plates/1338.png",
+    "examples/aristotle/edition/plates/1339.png",
+    "examples/aristotle/edition/plates/1340.png",
+    "examples/aristotle/edition/plates/1341.png",
+    "examples/aristotle/edition/plates/1342.png",
+    "examples/aristotle/edition/plates/1447.png",
+    "examples/aristotle/edition/plates/1448.png",
+    "examples/aristotle/edition/plates/1449.png",
+    "examples/aristotle/edition/plates/1450.png",
+    "examples/aristotle/edition/plates/1451.png",
+    "examples/aristotle/edition/plates/1452.png",
+    "examples/aristotle/edition/plates/1453.png",
+    "examples/aristotle/edition/plates/1454.png",
+    "examples/aristotle/edition/plates/1455.png",
+    "examples/aristotle/edition/plates/1456.png",
+    "examples/aristotle/edition/plates/1457.png",
+    "examples/aristotle/edition/plates/1458.png",
+    "examples/aristotle/edition/plates/1459.png",
+    "examples/aristotle/edition/plates/1460.png",
+    "examples/aristotle/edition/plates/1461.png",
+    "examples/aristotle/edition/plates/1462.png",
+    "examples/aristotle/edition/plates/402.png",
+    "examples/aristotle/edition/plates/403.png",
+    "examples/aristotle/edition/plates/404.png",
+    "examples/aristotle/edition/plates/405.png",
+    "examples/aristotle/edition/plates/406.png",
+    "examples/aristotle/edition/plates/407.png",
+    "examples/aristotle/edition/plates/408.png",
+    "examples/aristotle/edition/plates/409.png",
+    "examples/aristotle/edition/plates/410.png",
+    "examples/aristotle/edition/plates/411.png",
+    "examples/aristotle/edition/plates/412.png",
+    "examples/aristotle/edition/plates/413.png",
+    "examples/aristotle/edition/plates/414.png",
+    "examples/aristotle/edition/plates/415.png",
+    "examples/aristotle/edition/plates/416.png",
+    "examples/aristotle/edition/plates/417.png",
+    "examples/aristotle/edition/plates/418.png",
+    "examples/aristotle/edition/plates/419.png",
+    "examples/aristotle/edition/plates/420.png",
+    "examples/aristotle/edition/plates/421.png",
+    "examples/aristotle/edition/plates/422.png",
+    "examples/aristotle/edition/plates/423.png",
+    "examples/aristotle/edition/plates/424.png",
+    "examples/aristotle/edition/plates/425.png",
+    "examples/aristotle/edition/plates/426.png",
+    "examples/aristotle/edition/plates/427.png",
+    "examples/aristotle/edition/plates/428.png",
+    "examples/aristotle/edition/plates/429.png",
+    "examples/aristotle/edition/plates/430.png",
+    "examples/aristotle/edition/plates/431.png",
+    "examples/aristotle/edition/plates/432.png",
+    "examples/aristotle/edition/plates/433.png",
+    "examples/aristotle/edition/plates/434.png",
+    "examples/aristotle/edition/plates/435.png",
+    "examples/aristotle/edition/plates/980.png",
+    "examples/aristotle/edition/plates/981.png",
+    "examples/aristotle/edition/plates/982.png",
+    "examples/aristotle/edition/plates/983.png",
+    "examples/aristotle/edition/plates/984.png",
+    "examples/aristotle/edition/plates/985.png",
+    "examples/aristotle/edition/plates/986.png",
+    "examples/aristotle/edition/plates/987.png",
+    "examples/aristotle/edition/plates/988.png",
+    "examples/aristotle/edition/plates/989.png",
+    "examples/aristotle/edition/plates/990.png",
+    "examples/aristotle/edition/plates/991.png",
+    "examples/aristotle/edition/plates/992.png",
+    "examples/aristotle/edition/plates/993.png",
+    "examples/aristotle/edition/plates/994.png",
+    "examples/aristotle/edition/plates/995.png",
+    "examples/aristotle/edition/plates/996.png",
+    "examples/aristotle/edition/plates/997.png",
+    "examples/aristotle/edition/plates/998.png",
+    "examples/aristotle/edition/plates/999.png",
+    "examples/aristotle/site/share-card.css",
+    "examples/aristotle/site/share-card.mjs",
+    "examples/aristotle/site/share.mjs",
+    "examples/aristotle/site/style.css",
+    "examples/aristotle/site/sw.js",
+    "examples/aristotle/site/text.mjs",
+    "showcase/assets/social-aristotle.jpg",
+    "examples/aristotle/docs/SOURCE-RIGHTS.md"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -6184,6 +6549,2076 @@
       "sha256": "b4bfae5f34cf9b097c6393d1d2187ae8bb2f4421a6c2e114cfe1345259200779",
       "provenance": "examples/candide/docs/SOURCE-RIGHTS.md",
       "reason": "The exact artwork credited in this edition."
+    },
+    {
+      "path": "examples/aristotle/edition/app.mjs",
+      "sha256": "8f8d4f3e7a901340c114c78dbf80ad8033e46e0a0437d875e049d38049b07cec",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed publication edition data and separately attributed scholarship."
+    },
+    {
+      "path": "examples/aristotle/edition/library.json",
+      "sha256": "9414e8266956b1e1a2c4c569bb3503cf4022bf29a2e827d3f973045b96e557fd",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed publication edition data and separately attributed scholarship."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1000.png",
+      "sha256": "c3a73b902857b63875cc45c0a43a392d4ff00ec5bb3ae402a5d7e215f111255d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1001.png",
+      "sha256": "4e718b37b2e4ef47cf91902282d469f61d10a96798017ead1ba391fc4bddacc0",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1002.png",
+      "sha256": "bb8eaa00bad7e1507218edb9b19a2ed163e911e7f639bd3adf772f2759a633ac",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1003.png",
+      "sha256": "f325ffb64bf749aeaf98fdbae9d58c613f89c15b2689cfa7e57a6146641269e1",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1004.png",
+      "sha256": "397792be5784cf1a85c3df47f0abba71c3abdb0123cc455b00d7debdc956f89f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1005.png",
+      "sha256": "f4681f70778220ab64a7b25992cdcce731f4986b8c458544de44cb53d197b7bf",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1006.png",
+      "sha256": "40b13334e650bc3ed1ee42beb6ed3803b8d9365b0100901b071bdd27a2c05796",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1007.png",
+      "sha256": "6b02019f2ade9f7596d065e8dc2baad5bb4ba469e570fe4160077e6e9cce92f1",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1008.png",
+      "sha256": "ae36d61631b02ca2a6d57f74bf6f44bd7c971c24553b17a3b35a39b4708dd1cd",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1009.png",
+      "sha256": "fdea693b91e81e03968b368e4d046fa757bb08c12e07ab4758dbc99617f3c856",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1010.png",
+      "sha256": "8526893c0ac0670ea1fe4df6490d77db8524321245c61802e9c9438a3c864916",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1011.png",
+      "sha256": "fa42233438c4904b1d8b18b5a134bc33be8f1446303dca578a52e9dc827971ff",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1012.png",
+      "sha256": "cd033003b739a655c17a8c89188ba228d777f8679d1d1cc5577f5663d8b7e85f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1013.png",
+      "sha256": "ec7eff2e76a930a2d7ab6e79125dc8cadba2161f15ebd2e435e3d7463f2451cc",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1014.png",
+      "sha256": "c44c046f2530a928b5a7b04d770cf03c291abc7461e1402983b1df656199ec56",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1015.png",
+      "sha256": "7168e089526030cd7814cbad1be46df6de38e33d8dd473444b07059cdf4582b0",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1016.png",
+      "sha256": "ec8b736dd694b3bbe6728b3522f36f2a7bae2aa8f18c20350246a3a762112b9a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1017.png",
+      "sha256": "e7456ff0759c501f26c0f33bd7d980be1ee72eb2bf07e244428b5b666469f252",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1018.png",
+      "sha256": "8ed4ee3dcd63d6fda5734bf621871d7ebba88b2c68c90bbea5f646029670233b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1019.png",
+      "sha256": "4c73e10eb88342975c409fde35ae545868e51253ac006f9b062d57b24dee751d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1020.png",
+      "sha256": "1d8eca2449693e31820e62c5a9ed172e5b17dc25889498684f2b34fbc5207ec2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1021.png",
+      "sha256": "cccd7e706d6a91cef7c0aceb442240ebc89095ad10e180a92fdc5233319d90fc",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1022.png",
+      "sha256": "48d8556b48c65bdcf6587d733e36587820d9c9eadab43216cb9d6c627d47d7a9",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1023.png",
+      "sha256": "05206447df8653b7041634cc63d76ab1e7908eda4d6e6c8ad317be648db65344",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1024.png",
+      "sha256": "99e5676fae8f6d7b239fc46f53f73838faba540165e935687269318a5791d11d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1025.png",
+      "sha256": "d13da299b0c29e7518b732353ccf8f6f66d01ecad979ff7fb9ea21b062600892",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1026.png",
+      "sha256": "a771551fd260b2c8f50d396ffcdc7e6ac6af093f2dc7f6c5bdc84cba63dc47dd",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1027.png",
+      "sha256": "db8133ad3daaecca0c767f22f0092c416977b2ba39c8a9caf81293a39145699e",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1028.png",
+      "sha256": "6bdd405cdaefbe3af88f824a4a7c040bfb66086084159a3f8a6b929dce923ff9",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1029.png",
+      "sha256": "bf8bf115c3a605f73493b173b6dd6e991458aaa7848ef3039d9a12dd0ac60714",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1030.png",
+      "sha256": "c57f220af6381f3302a3f9cb53ffbbd0450fa9940a97dd9cf4faa1b3b9bcd34f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1031.png",
+      "sha256": "897370c8e87d443aed430d8fb8661b5200f4b03f033e5a87e9bd2793ed1d90dd",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1032.png",
+      "sha256": "b4bc6402002c3bd64844a4dd7eda53c8aae882bb0861a975d2c6965547beb094",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1033.png",
+      "sha256": "6a5519fbc7b9befb639717b6f94f340893615cc034ba74f3143c771191bcc5d5",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1034.png",
+      "sha256": "ccb648136acd485a43124be9378c4f7d635b1d76ce8405b7d44d8e09a7c83242",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1035.png",
+      "sha256": "2d6e75192c6c47858452737c08f02bcaecb224e34e9cd5cf7ade25f72d655183",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1036.png",
+      "sha256": "0a9767cfc3ea8215d6e8968880eaf239e50972885b4cef4a7a895a998d1b3216",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1037.png",
+      "sha256": "f9b32b5ec0c088ebf55a97803d90b27bbe81b5d841334ffc51726c7642f19034",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1038.png",
+      "sha256": "fe9050f871b82599824cf0aff060b852e6396f33a44e7e5f59c9ca8aa2d2b3a8",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1039.png",
+      "sha256": "73fdece92cefc792cc61f7454ba30c6a9a0220f8a993f805e1995856f03ae3f8",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1040.png",
+      "sha256": "04933d10d1c4456de3fac2a4da94963990cd281c3ff2aa3683c2ae0d14bf81db",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1041.png",
+      "sha256": "d11c7dadda07b0851b8af9cb4a250939b94bff6ea42b65578b541f960d148ba3",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1042.png",
+      "sha256": "457f3c80799932fcea18d5c10161a86a759f4e2580dd816577a974989e81e169",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1043.png",
+      "sha256": "fd213c44ae9629e414dd61171a0fc09d06908e862c4fe31162fa5f7b3220762b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1044.png",
+      "sha256": "82a467d6a8f57c911b6fa3aa6b805d5ce304bfa0f0c40dc7e48e296bc52acf8d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1045.png",
+      "sha256": "eb821b04e93be2543c0a922723048a71c78229921f20c14d07e768633b602871",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1046.png",
+      "sha256": "9db43ceba3190061596c24d6b46012fd95c44c764376fc90e535fda8b1f14bbb",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1047.png",
+      "sha256": "966b77029207f47bd82deead6ec7db1b1d52b7d1fd6fe1725156d3ba992cbec2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1048.png",
+      "sha256": "775a761803211291d313047800d0ea7d53e71e54d32aa3d1e2853de219015df6",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1049.png",
+      "sha256": "29f81954914c1fe7c8a6d51eb3be98b4fba572a534c7ac32b4144b1d4fb88a07",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1050.png",
+      "sha256": "bd86dd1b10039b961e31feccdf057ec0a4efa91807836d72e6fd6575e7da2ba3",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1051.png",
+      "sha256": "ce395b067e07a3b853fbe50296121240796d487a1991594051d9b7a12a652e00",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1052.png",
+      "sha256": "79367e508b3a445b9432d5153de07fcf64e75924a0fc1fccf7afcd999f860435",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1053.png",
+      "sha256": "9a2919fe7b64a889a4734a68af821a664ee93c54285e3fe4a94d53c1d66f4b95",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1054.png",
+      "sha256": "08ed13ca2e3a38d71d37f5f055b1fa3a813ad16b7371edecff95cb4dfd2e9216",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1055.png",
+      "sha256": "60effdb5c3e31d4ec54466073ca83f7a5e5a61e9959c8fcdb54284c24710cfc1",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1056.png",
+      "sha256": "8e20bc2961afe76ce9921e46cc7429fd2eb29cc0dd2bf6b174f87662f251b3de",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1057.png",
+      "sha256": "3ccf89c3cd571f050e3954ac4a8355090dbf0b16a3cacfe13b217f35f09e2391",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1058.png",
+      "sha256": "3eb7a69f7ec5ae2ae0936496f85e58d84e4d37890a3db25a39145025427865ac",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1059.png",
+      "sha256": "a46894065a05e5847a93c89e609432315d266f6e11f7bea5022b399c305bf3b5",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1060.png",
+      "sha256": "b8b8b47a66d153e2a54cc6eac7c49ff2ed3800f9b5bca5e24e4784e9971fb25a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1061.png",
+      "sha256": "ed83a0fe912c55029669d85102ea86d7a05bfc845168521f28bc0ba06dc7cd24",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1062.png",
+      "sha256": "bad1ccb39a7e64037c0d6ed659b91e4c02fbb3d0b40c3e704de4f7c5287ee02d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1063.png",
+      "sha256": "95210bfa3fc889150e2d83aa74881913614fba09cc2f79426ff223951826dd04",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1064.png",
+      "sha256": "ebf44f0f74f8799bd0e5401d1600cd64fa1fcc67ea87830c0dd9b7635079c74f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1065.png",
+      "sha256": "4923a9960bb16048db2685439806b37b4ff0b0ac58b8700f5ea3c47d520b57c1",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1066.png",
+      "sha256": "23f4c037dbdec35ba6419855195292f2fcbd3e4add1478d2e84bf4644dfa946e",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1067.png",
+      "sha256": "79f3c483c4fa52150ffef8fd73adf38c49c1a06f8359927f9031339f10942594",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1068.png",
+      "sha256": "1f9a658e1801cda8d346278ebb81c34e83b84891a30fdfd0142d81707e59dd87",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1069.png",
+      "sha256": "c2971fef0636a3ab96b8f88fd6221f28e306e2b81691d2acfb5d1371a33f38c2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1070.png",
+      "sha256": "6ec7f02aec31dc1211973bb2917d707ccf138a74c2e9c57aa92446565e8d9ce2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1071.png",
+      "sha256": "a298c6f189eb6f1283b41650d239b73beba438d08c97c42457518c1f3eb1112b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1072.png",
+      "sha256": "7b0b4f2bb02b2e03a425b5c27c1ac16a3941f7c39e1def51291bf222c0b8bdde",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1073.png",
+      "sha256": "f486c8c3b2b3ed2359bee6232930ea734502847e4a416bcef6dadad50c2662f0",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1074.png",
+      "sha256": "a384d7a65928fc89f48496f260e24e2a0f0c062a55510a9f6d83132bf6f3084b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1075.png",
+      "sha256": "9aaa8c3adc940441554b43d7928824644991eea202b115fc285909eca1d5bffe",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1076.png",
+      "sha256": "d4bc57d01b20c3ab8201afb6c3b537f0e42d5a388eb30a889b5276f4cad7108d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1077.png",
+      "sha256": "3d0c959f196a29f27e9fa05fdadba083f67208e6e4529ffbe72af2cf2f56da62",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1078.png",
+      "sha256": "596ff4d5b625461cbdeefbe84671edbd944e0848bcbc3b55bb33a18769007d8d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1079.png",
+      "sha256": "a0bfca1fe0e17417514e43194192359768f880ec94334d797789fc905e98f47d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1080.png",
+      "sha256": "e79a345ca47dab802c603f63b41fc910d2edda35cd648a68eb467f402a82dd18",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1081.png",
+      "sha256": "70b3aa03e777472c7281671c6c884d659e9c057eb8ebdf9f8194c4e1503e9628",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1082.png",
+      "sha256": "986a35311e052262fba77cb1225a45b910ccb926136ddaab44414e81ef8908dc",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1083.png",
+      "sha256": "cf7faada75236bba1d27da00a86de83b03442bbad9ed4904af00f5f842faff57",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1084.png",
+      "sha256": "61d63b87bf3a929b3a4a2f2977196b55e87299fe91b9cdaed6d9a9d8b40cfaba",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1085.png",
+      "sha256": "b9567f19113a8104fa02eaa27569093a89c0a8e25b3e0c7bac4d9719e57b3814",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1086.png",
+      "sha256": "c3be3cfe3342d291a25836270d18b20e2494723b251f7c44386d8f2b3d0591db",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1087.png",
+      "sha256": "403326ec5ddc893bf62af330ff5ed82aed4034fe47133d1a4f348bb00348e9fa",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1088.png",
+      "sha256": "ddd274b29954254b7446eeb1e25554893868e9f47612b1faca6cb90ceb4f6956",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1089.png",
+      "sha256": "daf011c904bafa270ede46c99cbed27023cf0efb24d902d1799890cf80eae6c6",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1090.png",
+      "sha256": "cd8469c96ee8cb6fc24c69fcdc43d5faa8a390bec1d1dde867878d45cb6684a9",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1091.png",
+      "sha256": "a4384da5edda4c93fc05220cc96ec215cb7009884b6e6db4a28c239affb6f317",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1092.png",
+      "sha256": "bae95d5a4d86182fa7ed0d21e7c02529ac84363bf28b2b7b0ec21cb68dc58a98",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1093.png",
+      "sha256": "628cb1f3d7a2244e7bca5f56fe8cb139ed2055550ec0b228a5eba5b7cad1bebd",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1094.png",
+      "sha256": "cba7303f50149af146c3b48d0d6efadd575513563de153dd5f70eef96a287371",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1095.png",
+      "sha256": "c6c03f480ab2cd184976420deb87df2c30a33050b8d315fdf5f8cc7e3c224f23",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1096.png",
+      "sha256": "fe3221eb63ad488a6e022b03b4a63c25ff9a7760991c89c9b3af7d17feb0f365",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1097.png",
+      "sha256": "02e51c6a5f0aca2506746c56ea29c691c4d75e928e4ae2d6a415038d304099fc",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1098.png",
+      "sha256": "72477f507ace107e999816da8f8527626dec584ed8209c6b322e3964781357ba",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1099.png",
+      "sha256": "82b11617b9d95aab60e41beab9c9c8eec218a8ecec0c634139588699329c91ac",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1100.png",
+      "sha256": "d09c9c02a5e5430249a078ffbc6aa0dfe68fdb22e0a74ed128e360fa5fab15e7",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1101.png",
+      "sha256": "7011c07a4f1d210a4f315ecda0cff7f90578854b66f9772c69f9ea722b0d0f02",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1102.png",
+      "sha256": "8d0abb2e44b4fbe9b816f79e0ac7e903cc4f625d9c524a7ea2a023cd08ff664a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1103.png",
+      "sha256": "f167777a9d51b7e489fe5ec4c9cff40eca742b81d887d60bb1f8b59c2a6da3e2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1104.png",
+      "sha256": "b775a7348d9d91f91392549c66d21fd6af7ed7346bd88cc7b2e789c2676f396b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1105.png",
+      "sha256": "9048f695a4b39977e3c069128038347c10bb310dcf67260f4ddcdf0e576e5552",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1106.png",
+      "sha256": "8c690f8dd70703f9a8501c4dc00f4c0937bcb1629705c463f55da15c7bf0a2e0",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1107.png",
+      "sha256": "3a496f1d0ca28c504b2dc5f9478c93176d4f77055f336c1755305758dab982ec",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1108.png",
+      "sha256": "e2c07f1f293a8a63c5114d2fbabd123f496e513d4ade6da6b476c115137a9841",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1109.png",
+      "sha256": "c149ad673f520ecf29ce78131784e066b1ae5e5d4b1103f1aafb91c0f2314ce3",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1110.png",
+      "sha256": "3c2bfddee5be14d47a9a129c7b8ccb64597b8afeb5908a13e4e8c463dc1b8aae",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1111.png",
+      "sha256": "974da11f675d0de93be5558d66e82380ce4fa826ef3f0bd20635d26b207c68e6",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1112.png",
+      "sha256": "3dd0aef56f0338131cb7e3f5bc546bd2223764b4dec2ae89b3df4349ae62664a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1113.png",
+      "sha256": "9b90492ac08c8b2a20124b2b991657d79f83ca163e6a5d19d20148cff9f1346f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1114.png",
+      "sha256": "075fbe6990d037baf66ec31e44a9fdccc87009a4516840eac976bcd0362aae5f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1115.png",
+      "sha256": "df9a9f4b30a2ea3a895487dfcb1f3c0d8612155a12466f9c2bc26db190fefb51",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1116.png",
+      "sha256": "b6ce206e6d16c26de12eb2210a39ac6e393be708489d91b2eeba9211d393c49a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1117.png",
+      "sha256": "4287d7c3f66e4abccdc031bd0a466dfaf1601cc8693f87a09196db205081114f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1118.png",
+      "sha256": "a038ed488b22e6a7ff42e799e2810271e220289f74070d462d5fe796ccfc494a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1119.png",
+      "sha256": "1465eaeb8d654e504ca03416c4445f20b639b5a78b6486b8b0cceb862cfecbe0",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1120.png",
+      "sha256": "77a8e29d58b31e341aa14d8fa01f060f2863870aed39830a7fbea55a996e2791",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1121.png",
+      "sha256": "9e9424c06ede75ffdb45521b380d2f19ca20333ace883646e6334efdd5dd96fc",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1122.png",
+      "sha256": "27ccdcd14b6cf3b9387415cf14ffdb449851b2793a14a35d6c9ff409dece9e84",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1123.png",
+      "sha256": "12431b6cd26451768d5102d58b9a8cf253fb2043720c6bf5a7819031db5b6527",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1124.png",
+      "sha256": "2319e2fec9392e6edb94a4c546985387e0d4ca5b00e50d2d2217c444f9fd40cb",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1125.png",
+      "sha256": "1103df9b78f9c4ed03eab10b91a341a5060dbbf6920638ae1ed0dc633c57cc62",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1126.png",
+      "sha256": "90c4ee40b50f8b90f9e0df306b37adc3ed95ee7fb35d0b0f51b6c547b75321a6",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1127.png",
+      "sha256": "265d507cd8bd0384ec9583f3e243944edcafea6d18c917c2d399f6c2ac44e027",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1128.png",
+      "sha256": "10b89e601565f482ab815618c7dd610a5672c7009e8ce42839da9c2623cc4812",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1129.png",
+      "sha256": "9e1a1d5e58b5e407c1fb534de13610425e3f917889449fed93a65ac49ccf1256",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1130.png",
+      "sha256": "219f8833ee917cb7c65ade67bedccdabaf6436492be0269fc3a10e0784c243b6",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1131.png",
+      "sha256": "dd319dc4d33a31c0c2acaf75bfbad6d9c8f5d51abf0ec0c4ed055d169c9f7d4a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1132.png",
+      "sha256": "b1a1197a398afc4788060b61a06b72063d2536b0770c61250d1ab41306237de6",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1133.png",
+      "sha256": "d4e2d1a4b7182abc9909c9ee5817739f56d787d75afde34c99dacdeb540db68f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1134.png",
+      "sha256": "b869f62b0b86d08d3ab132dee4bb916298bbdee00f444c4acf38deb0beab2185",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1135.png",
+      "sha256": "49837a6e8c69ee09ecd5611eb50a204d5ca61941bb443bdf70f6529b6d90c4ae",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1136.png",
+      "sha256": "4c8b80b0287deaee06dfacf0f4ffdd264167492d56bdcfd599b63f0b614de37b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1137.png",
+      "sha256": "8562858704a3d847648ca3d9b0ba0c52c9b50305d56f9f9634c7a5a0f3cd977b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1138.png",
+      "sha256": "c9b1983baf41fa07ce1f9a09ea499cde7d7f43b7e8189eed357e1f8ac40d3236",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1139.png",
+      "sha256": "3b5704519fe01f1952324ef79f012ecce5d7710872003d41685d83d50eea5a9b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1140.png",
+      "sha256": "01623999d76e9b1d029e598a76dd643bab09bbf7c014664f958d50b6a6f8a799",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1141.png",
+      "sha256": "213b0fd78f59188de9d29353ddfdf0cce1cabd927ddaf9ebbff8083aa3c091ad",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1142.png",
+      "sha256": "116427ec626453c7e5dabaf028f62358d6a678e5447ad2ed3a8dc4a3f6ac2a70",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1143.png",
+      "sha256": "25d383cf9178cb45a7935ce05426401289309753f2a910252617c6fbcf9f48e0",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1144.png",
+      "sha256": "8a86ce36eb06156eea080edec633a26656165d81ec6bcae9c4abf28a5c6148c9",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1145.png",
+      "sha256": "2b6048dca532a5735a3ec04415b417d2a06f8931012c5a89e75d114d173f95a0",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1146.png",
+      "sha256": "37d163b8f301b83c8d28262b7270757f2c97877383ec5e62ce5b4c665a5a5722",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1147.png",
+      "sha256": "c647aae3b1dfc0d0a29f3fa5a917fb06b6f9cd63ed659768df949c857ce48063",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1148.png",
+      "sha256": "d608724046729be9e1147f465d40496a4413892c05cea7822716875e1733a427",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1149.png",
+      "sha256": "0d4997c145e49fff890c838d088564970df8c196c53563c05d869eb30ec8f615",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1150.png",
+      "sha256": "ba8b8aa0e48e77fa70d14158769c3c1f487fdaa282908b25eee5682f44b6bb99",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1151.png",
+      "sha256": "eee1b6c539f92aa0b3cbb13db202a7303917687796dcaa25d5debba88a6d8257",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1152.png",
+      "sha256": "6e55eda1a7382e6d4d6756a356d18b6beeae3e803ee3330c84bbd46c9870ce7f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1153.png",
+      "sha256": "016b018466f8c1712821f086a4aaf8af52eaefe10d72de40fd9f79b054f38f6d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1154.png",
+      "sha256": "c593c91962a564da8d790735757792c8eaa1dd0341a08fe8abc4a97a89fa723e",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1155.png",
+      "sha256": "2163aeb19b48d248c1ad41ed50530d3521cd2f5e0ce75de2ce56e2c8cc10b3db",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1156.png",
+      "sha256": "27fcb52c02d4b37a56e28d491ab72db3b4eb4fd61c6696230f18f27de4d61c3f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1157.png",
+      "sha256": "c11df6e075ef2615bec109918aa993bc3caa965d06031b8e0180371a6561480b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1158.png",
+      "sha256": "899e2253746d6aec57eb6022e78acd20621f21f9a9206fd932eb1b2066eed795",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1159.png",
+      "sha256": "5ecc40a1dbf22f9dc39eed4a87bd6a4d681c91331d6312428ef3482e815d77b3",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1160.png",
+      "sha256": "76477a2b9768b28f81ad1cf8cbea242379db3ae2258419ea242ed71264f725de",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1161.png",
+      "sha256": "a72e467b0a80fdee65c7901f1c8e1b9247979a39caad8376aaa54a1b32786db6",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1162.png",
+      "sha256": "4970c7aa07524138faad7aeb225aba4051a7eb9b2f1c56472e7fd05e579f7e07",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1163.png",
+      "sha256": "94461df08f99c0b6c2353bdbc35f2ce52e56bae45f5b74a7bce96a6185f05764",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1164.png",
+      "sha256": "ad483877f8d263de8b48a96725d2cad1f85f0808a502ce80200040afc7dff357",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1165.png",
+      "sha256": "f1a8bfc93f2e4cd36459a3c55a594f317f608fd0043238dbd384b5bb64f12009",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1166.png",
+      "sha256": "3a610bf16de44f2ecd23d40b1bdba03b5204ab22365d59ab117aba0ab019090c",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1167.png",
+      "sha256": "2fe756707a3babfb9f769927f015106b78ab9992afdef50a9209e42dba8e11df",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1168.png",
+      "sha256": "91e45d22076af6b53e66e4880ffe153704170d89ce0f00b06c007f33ac4140ba",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1169.png",
+      "sha256": "d46d432a6e9b5d0b29151e70c456c9eab8b952ddebab710e3c8cfc8842d13ab2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1170.png",
+      "sha256": "508a01d49389cd4c3f18bb12045ecdd5de5273b2d194b8a19e9940b67f9410e1",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1171.png",
+      "sha256": "7aa68849dd917a8cc8703717aaa06fca02abd4f7cc893772e3beae3727ad51fc",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1172.png",
+      "sha256": "683948a1e0a19eb3c7a8eca6d758623dd7fb6fbd41d11851468e807be8876f98",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1173.png",
+      "sha256": "23de54e2d3025a13297a8119c63ea590babceca50356c9475f25c463d6229a79",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1174.png",
+      "sha256": "535f219a8090fb1c3a93a9be27b97c32702abd63ebb8bc586f8b49e86d372f74",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1175.png",
+      "sha256": "68f01fb55b2d180494f6f658bdcccf9dfd968e5a8a9f535f7aed4851230f638e",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1176.png",
+      "sha256": "523fe9af2380b0ecc7934373cce603ee619c301def5e08bc17490e5a908431a5",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1177.png",
+      "sha256": "2f0553c0209651e1f2d5fac37335e787cf632c566362e5ddd1713de733e3a136",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1178.png",
+      "sha256": "b4b0352eff28667d53a43b780d94a4b53fb600d6a4a9889a2b8e00c40addfe77",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1179.png",
+      "sha256": "4ce51cc4c65ad7cbbdeb4d463fcdc17811b6e4d000e0986067780048f2a24a9c",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1180.png",
+      "sha256": "5b26b83bda160cd3406fa7fd1d70de438efde3b65e1da43ad10b30460e1c0234",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1181.png",
+      "sha256": "23a1f12a3eb86d770cc7a20f9a851ca88c8728732047df35dd07ed29468d1a80",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1252.png",
+      "sha256": "0ad2add855f35d20216d99db655b069f0ddae765220ecf43783f853f9417ee73",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1253.png",
+      "sha256": "a8937a899679f5500e71b4ea0b0be97bc6569c6be11c576f0bd976fe5dfa7bb5",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1254.png",
+      "sha256": "24e3eeab7a9ab5bb21fe7c77c58a58a69728ca7b422c29d3d76b83b340a71e9c",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1255.png",
+      "sha256": "49647117953ab65f6229b46e3f8c96cbe74eeb84c4e6ca4c295ef2a8d3ce33b2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1256.png",
+      "sha256": "d871218b71f2456c75b231b2b26bc637a5a549996f5a7c4bfad17815d42febfd",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1257.png",
+      "sha256": "9a287d8848712cff6f9976e9b99a9ffca4cc1ecafc286bfcb95894c3e641e1c2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1258.png",
+      "sha256": "a25da65ee2ef4112a8c6b8e5dc109d457aab7637e708d4bbd96959515ea3b90c",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1259.png",
+      "sha256": "4f63192f01e64fdb972eac15e86afb30731d2dd06fa3e331516bbee2e01a1df8",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1260.png",
+      "sha256": "e86fddb8f16ea39d3538abc22b138d8e7e93a8e7f83ff9c8c61a164973011f90",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1261.png",
+      "sha256": "ad3e4cd3d9f18a4797958e6c76f3634360075b9ba76c3167bef3c9f3b5519e2b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1262.png",
+      "sha256": "21ed2f8d45c81638f202ebdfa1bbd1c9304bc4ccddbabd2f229f5a86abbee11f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1263.png",
+      "sha256": "32d8248dd1b4ea03ea9139ce75b18867bdada80972bda066e0a71becd8a832d7",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1264.png",
+      "sha256": "86796511d1f81a1e16265e773f77eff0720e41b0b3e89531c0f9415406aa5276",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1265.png",
+      "sha256": "4db560af3b7befec9d827d780ce3f38e8cb4317d57b19dde680069671575b3cb",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1266.png",
+      "sha256": "14c37164a8c5d63be2596b20524276fc7db27de88bca9e2ff8c185665f9d6027",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1267.png",
+      "sha256": "1a243d654b2cc9db56732d05d7fca29c165c8535eb5172750a0625fd395fdd0d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1268.png",
+      "sha256": "5944b4bb3e20d0744dbd6bdf13a49b7f98e03740a43af3bcf82858def1cc7d11",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1269.png",
+      "sha256": "0ed511f10b61c4ff985399ed8a819f3ad72b5080a9c77806d88ba62f0fc7c299",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1270.png",
+      "sha256": "f813885543e122fb50d228039a5f03e54b160035afc8536fa564320c27c29bfe",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1271.png",
+      "sha256": "099da0a25b8c548a0c26def08f3b34ddafc655748a2585c4ec8c565d61cacc36",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1272.png",
+      "sha256": "795b26ce61d41fa1ab710b43e5f894b7a5d466b01bd7e3604de29b4844fe2d76",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1273.png",
+      "sha256": "29a686ded4f68af50ddcdcbd0bf45d905e59da155fc34b4d54058df7ea07b1d1",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1274.png",
+      "sha256": "8228c803f1ddede5bd5604c2026f74e2bf36d6ef114b36102a39bc4a90aa7992",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1275.png",
+      "sha256": "9015237a3cf2fb98bd41764d9768cdbaa0d310ebc43af8e05e8ff235aecdb691",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1276.png",
+      "sha256": "4d648d4569465c394ff81c49a08543a896a2e7a8e6db3b5704dcc4167c59aa1c",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1277.png",
+      "sha256": "4c5b452f557760a88c2e4ef5fa77ad4b9711dfa2ecd71911b59b5647733e430c",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1278.png",
+      "sha256": "b7a0b8c006240933d4a78a9720be2145d8628d0cba327e80a1ec11de25c453e4",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1279.png",
+      "sha256": "c0fe6e84654bb105e8fa417ca79583260f320cbc3a1ccccdbd80b64daa0f175c",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1280.png",
+      "sha256": "a946544e240b4d978079e4798e9245cd0b08a61dc97b71fbbc7f0e21cd213287",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1281.png",
+      "sha256": "222e64aa3293dfdc7bb80b33e6c7813673881396311a5be71109d5d6ca6f85ff",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1282.png",
+      "sha256": "12059e6ab657d6e8e14f9e5cb03f3391026124526feedce988107b17c615637b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1283.png",
+      "sha256": "20dfa7460f76fbae85312b832ed8b405608f828f15ec8e7512899697636eb458",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1284.png",
+      "sha256": "429f6c22e82d0acee0f027c116bcce80287d304a79aee67d4009c494a49b7e2e",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1285.png",
+      "sha256": "c515d8abb21542fb6d8598f6a399428d17b8fedef5aaec970122eedeab257dd8",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1286.png",
+      "sha256": "7af05102ee5010daf848565062d8ecf7e8c658ad3d0dce894bdaf4188084cf6a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1287.png",
+      "sha256": "ddc86430a042ddabcd6d5e4d9cba0923dc38d64869863a0deef59785eb5cff35",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1288.png",
+      "sha256": "bda217b4b4494b571d1eb6569aec5c2946108fcc5b59f3814d71ce01013a3e88",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1289.png",
+      "sha256": "423045b4075006f373ab4d8cd1d9ba9ddfff76643629998852eda3c097566803",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1290.png",
+      "sha256": "ac5b667b32c4d3cfe888ec3992e558eaf78181ca0aaa66678a9a29d8497b27b1",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1291.png",
+      "sha256": "ee29e6b8df1e5c464b3d1ff410b6c7ff76007ae9b24317e9a4ee22f358e454e7",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1292.png",
+      "sha256": "a804de86f263164041348653c2d498bbc1356e0252c8f0ebdee99f2ccc712449",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1293.png",
+      "sha256": "0eae89c1070bd3d44e767c47540d74352a36abd7675dfbbe44bb823563501271",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1294.png",
+      "sha256": "d1bb5f17b5cefec8eab7e6d4308266030d4c67af2686cb8f17fe541408765915",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1295.png",
+      "sha256": "81218339bacd134c6745d63bdcea24ffa2ce6213ed6ec5892a9ba5e89c23979f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1296.png",
+      "sha256": "a7d579a3d8a70e8ad8c3b6295e2d3e1395656cd714c642d533fb441e369a2219",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1297.png",
+      "sha256": "6365820357c2eb31c2533b79da24a99d3ee230da498b9327945caa386efee526",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1298.png",
+      "sha256": "c784319a85039adf6761ad47a77858673741159abbba85dd4d3530666d57e0e9",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1299.png",
+      "sha256": "523692834ebee42c78d9d0041d07ef9064247040700357482e27cdbae14ab068",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1300.png",
+      "sha256": "431c6c9631d432f8d0ff38fe1594635f62b131f2c49600f6db26152e831b8cbf",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1301.png",
+      "sha256": "8f7349f318a989694ffceb67e6e48124ea4486334b9a22ee13cfac1b7e0020e8",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1302.png",
+      "sha256": "90a249374a73f55dc1ff3ad82dc27f525f50d6471eaf0b6c99d5aaba4c5b1195",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1303.png",
+      "sha256": "534996bb12f6f25340743fa0fec5bf78296893378b5d164aaea38ae1463729a3",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1304.png",
+      "sha256": "6cfe2442d37e2e632d0f59a147fa1a804c61c37cc34b07124e944f972ac0474d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1305.png",
+      "sha256": "02eb71fc56ca0709f8537634758ff6f8deb4b41cab31f5ce4448ffb7b3924320",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1306.png",
+      "sha256": "16caf8e734d9de7159dfd955161a9e55d678bb7124cfb9284367d80116e1038a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1307.png",
+      "sha256": "632f6066d075ea9a57e397011061fa82704c1ad241c7af23bf03d1e79aba8d36",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1308.png",
+      "sha256": "bd643d40166936b402e113e34592d4741bce1870d07d5b8b9080ac15b6502e27",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1309.png",
+      "sha256": "a4b21e0ad06834e3c17640c3717b0e7fbcf9c94240e0814f603bb0f3628786cf",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1310.png",
+      "sha256": "58416c4a0495a30bade99669184cb316b7423fa2a3593ee05aafae61dd872343",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1311.png",
+      "sha256": "1b3478e66bec56d7458e5696027b7375b6cb675b31a8836c13f99b7f8008c19d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1312.png",
+      "sha256": "5c4696e7325028a553405e31143b924d4cff03a4d9526daaf59b93db986a6d84",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1313.png",
+      "sha256": "c80f748a76c01051fb85c9d0f227759f8c3740810827dfbaa6984ca607517637",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1314.png",
+      "sha256": "912746116797861af6a185b8dcfd5243277d851d5915d273b812f91701f3a6eb",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1315.png",
+      "sha256": "06f250a1eccc4dabec63e1762a57e0a106ed28ef3359226a868d236e8b509557",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1316.png",
+      "sha256": "b43d85d70930651e83bee84a4e26e7b19ad8325ae2e8bfdde975950c5607ee67",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1317.png",
+      "sha256": "d16e845f02976ab4f1eb7ea72ac9c0494dd4c67f8e8800edeeebb9fb24590e17",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1318.png",
+      "sha256": "5de985151231864fdf1e98c70c58948602c246ed9e17934fd306ab7e0f05d2e3",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1319.png",
+      "sha256": "43ecf9dea4da59e0bac153324c6c5e674dfdf8a6c78b442a4162d9e6cf341888",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1320.png",
+      "sha256": "1394d95e1efdb0c4577fa1ca0ea4c7551e7b28099b7c59d95a5e4d37f6d370eb",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1321.png",
+      "sha256": "35d718d395593c7834de248c0a9da94c4d79dcf11414d6316233da6b258e7e89",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1322.png",
+      "sha256": "6282a9edb62385d05298bbd443a4f73cc7cf140280ba642be4ab814a50b5008e",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1323.png",
+      "sha256": "e43778029859c7cd047e5cf3b11b526a34312773e83522c778a668a26d74261d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1324.png",
+      "sha256": "0441b64cc121e9641b930515c69a075c99902c39a975f563b77e61500a9f078a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1325.png",
+      "sha256": "03fa73b0da4d071c7770b6b452641de06f6751347bd350f7e298d334650cd8ef",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1326.png",
+      "sha256": "e9ce49ae66ad86a76926f6b19c4c5571a4233ef7aef67ee083988f20a9fd22ef",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1327.png",
+      "sha256": "f2cf26eb924bc786d76fa063ee14b61c5220f36a10448018a838f35bc1fbd3cf",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1328.png",
+      "sha256": "9793369dcf7063494170fc3d5881cbedf55b399daa93a6deb8581cd06ea52207",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1329.png",
+      "sha256": "0831156aa1dd6ab28f5fa847d02295ae79de954cb72d0be926add8ca639f3b10",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1330.png",
+      "sha256": "0f09e4f18a56b9ca6d7f42e48b93e61da1114fd8ea16766583fcb9c55538e6fe",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1331.png",
+      "sha256": "4cda75b012a7440373ca8389bbebada94079f95e0e24d83eebd6a7a45d1fa7f3",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1332.png",
+      "sha256": "e0f1d5f0bd9f96f90e8f8527de12fd300143f48c5e233ba82917bf9787ba3de6",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1333.png",
+      "sha256": "3e0efae62695c6b43ff4af46d06daa1824681a69f9e6979e7b29c3fefcbbbf4d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1334.png",
+      "sha256": "ba5a804b677b78de4ffec7aaa93433804211b90bb72c756d7d0bb906e2fe4709",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1335.png",
+      "sha256": "6d982fe3670a3c52187533ef4f03bee35291c688f837ae1173d4846f14fd4867",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1336.png",
+      "sha256": "2aae27bc7069bb9030ce79b516734342a4f6e181f74198d3aa77e4fc4e87c617",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1337.png",
+      "sha256": "be6fce6833e3413641a2026b81f56c538a694fd58cd4a3d8e8ec0f54b22dfc82",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1338.png",
+      "sha256": "c23798c48b96abed7db3f564b7eb40b9034135dcce07e1369bb9dfed72c19840",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1339.png",
+      "sha256": "adb759ba8ccb7b572e2bec40a638c04838436c7112a7eeb98edfcd4d7d9634ac",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1340.png",
+      "sha256": "62af70fd48dd9e8bdb63da41483164dedd28d115083bcad9c2dba9ed7ada3bd6",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1341.png",
+      "sha256": "b3bca14eb2a3ae777541508ebbabc390fee94f9f3bf3be11601dd973f144509f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1342.png",
+      "sha256": "c1f6edb07dc5d22291b48ac91cb76121d1b2eab2991520d59820f111508a02cf",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1447.png",
+      "sha256": "88cccdb0fc366c230e4f4479d250be008aee81b90102549ee4bc5e24da792610",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1448.png",
+      "sha256": "38d021df795b075b803a01436230a65a061afb0eac6b5873e2de086daa4c4bec",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1449.png",
+      "sha256": "a500fed4e956d3d11adf4f1b001f01efeda6d0148d2e81efa6c77471364158f4",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1450.png",
+      "sha256": "893d909fb5885686a2bd20859f54e5713fb9221449f94da547a945c5231ffa57",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1451.png",
+      "sha256": "7e3973ec2ec996bbf18574e852cf6aba68a3e8704b2a6055fbe568005ee876e4",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1452.png",
+      "sha256": "12dd04cfeb14a7096ccff95c6584689e22aecad356ee2f15afb01a89a1bd73ff",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1453.png",
+      "sha256": "bc2682eec38133a7672dec85f04a9820cd899e67d4f769ac2a5ab90cfa73d1f3",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1454.png",
+      "sha256": "8946d106ca85829de4650e5787fc3d27b98b6e9bc24b1a82dc97f05144d4732f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1455.png",
+      "sha256": "55b427c02f64dbaadf5123b0860b177d30e59768f9c82f1f9a7344f5ddc0e521",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1456.png",
+      "sha256": "fe201f3159b381dde6a8c9bb66f42a0c165ce842b18e2f2b1657efe8d7cca65c",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1457.png",
+      "sha256": "d5e4ded573bc9b95bbdb40de5ff035e42b2f2bdb11d2714e548260b45f84ce83",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1458.png",
+      "sha256": "8b71e06d9634ef75271da6bc3aed5f4dc103f44e29f2ace2c3d6a9ca2c19c793",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1459.png",
+      "sha256": "9fc8f03399d6784525b58ee35b0f746ae994a4ba6672a4e68922c52fbbf4cd63",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1460.png",
+      "sha256": "14bf5fc1f64e68337de4aedff5afc3fdad1d8c933d8140049b5ab6b111c9e2da",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1461.png",
+      "sha256": "3b2a84a780eade7f6c2945b6238862b585402d2735dc2334f562191991101504",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/1462.png",
+      "sha256": "fb1976f5f7d42c89b5c6dc59845fa661a0fbbc5f0eb8807324e45e6e09c8c094",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/402.png",
+      "sha256": "cbf2745be579a8cd6138cc29c6a50ecc1c5cb74499ec78521dc46743d1149969",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/403.png",
+      "sha256": "e2d45a9bb894a45dd7b190faefc775bed49cd3a75223720a05183dbd9ea1d92f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/404.png",
+      "sha256": "bcb208a71e7ab34a2c7acd9efc1d8d489831f4bba774300ace66d0a11bd609b0",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/405.png",
+      "sha256": "aebe937ad5af5d0897d4dc8cc7d24f489a6bf08b4e95759bb0a57f681b39a434",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/406.png",
+      "sha256": "509d35c09094be77e7d62a4c5d48989cae2ad3ceb0dd012a45fff08cd95011d1",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/407.png",
+      "sha256": "fb189513b88349c831aeffa53abf8c48856e02f4687582bd5ba39694343b9167",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/408.png",
+      "sha256": "22b9ea28d100b280786f1bf0cda4c03937c8c8aca6b9dc4dc883dcbc730da1b5",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/409.png",
+      "sha256": "c0f196a6c26d4c4d6df8835135218bb82bbebb48b38a5a20d40cfc397aca9fed",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/410.png",
+      "sha256": "c6e5d06d8a18af49a3fadea56c2189ec61baf1d238b33815e878851df4a61241",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/411.png",
+      "sha256": "7a47aebbbd0cd4bb8dcf6b3908552574735f00eaea1d419d750ab3079d04f126",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/412.png",
+      "sha256": "46888a01c1a5ab9810f0c7d0911a459f2aa77c2791b1cca29569e0520754e264",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/413.png",
+      "sha256": "d0e3eda35f2a054b3b9d138369d0cbd3a4ff3d7b96e48b97943c70a30bc4e762",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/414.png",
+      "sha256": "1ac1b2c9a1feab470832c75cb278c139c9ac2889f370edfe33b482bab1b0e95e",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/415.png",
+      "sha256": "c264ce27f913f269295ee515874017811b39cf802f4905e8d397ee577f400666",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/416.png",
+      "sha256": "344fbb1e7aecdb2bed59fed0c17d55368342e90057184dbeb9938faf13255ac7",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/417.png",
+      "sha256": "478cb176a5b03409bb57f56a6d6c5fa520e85031c5e9554a8dff411f9dc11065",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/418.png",
+      "sha256": "bc38a750eb65f66c83cc7107319392809eec945f249ee8d390e727fd307ff5e4",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/419.png",
+      "sha256": "a7a350b3fd558de34ec0990f308eac0edfa5e3a3d41eb0d0b5c173fde31a27a4",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/420.png",
+      "sha256": "8ccdf5060c382e1a423fb9e29da412b660170bca117f3518044c1b3104d80c3a",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/421.png",
+      "sha256": "16e70895f417dbe932e3652af7527f4296d7ce981087588c1dddc170f1d16185",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/422.png",
+      "sha256": "2d88039a626677ba31e071f7b88a7d54e375265e92a277b872fa7661b351cc0b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/423.png",
+      "sha256": "42c3d53c6574d397018c93403797fdb12e5551a74c52fc431644ef301dec68cd",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/424.png",
+      "sha256": "a6e52ac8656b892061df34d097975504f1a3f6891ec5a9023e361c9ff197fc17",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/425.png",
+      "sha256": "266e19dda870927c3f8cb53e514c11a3939efd8a72b8d37c657836fa08a1e0ae",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/426.png",
+      "sha256": "96ff2c3546b5d6008d01fec18e52492729f3f60e16f57d9b304fcb17568b0367",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/427.png",
+      "sha256": "06084184266a9398428b098efe8f2cb1d7775788c38574e8061c66f0460d30ec",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/428.png",
+      "sha256": "c0636f09925735d811d70c2f1f5313e6b92a58154d20aa2c58e7b03c426be88e",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/429.png",
+      "sha256": "906cb608fd89c5fffd3160ade9f7b5176334f7f0b6b9a0bd75ace7d2f3ab24fe",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/430.png",
+      "sha256": "c2706fe3e6b7bedff4a1de84b78400ed0bbd0bf3752da3939be5358116009445",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/431.png",
+      "sha256": "1cae29ad8ad44ee1b615996f160fc998feb41b342c95902c0703c9fa19c089c2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/432.png",
+      "sha256": "b994d663b861a9d043b61874e76e849349c63776aba0c8947c5a51d5170187a0",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/433.png",
+      "sha256": "8d9f995bfc177ee583072d0f14a00093f74c2083fac0e42d439872fb5974c8c2",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/434.png",
+      "sha256": "60ce41b13b535255b4f360f57eb308974c0f51d34f8ccf894296a010015fba8b",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/435.png",
+      "sha256": "6b9d2e35c38695aec65db61d792990c95d7fdd45e3024e3b9fc23e2c84e76f17",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/980.png",
+      "sha256": "47be4806071800d93a448c1a366ae0290b4e1d8a9c12fa2358743cc864a88cb7",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/981.png",
+      "sha256": "82df0aa225a24932b0f72e0f5cb9563532e6c7cbe01b77a0909636c359fc1e55",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/982.png",
+      "sha256": "168058d5c459b10ca15c969537084e81d09f3c473c1fb890be956a04b2e87510",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/983.png",
+      "sha256": "a09fc8bc22a613256635164975decb389e29d350d88d20d52c9a3a7d48a638bc",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/984.png",
+      "sha256": "0d337290db271f35a6b9f7a886b5eb32fe1b648c90072da31add9e134170c653",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/985.png",
+      "sha256": "e6d1470543a0dd7f23dc5e9d92aad6fcef4dbd20bb2a12b7b0d85ce2af225901",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/986.png",
+      "sha256": "6171d707231b87b14c77faff90fef36dde516dd73ed03b0950bb801c76f9431f",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/987.png",
+      "sha256": "137d1c260841c6d3d6984ccb2ef9ac494a5d093f88807f0fc57c9697ee637ab9",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/988.png",
+      "sha256": "a1fcbba878da9acc52e0cdffcc5630f53a0ec00dce8c516819351c87b8d83a55",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/989.png",
+      "sha256": "6e4db81b3f4612f55bc3691773fe44e72684371fd0517a1e4acb88bdb966eea7",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/990.png",
+      "sha256": "1bccfbc1fb977b347f8f1de5cc82e455142ee21e79bb1235a3bb9162457f33df",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/991.png",
+      "sha256": "cf96691bf605fa8d6ae5285080d43450a1c195c3ed57b58d5817b6511cd3b01e",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/992.png",
+      "sha256": "f003a557a4ed7dfa4a25196fb72ea3c9ab67aed79004808c1de3bf25ca2f6a17",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/993.png",
+      "sha256": "06b35e60c92ba345a30c8067c7c6e1efd68bd2e175357c89db1e899b85ea2ea5",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/994.png",
+      "sha256": "a1594ec84ea7001a7296f0e27847179a5593fe3826dcc20a9a99c06c29a9460d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/995.png",
+      "sha256": "4cb4bc17ef69a95f04f1cdc94c5712476bdefad3a3c8f0d4d06d3946efae128d",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/996.png",
+      "sha256": "593b24ec2caee5c041e5d22fee43b7678bfb4132c766877445873cfde3afd1c1",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/997.png",
+      "sha256": "7e1a9f6dabfe2d986f114a588bdfbf66190957340a339503806863dfce1fbe72",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/998.png",
+      "sha256": "d79f2d01f60fe26404eb0b0bdb87d35c56e88fa9dfd539a73a97cf20c429b3ac",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/aristotle/edition/plates/999.png",
+      "sha256": "54e5c0fe201823cf01aaae2374166c601669ea10d87aef6198d27a0f0ff3c0d7",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
     }
   ],
   "reviewedSiteAssets": [
@@ -6672,6 +9107,12 @@
       "sha256": "e25fd3a8a3dbc5069590a36103828fc1aba7ae111f2aaf89674fea95e1a65f75",
       "provenance": "showcase/ASSETS.md",
       "reason": "Candide’s yellow and red jacket beside the title and its companion, the Poem on the Lisbon Disaster."
+    },
+    {
+      "path": "showcase/assets/social-aristotle.jpg",
+      "sha256": "ffc859138cff4e14e6fa0895108777a95403660ec8672a8bbd6113114d609cec",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "Aristotle’s pale green Selected Works jacket, with his name in Greek and English."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -7760,6 +10201,24 @@
       "sha256": "0b8ea64253db2931afaee5c588a5268874cf5cfde44453717ef340ce129397d9",
       "provenance": "examples/candide/docs/SOURCE-RIGHTS.md",
       "reason": "Original Candide Home Screen artwork."
+    },
+    {
+      "path": "examples/aristotle/site/apple-touch-icon.png",
+      "sha256": "c80458bf7ce9deb097a722916dba1fc3ef2285121bc3da3fa47af53d6a8a8ea5",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Home Screen artwork for Aristotle."
+    },
+    {
+      "path": "examples/aristotle/site/icon-192.png",
+      "sha256": "0808a5b6f321d2ca2122315ff342dc5dba78784fa7b21c8aa8b0bf779da19c50",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Home Screen artwork for Aristotle."
+    },
+    {
+      "path": "examples/aristotle/site/icon-512.png",
+      "sha256": "89744513fd62d971de28b8efbb9e685880f7c4ddd399d6d21260d453dc8cb7e5",
+      "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Home Screen artwork for Aristotle."
     }
   ]
 }

@@ -1327,6 +1327,38 @@
         "Poem on the Lisbon Disaster · Joseph McCabe translation"
       ],
       "rightsPath": "examples/candide/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "aristotle",
+      "exampleId": "aristotle",
+      "title": "Aristotle · Selected Works",
+      "author": "Aristotle",
+      "shortAuthor": "Aristotle",
+      "kind": "Philosophy",
+      "language": "English and Ancient Greek",
+      "editionLabel": "Historical English translations · Greek text and facsimiles",
+      "edition": "Eleven complete works in English and Ancient Greek, including Metaphysics and the six treatises of the Organon.",
+      "feature": "Eleven works in English and Greek",
+      "description": "Read Aristotle’s works on ethics, politics, poetry, the soul, first philosophy, and logic. Four scholars trace how he reasons about concepts, appearances, and tragedy.",
+      "categories": [
+        "ideas",
+        "words"
+      ],
+      "sourceUrls": [
+        "https://catalogue.bnf.fr/ark:/12148/cb300275910",
+        "https://doi.org/10.1017/9781009369596.009",
+        "https://doi.org/10.1017/S0009838821000938"
+      ],
+      "sourceLabels": [
+        "Octavius Freire Owen · Organon, 1853",
+        "Richard McKirahan · Concepts and concept formation",
+        "Hilde Vinje · The tragic hero"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "rightsPath": "examples/aristotle/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

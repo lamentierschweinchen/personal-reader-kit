@@ -552,6 +552,18 @@
       "alt": "Candide’s yellow and red jacket beside the title and its companion, the Poem on the Lisbon Disaster.",
       "bytes": 48924,
       "sha256": "e25fd3a8a3dbc5069590a36103828fc1aba7ae111f2aaf89674fea95e1a65f75"
+    },
+    "aristotle": {
+      "id": "aristotle",
+      "file": "assets/social-aristotle.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "Aristotle · Selected Works",
+      "author": "Aristotle",
+      "feature": "Eleven works in English and Greek",
+      "alt": "Aristotle’s pale green Selected Works jacket, with his name in Greek and English.",
+      "bytes": 48464,
+      "sha256": "ffc859138cff4e14e6fa0895108777a95403660ec8672a8bbd6113114d609cec"
     }
   }
 }

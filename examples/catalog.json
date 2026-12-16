@@ -8618,6 +8618,1838 @@
           "sha256": "0d8f19406b7c0e9e635ecffc1067e4578fc92df0a7a5939f698e7aff2b8a9fe5"
         }
       ]
+    },
+    {
+      "id": "aristotle",
+      "title": "Aristotle · Selected Works",
+      "description": "Read Aristotle’s works on ethics, politics, poetry, the soul, first philosophy, and logic. Four scholars trace how he reasons about concepts, appearances, and tragedy.",
+      "directory": "examples/aristotle",
+      "sourceCommit": "34d82f20d3b73485bda09cd34e2ccc742125505e",
+      "sourceFileCount": 363,
+      "runtime": "route-native-v1",
+      "packagingChanges": [
+        "Exact route-mounted collection with canonical social metadata and a pinned offline shell."
+      ],
+      "rights": "docs/SOURCE-RIGHTS.md",
+      "browserCommands": [],
+      "url": "https://newreading.app/aristotle/",
+      "reviewedBuild": [
+        {
+          "path": "LICENSE",
+          "bytes": 1317,
+          "sha256": "4a524722276a36b2438093c03dd8961f8afd65987eb603d91c5cf549e446650e"
+        },
+        {
+          "path": "SOURCE-RIGHTS.md",
+          "bytes": 10865,
+          "sha256": "3295c392dfa600645cfe1d52900cccb94070091761392190f36d8df362e54b5a"
+        },
+        {
+          "path": "app.mjs",
+          "bytes": 609470,
+          "sha256": "8f8d4f3e7a901340c114c78dbf80ad8033e46e0a0437d875e049d38049b07cec"
+        },
+        {
+          "path": "apple-touch-icon.png",
+          "bytes": 6476,
+          "sha256": "c80458bf7ce9deb097a722916dba1fc3ef2285121bc3da3fa47af53d6a8a8ea5"
+        },
+        {
+          "path": "bundle.mjs",
+          "bytes": 4496,
+          "sha256": "14dfd6b8dcecce836a5a18a830a3c986ec8e0193641e1a38110edeeee44673ea"
+        },
+        {
+          "path": "core.mjs",
+          "bytes": 17935,
+          "sha256": "15700c44e8fe1aaec87be7bea0614b8fb6d91db67079c0212412d10f5e82984c"
+        },
+        {
+          "path": "db.mjs",
+          "bytes": 7272,
+          "sha256": "f672181c903f6a0f1f3c21f0bdeeb3cd2c058f8cdfa07a9d29c4ef07fc4e8704"
+        },
+        {
+          "path": "icon-192.png",
+          "bytes": 6972,
+          "sha256": "0808a5b6f321d2ca2122315ff342dc5dba78784fa7b21c8aa8b0bf779da19c50"
+        },
+        {
+          "path": "icon-512.png",
+          "bytes": 12505,
+          "sha256": "89744513fd62d971de28b8efbb9e685880f7c4ddd399d6d21260d453dc8cb7e5"
+        },
+        {
+          "path": "icon.svg",
+          "bytes": 442,
+          "sha256": "7e37b3c86d384897a84c9635288e3038f2abdf4e225f6df1e0b4e166224f6462"
+        },
+        {
+          "path": "index.html",
+          "bytes": 4869,
+          "sha256": "66fbda685b26614f99afe8c5d265e4d85508eeba9014938ce43f9424f68e8245"
+        },
+        {
+          "path": "library.json",
+          "bytes": 5084716,
+          "sha256": "9414e8266956b1e1a2c4c569bb3503cf4022bf29a2e827d3f973045b96e557fd"
+        },
+        {
+          "path": "library.mjs",
+          "bytes": 1088,
+          "sha256": "0e3b0d5250f5bd881c68d4882df9a4d04d86c3ea4c087d8088918e1a44f1c186"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 473,
+          "sha256": "31c2d09b51c563c3e45021ac0f9cd57fa919d8ae42e42aed328138fb75c59825"
+        },
+        {
+          "path": "plates/1000.png",
+          "bytes": 260703,
+          "sha256": "c3a73b902857b63875cc45c0a43a392d4ff00ec5bb3ae402a5d7e215f111255d"
+        },
+        {
+          "path": "plates/1001.png",
+          "bytes": 261333,
+          "sha256": "4e718b37b2e4ef47cf91902282d469f61d10a96798017ead1ba391fc4bddacc0"
+        },
+        {
+          "path": "plates/1002.png",
+          "bytes": 261197,
+          "sha256": "bb8eaa00bad7e1507218edb9b19a2ed163e911e7f639bd3adf772f2759a633ac"
+        },
+        {
+          "path": "plates/1003.png",
+          "bytes": 254134,
+          "sha256": "f325ffb64bf749aeaf98fdbae9d58c613f89c15b2689cfa7e57a6146641269e1"
+        },
+        {
+          "path": "plates/1004.png",
+          "bytes": 270101,
+          "sha256": "397792be5784cf1a85c3df47f0abba71c3abdb0123cc455b00d7debdc956f89f"
+        },
+        {
+          "path": "plates/1005.png",
+          "bytes": 272343,
+          "sha256": "f4681f70778220ab64a7b25992cdcce731f4986b8c458544de44cb53d197b7bf"
+        },
+        {
+          "path": "plates/1006.png",
+          "bytes": 266195,
+          "sha256": "40b13334e650bc3ed1ee42beb6ed3803b8d9365b0100901b071bdd27a2c05796"
+        },
+        {
+          "path": "plates/1007.png",
+          "bytes": 270670,
+          "sha256": "6b02019f2ade9f7596d065e8dc2baad5bb4ba469e570fe4160077e6e9cce92f1"
+        },
+        {
+          "path": "plates/1008.png",
+          "bytes": 272807,
+          "sha256": "ae36d61631b02ca2a6d57f74bf6f44bd7c971c24553b17a3b35a39b4708dd1cd"
+        },
+        {
+          "path": "plates/1009.png",
+          "bytes": 284848,
+          "sha256": "fdea693b91e81e03968b368e4d046fa757bb08c12e07ab4758dbc99617f3c856"
+        },
+        {
+          "path": "plates/1010.png",
+          "bytes": 278785,
+          "sha256": "8526893c0ac0670ea1fe4df6490d77db8524321245c61802e9c9438a3c864916"
+        },
+        {
+          "path": "plates/1011.png",
+          "bytes": 265999,
+          "sha256": "fa42233438c4904b1d8b18b5a134bc33be8f1446303dca578a52e9dc827971ff"
+        },
+        {
+          "path": "plates/1012.png",
+          "bytes": 265571,
+          "sha256": "cd033003b739a655c17a8c89188ba228d777f8679d1d1cc5577f5663d8b7e85f"
+        },
+        {
+          "path": "plates/1013.png",
+          "bytes": 269615,
+          "sha256": "ec7eff2e76a930a2d7ab6e79125dc8cadba2161f15ebd2e435e3d7463f2451cc"
+        },
+        {
+          "path": "plates/1014.png",
+          "bytes": 268797,
+          "sha256": "c44c046f2530a928b5a7b04d770cf03c291abc7461e1402983b1df656199ec56"
+        },
+        {
+          "path": "plates/1015.png",
+          "bytes": 278188,
+          "sha256": "7168e089526030cd7814cbad1be46df6de38e33d8dd473444b07059cdf4582b0"
+        },
+        {
+          "path": "plates/1016.png",
+          "bytes": 284039,
+          "sha256": "ec8b736dd694b3bbe6728b3522f36f2a7bae2aa8f18c20350246a3a762112b9a"
+        },
+        {
+          "path": "plates/1017.png",
+          "bytes": 270377,
+          "sha256": "e7456ff0759c501f26c0f33bd7d980be1ee72eb2bf07e244428b5b666469f252"
+        },
+        {
+          "path": "plates/1018.png",
+          "bytes": 277222,
+          "sha256": "8ed4ee3dcd63d6fda5734bf621871d7ebba88b2c68c90bbea5f646029670233b"
+        },
+        {
+          "path": "plates/1019.png",
+          "bytes": 280016,
+          "sha256": "4c73e10eb88342975c409fde35ae545868e51253ac006f9b062d57b24dee751d"
+        },
+        {
+          "path": "plates/1020.png",
+          "bytes": 274601,
+          "sha256": "1d8eca2449693e31820e62c5a9ed172e5b17dc25889498684f2b34fbc5207ec2"
+        },
+        {
+          "path": "plates/1021.png",
+          "bytes": 266293,
+          "sha256": "cccd7e706d6a91cef7c0aceb442240ebc89095ad10e180a92fdc5233319d90fc"
+        },
+        {
+          "path": "plates/1022.png",
+          "bytes": 267129,
+          "sha256": "48d8556b48c65bdcf6587d733e36587820d9c9eadab43216cb9d6c627d47d7a9"
+        },
+        {
+          "path": "plates/1023.png",
+          "bytes": 265817,
+          "sha256": "05206447df8653b7041634cc63d76ab1e7908eda4d6e6c8ad317be648db65344"
+        },
+        {
+          "path": "plates/1024.png",
+          "bytes": 279727,
+          "sha256": "99e5676fae8f6d7b239fc46f53f73838faba540165e935687269318a5791d11d"
+        },
+        {
+          "path": "plates/1025.png",
+          "bytes": 257568,
+          "sha256": "d13da299b0c29e7518b732353ccf8f6f66d01ecad979ff7fb9ea21b062600892"
+        },
+        {
+          "path": "plates/1026.png",
+          "bytes": 274156,
+          "sha256": "a771551fd260b2c8f50d396ffcdc7e6ac6af093f2dc7f6c5bdc84cba63dc47dd"
+        },
+        {
+          "path": "plates/1027.png",
+          "bytes": 283884,
+          "sha256": "db8133ad3daaecca0c767f22f0092c416977b2ba39c8a9caf81293a39145699e"
+        },
+        {
+          "path": "plates/1028.png",
+          "bytes": 275232,
+          "sha256": "6bdd405cdaefbe3af88f824a4a7c040bfb66086084159a3f8a6b929dce923ff9"
+        },
+        {
+          "path": "plates/1029.png",
+          "bytes": 286545,
+          "sha256": "bf8bf115c3a605f73493b173b6dd6e991458aaa7848ef3039d9a12dd0ac60714"
+        },
+        {
+          "path": "plates/1030.png",
+          "bytes": 284517,
+          "sha256": "c57f220af6381f3302a3f9cb53ffbbd0450fa9940a97dd9cf4faa1b3b9bcd34f"
+        },
+        {
+          "path": "plates/1031.png",
+          "bytes": 277471,
+          "sha256": "897370c8e87d443aed430d8fb8661b5200f4b03f033e5a87e9bd2793ed1d90dd"
+        },
+        {
+          "path": "plates/1032.png",
+          "bytes": 281085,
+          "sha256": "b4bc6402002c3bd64844a4dd7eda53c8aae882bb0861a975d2c6965547beb094"
+        },
+        {
+          "path": "plates/1033.png",
+          "bytes": 286569,
+          "sha256": "6a5519fbc7b9befb639717b6f94f340893615cc034ba74f3143c771191bcc5d5"
+        },
+        {
+          "path": "plates/1034.png",
+          "bytes": 281226,
+          "sha256": "ccb648136acd485a43124be9378c4f7d635b1d76ce8405b7d44d8e09a7c83242"
+        },
+        {
+          "path": "plates/1035.png",
+          "bytes": 271159,
+          "sha256": "2d6e75192c6c47858452737c08f02bcaecb224e34e9cd5cf7ade25f72d655183"
+        },
+        {
+          "path": "plates/1036.png",
+          "bytes": 271117,
+          "sha256": "0a9767cfc3ea8215d6e8968880eaf239e50972885b4cef4a7a895a998d1b3216"
+        },
+        {
+          "path": "plates/1037.png",
+          "bytes": 274603,
+          "sha256": "f9b32b5ec0c088ebf55a97803d90b27bbe81b5d841334ffc51726c7642f19034"
+        },
+        {
+          "path": "plates/1038.png",
+          "bytes": 288440,
+          "sha256": "fe9050f871b82599824cf0aff060b852e6396f33a44e7e5f59c9ca8aa2d2b3a8"
+        },
+        {
+          "path": "plates/1039.png",
+          "bytes": 279314,
+          "sha256": "73fdece92cefc792cc61f7454ba30c6a9a0220f8a993f805e1995856f03ae3f8"
+        },
+        {
+          "path": "plates/1040.png",
+          "bytes": 285531,
+          "sha256": "04933d10d1c4456de3fac2a4da94963990cd281c3ff2aa3683c2ae0d14bf81db"
+        },
+        {
+          "path": "plates/1041.png",
+          "bytes": 287233,
+          "sha256": "d11c7dadda07b0851b8af9cb4a250939b94bff6ea42b65578b541f960d148ba3"
+        },
+        {
+          "path": "plates/1042.png",
+          "bytes": 277271,
+          "sha256": "457f3c80799932fcea18d5c10161a86a759f4e2580dd816577a974989e81e169"
+        },
+        {
+          "path": "plates/1043.png",
+          "bytes": 295298,
+          "sha256": "fd213c44ae9629e414dd61171a0fc09d06908e862c4fe31162fa5f7b3220762b"
+        },
+        {
+          "path": "plates/1044.png",
+          "bytes": 289896,
+          "sha256": "82a467d6a8f57c911b6fa3aa6b805d5ce304bfa0f0c40dc7e48e296bc52acf8d"
+        },
+        {
+          "path": "plates/1045.png",
+          "bytes": 279036,
+          "sha256": "eb821b04e93be2543c0a922723048a71c78229921f20c14d07e768633b602871"
+        },
+        {
+          "path": "plates/1046.png",
+          "bytes": 277566,
+          "sha256": "9db43ceba3190061596c24d6b46012fd95c44c764376fc90e535fda8b1f14bbb"
+        },
+        {
+          "path": "plates/1047.png",
+          "bytes": 276389,
+          "sha256": "966b77029207f47bd82deead6ec7db1b1d52b7d1fd6fe1725156d3ba992cbec2"
+        },
+        {
+          "path": "plates/1048.png",
+          "bytes": 285545,
+          "sha256": "775a761803211291d313047800d0ea7d53e71e54d32aa3d1e2853de219015df6"
+        },
+        {
+          "path": "plates/1049.png",
+          "bytes": 282077,
+          "sha256": "29f81954914c1fe7c8a6d51eb3be98b4fba572a534c7ac32b4144b1d4fb88a07"
+        },
+        {
+          "path": "plates/1050.png",
+          "bytes": 274825,
+          "sha256": "bd86dd1b10039b961e31feccdf057ec0a4efa91807836d72e6fd6575e7da2ba3"
+        },
+        {
+          "path": "plates/1051.png",
+          "bytes": 282247,
+          "sha256": "ce395b067e07a3b853fbe50296121240796d487a1991594051d9b7a12a652e00"
+        },
+        {
+          "path": "plates/1052.png",
+          "bytes": 281614,
+          "sha256": "79367e508b3a445b9432d5153de07fcf64e75924a0fc1fccf7afcd999f860435"
+        },
+        {
+          "path": "plates/1053.png",
+          "bytes": 282509,
+          "sha256": "9a2919fe7b64a889a4734a68af821a664ee93c54285e3fe4a94d53c1d66f4b95"
+        },
+        {
+          "path": "plates/1054.png",
+          "bytes": 276736,
+          "sha256": "08ed13ca2e3a38d71d37f5f055b1fa3a813ad16b7371edecff95cb4dfd2e9216"
+        },
+        {
+          "path": "plates/1055.png",
+          "bytes": 285398,
+          "sha256": "60effdb5c3e31d4ec54466073ca83f7a5e5a61e9959c8fcdb54284c24710cfc1"
+        },
+        {
+          "path": "plates/1056.png",
+          "bytes": 275697,
+          "sha256": "8e20bc2961afe76ce9921e46cc7429fd2eb29cc0dd2bf6b174f87662f251b3de"
+        },
+        {
+          "path": "plates/1057.png",
+          "bytes": 274882,
+          "sha256": "3ccf89c3cd571f050e3954ac4a8355090dbf0b16a3cacfe13b217f35f09e2391"
+        },
+        {
+          "path": "plates/1058.png",
+          "bytes": 286544,
+          "sha256": "3eb7a69f7ec5ae2ae0936496f85e58d84e4d37890a3db25a39145025427865ac"
+        },
+        {
+          "path": "plates/1059.png",
+          "bytes": 289381,
+          "sha256": "a46894065a05e5847a93c89e609432315d266f6e11f7bea5022b399c305bf3b5"
+        },
+        {
+          "path": "plates/1060.png",
+          "bytes": 282476,
+          "sha256": "b8b8b47a66d153e2a54cc6eac7c49ff2ed3800f9b5bca5e24e4784e9971fb25a"
+        },
+        {
+          "path": "plates/1061.png",
+          "bytes": 273560,
+          "sha256": "ed83a0fe912c55029669d85102ea86d7a05bfc845168521f28bc0ba06dc7cd24"
+        },
+        {
+          "path": "plates/1062.png",
+          "bytes": 286917,
+          "sha256": "bad1ccb39a7e64037c0d6ed659b91e4c02fbb3d0b40c3e704de4f7c5287ee02d"
+        },
+        {
+          "path": "plates/1063.png",
+          "bytes": 282275,
+          "sha256": "95210bfa3fc889150e2d83aa74881913614fba09cc2f79426ff223951826dd04"
+        },
+        {
+          "path": "plates/1064.png",
+          "bytes": 278147,
+          "sha256": "ebf44f0f74f8799bd0e5401d1600cd64fa1fcc67ea87830c0dd9b7635079c74f"
+        },
+        {
+          "path": "plates/1065.png",
+          "bytes": 278174,
+          "sha256": "4923a9960bb16048db2685439806b37b4ff0b0ac58b8700f5ea3c47d520b57c1"
+        },
+        {
+          "path": "plates/1066.png",
+          "bytes": 291035,
+          "sha256": "23f4c037dbdec35ba6419855195292f2fcbd3e4add1478d2e84bf4644dfa946e"
+        },
+        {
+          "path": "plates/1067.png",
+          "bytes": 273942,
+          "sha256": "79f3c483c4fa52150ffef8fd73adf38c49c1a06f8359927f9031339f10942594"
+        },
+        {
+          "path": "plates/1068.png",
+          "bytes": 281032,
+          "sha256": "1f9a658e1801cda8d346278ebb81c34e83b84891a30fdfd0142d81707e59dd87"
+        },
+        {
+          "path": "plates/1069.png",
+          "bytes": 264894,
+          "sha256": "c2971fef0636a3ab96b8f88fd6221f28e306e2b81691d2acfb5d1371a33f38c2"
+        },
+        {
+          "path": "plates/1070.png",
+          "bytes": 274055,
+          "sha256": "6ec7f02aec31dc1211973bb2917d707ccf138a74c2e9c57aa92446565e8d9ce2"
+        },
+        {
+          "path": "plates/1071.png",
+          "bytes": 277607,
+          "sha256": "a298c6f189eb6f1283b41650d239b73beba438d08c97c42457518c1f3eb1112b"
+        },
+        {
+          "path": "plates/1072.png",
+          "bytes": 279297,
+          "sha256": "7b0b4f2bb02b2e03a425b5c27c1ac16a3941f7c39e1def51291bf222c0b8bdde"
+        },
+        {
+          "path": "plates/1073.png",
+          "bytes": 280841,
+          "sha256": "f486c8c3b2b3ed2359bee6232930ea734502847e4a416bcef6dadad50c2662f0"
+        },
+        {
+          "path": "plates/1074.png",
+          "bytes": 279850,
+          "sha256": "a384d7a65928fc89f48496f260e24e2a0f0c062a55510a9f6d83132bf6f3084b"
+        },
+        {
+          "path": "plates/1075.png",
+          "bytes": 272282,
+          "sha256": "9aaa8c3adc940441554b43d7928824644991eea202b115fc285909eca1d5bffe"
+        },
+        {
+          "path": "plates/1076.png",
+          "bytes": 272053,
+          "sha256": "d4bc57d01b20c3ab8201afb6c3b537f0e42d5a388eb30a889b5276f4cad7108d"
+        },
+        {
+          "path": "plates/1077.png",
+          "bytes": 295443,
+          "sha256": "3d0c959f196a29f27e9fa05fdadba083f67208e6e4529ffbe72af2cf2f56da62"
+        },
+        {
+          "path": "plates/1078.png",
+          "bytes": 285568,
+          "sha256": "596ff4d5b625461cbdeefbe84671edbd944e0848bcbc3b55bb33a18769007d8d"
+        },
+        {
+          "path": "plates/1079.png",
+          "bytes": 279203,
+          "sha256": "a0bfca1fe0e17417514e43194192359768f880ec94334d797789fc905e98f47d"
+        },
+        {
+          "path": "plates/1080.png",
+          "bytes": 285725,
+          "sha256": "e79a345ca47dab802c603f63b41fc910d2edda35cd648a68eb467f402a82dd18"
+        },
+        {
+          "path": "plates/1081.png",
+          "bytes": 290977,
+          "sha256": "70b3aa03e777472c7281671c6c884d659e9c057eb8ebdf9f8194c4e1503e9628"
+        },
+        {
+          "path": "plates/1082.png",
+          "bytes": 270551,
+          "sha256": "986a35311e052262fba77cb1225a45b910ccb926136ddaab44414e81ef8908dc"
+        },
+        {
+          "path": "plates/1083.png",
+          "bytes": 282941,
+          "sha256": "cf7faada75236bba1d27da00a86de83b03442bbad9ed4904af00f5f842faff57"
+        },
+        {
+          "path": "plates/1084.png",
+          "bytes": 287022,
+          "sha256": "61d63b87bf3a929b3a4a2f2977196b55e87299fe91b9cdaed6d9a9d8b40cfaba"
+        },
+        {
+          "path": "plates/1085.png",
+          "bytes": 280085,
+          "sha256": "b9567f19113a8104fa02eaa27569093a89c0a8e25b3e0c7bac4d9719e57b3814"
+        },
+        {
+          "path": "plates/1086.png",
+          "bytes": 282055,
+          "sha256": "c3be3cfe3342d291a25836270d18b20e2494723b251f7c44386d8f2b3d0591db"
+        },
+        {
+          "path": "plates/1087.png",
+          "bytes": 278713,
+          "sha256": "403326ec5ddc893bf62af330ff5ed82aed4034fe47133d1a4f348bb00348e9fa"
+        },
+        {
+          "path": "plates/1088.png",
+          "bytes": 289267,
+          "sha256": "ddd274b29954254b7446eeb1e25554893868e9f47612b1faca6cb90ceb4f6956"
+        },
+        {
+          "path": "plates/1089.png",
+          "bytes": 292684,
+          "sha256": "daf011c904bafa270ede46c99cbed27023cf0efb24d902d1799890cf80eae6c6"
+        },
+        {
+          "path": "plates/1090.png",
+          "bytes": 290187,
+          "sha256": "cd8469c96ee8cb6fc24c69fcdc43d5faa8a390bec1d1dde867878d45cb6684a9"
+        },
+        {
+          "path": "plates/1091.png",
+          "bytes": 286696,
+          "sha256": "a4384da5edda4c93fc05220cc96ec215cb7009884b6e6db4a28c239affb6f317"
+        },
+        {
+          "path": "plates/1092.png",
+          "bytes": 278938,
+          "sha256": "bae95d5a4d86182fa7ed0d21e7c02529ac84363bf28b2b7b0ec21cb68dc58a98"
+        },
+        {
+          "path": "plates/1093.png",
+          "bytes": 239826,
+          "sha256": "628cb1f3d7a2244e7bca5f56fe8cb139ed2055550ec0b228a5eba5b7cad1bebd"
+        },
+        {
+          "path": "plates/1094.png",
+          "bytes": 243482,
+          "sha256": "cba7303f50149af146c3b48d0d6efadd575513563de153dd5f70eef96a287371"
+        },
+        {
+          "path": "plates/1095.png",
+          "bytes": 278331,
+          "sha256": "c6c03f480ab2cd184976420deb87df2c30a33050b8d315fdf5f8cc7e3c224f23"
+        },
+        {
+          "path": "plates/1096.png",
+          "bytes": 292191,
+          "sha256": "fe3221eb63ad488a6e022b03b4a63c25ff9a7760991c89c9b3af7d17feb0f365"
+        },
+        {
+          "path": "plates/1097.png",
+          "bytes": 268883,
+          "sha256": "02e51c6a5f0aca2506746c56ea29c691c4d75e928e4ae2d6a415038d304099fc"
+        },
+        {
+          "path": "plates/1098.png",
+          "bytes": 287051,
+          "sha256": "72477f507ace107e999816da8f8527626dec584ed8209c6b322e3964781357ba"
+        },
+        {
+          "path": "plates/1099.png",
+          "bytes": 274642,
+          "sha256": "82b11617b9d95aab60e41beab9c9c8eec218a8ecec0c634139588699329c91ac"
+        },
+        {
+          "path": "plates/1100.png",
+          "bytes": 288185,
+          "sha256": "d09c9c02a5e5430249a078ffbc6aa0dfe68fdb22e0a74ed128e360fa5fab15e7"
+        },
+        {
+          "path": "plates/1101.png",
+          "bytes": 280982,
+          "sha256": "7011c07a4f1d210a4f315ecda0cff7f90578854b66f9772c69f9ea722b0d0f02"
+        },
+        {
+          "path": "plates/1102.png",
+          "bytes": 279454,
+          "sha256": "8d0abb2e44b4fbe9b816f79e0ac7e903cc4f625d9c524a7ea2a023cd08ff664a"
+        },
+        {
+          "path": "plates/1103.png",
+          "bytes": 265520,
+          "sha256": "f167777a9d51b7e489fe5ec4c9cff40eca742b81d887d60bb1f8b59c2a6da3e2"
+        },
+        {
+          "path": "plates/1104.png",
+          "bytes": 288930,
+          "sha256": "b775a7348d9d91f91392549c66d21fd6af7ed7346bd88cc7b2e789c2676f396b"
+        },
+        {
+          "path": "plates/1105.png",
+          "bytes": 271332,
+          "sha256": "9048f695a4b39977e3c069128038347c10bb310dcf67260f4ddcdf0e576e5552"
+        },
+        {
+          "path": "plates/1106.png",
+          "bytes": 281331,
+          "sha256": "8c690f8dd70703f9a8501c4dc00f4c0937bcb1629705c463f55da15c7bf0a2e0"
+        },
+        {
+          "path": "plates/1107.png",
+          "bytes": 280462,
+          "sha256": "3a496f1d0ca28c504b2dc5f9478c93176d4f77055f336c1755305758dab982ec"
+        },
+        {
+          "path": "plates/1108.png",
+          "bytes": 271122,
+          "sha256": "e2c07f1f293a8a63c5114d2fbabd123f496e513d4ade6da6b476c115137a9841"
+        },
+        {
+          "path": "plates/1109.png",
+          "bytes": 272294,
+          "sha256": "c149ad673f520ecf29ce78131784e066b1ae5e5d4b1103f1aafb91c0f2314ce3"
+        },
+        {
+          "path": "plates/1110.png",
+          "bytes": 275665,
+          "sha256": "3c2bfddee5be14d47a9a129c7b8ccb64597b8afeb5908a13e4e8c463dc1b8aae"
+        },
+        {
+          "path": "plates/1111.png",
+          "bytes": 280023,
+          "sha256": "974da11f675d0de93be5558d66e82380ce4fa826ef3f0bd20635d26b207c68e6"
+        },
+        {
+          "path": "plates/1112.png",
+          "bytes": 268542,
+          "sha256": "3dd0aef56f0338131cb7e3f5bc546bd2223764b4dec2ae89b3df4349ae62664a"
+        },
+        {
+          "path": "plates/1113.png",
+          "bytes": 275250,
+          "sha256": "9b90492ac08c8b2a20124b2b991657d79f83ca163e6a5d19d20148cff9f1346f"
+        },
+        {
+          "path": "plates/1114.png",
+          "bytes": 265714,
+          "sha256": "075fbe6990d037baf66ec31e44a9fdccc87009a4516840eac976bcd0362aae5f"
+        },
+        {
+          "path": "plates/1115.png",
+          "bytes": 264756,
+          "sha256": "df9a9f4b30a2ea3a895487dfcb1f3c0d8612155a12466f9c2bc26db190fefb51"
+        },
+        {
+          "path": "plates/1116.png",
+          "bytes": 272467,
+          "sha256": "b6ce206e6d16c26de12eb2210a39ac6e393be708489d91b2eeba9211d393c49a"
+        },
+        {
+          "path": "plates/1117.png",
+          "bytes": 286462,
+          "sha256": "4287d7c3f66e4abccdc031bd0a466dfaf1601cc8693f87a09196db205081114f"
+        },
+        {
+          "path": "plates/1118.png",
+          "bytes": 271002,
+          "sha256": "a038ed488b22e6a7ff42e799e2810271e220289f74070d462d5fe796ccfc494a"
+        },
+        {
+          "path": "plates/1119.png",
+          "bytes": 274229,
+          "sha256": "1465eaeb8d654e504ca03416c4445f20b639b5a78b6486b8b0cceb862cfecbe0"
+        },
+        {
+          "path": "plates/1120.png",
+          "bytes": 299141,
+          "sha256": "77a8e29d58b31e341aa14d8fa01f060f2863870aed39830a7fbea55a996e2791"
+        },
+        {
+          "path": "plates/1121.png",
+          "bytes": 283236,
+          "sha256": "9e9424c06ede75ffdb45521b380d2f19ca20333ace883646e6334efdd5dd96fc"
+        },
+        {
+          "path": "plates/1122.png",
+          "bytes": 283358,
+          "sha256": "27ccdcd14b6cf3b9387415cf14ffdb449851b2793a14a35d6c9ff409dece9e84"
+        },
+        {
+          "path": "plates/1123.png",
+          "bytes": 275805,
+          "sha256": "12431b6cd26451768d5102d58b9a8cf253fb2043720c6bf5a7819031db5b6527"
+        },
+        {
+          "path": "plates/1124.png",
+          "bytes": 281657,
+          "sha256": "2319e2fec9392e6edb94a4c546985387e0d4ca5b00e50d2d2217c444f9fd40cb"
+        },
+        {
+          "path": "plates/1125.png",
+          "bytes": 284705,
+          "sha256": "1103df9b78f9c4ed03eab10b91a341a5060dbbf6920638ae1ed0dc633c57cc62"
+        },
+        {
+          "path": "plates/1126.png",
+          "bytes": 283462,
+          "sha256": "90c4ee40b50f8b90f9e0df306b37adc3ed95ee7fb35d0b0f51b6c547b75321a6"
+        },
+        {
+          "path": "plates/1127.png",
+          "bytes": 278606,
+          "sha256": "265d507cd8bd0384ec9583f3e243944edcafea6d18c917c2d399f6c2ac44e027"
+        },
+        {
+          "path": "plates/1128.png",
+          "bytes": 288339,
+          "sha256": "10b89e601565f482ab815618c7dd610a5672c7009e8ce42839da9c2623cc4812"
+        },
+        {
+          "path": "plates/1129.png",
+          "bytes": 283565,
+          "sha256": "9e1a1d5e58b5e407c1fb534de13610425e3f917889449fed93a65ac49ccf1256"
+        },
+        {
+          "path": "plates/1130.png",
+          "bytes": 278282,
+          "sha256": "219f8833ee917cb7c65ade67bedccdabaf6436492be0269fc3a10e0784c243b6"
+        },
+        {
+          "path": "plates/1131.png",
+          "bytes": 282945,
+          "sha256": "dd319dc4d33a31c0c2acaf75bfbad6d9c8f5d51abf0ec0c4ed055d169c9f7d4a"
+        },
+        {
+          "path": "plates/1132.png",
+          "bytes": 280674,
+          "sha256": "b1a1197a398afc4788060b61a06b72063d2536b0770c61250d1ab41306237de6"
+        },
+        {
+          "path": "plates/1133.png",
+          "bytes": 281813,
+          "sha256": "d4e2d1a4b7182abc9909c9ee5817739f56d787d75afde34c99dacdeb540db68f"
+        },
+        {
+          "path": "plates/1134.png",
+          "bytes": 283224,
+          "sha256": "b869f62b0b86d08d3ab132dee4bb916298bbdee00f444c4acf38deb0beab2185"
+        },
+        {
+          "path": "plates/1135.png",
+          "bytes": 288183,
+          "sha256": "49837a6e8c69ee09ecd5611eb50a204d5ca61941bb443bdf70f6529b6d90c4ae"
+        },
+        {
+          "path": "plates/1136.png",
+          "bytes": 278304,
+          "sha256": "4c8b80b0287deaee06dfacf0f4ffdd264167492d56bdcfd599b63f0b614de37b"
+        },
+        {
+          "path": "plates/1137.png",
+          "bytes": 287018,
+          "sha256": "8562858704a3d847648ca3d9b0ba0c52c9b50305d56f9f9634c7a5a0f3cd977b"
+        },
+        {
+          "path": "plates/1138.png",
+          "bytes": 278897,
+          "sha256": "c9b1983baf41fa07ce1f9a09ea499cde7d7f43b7e8189eed357e1f8ac40d3236"
+        },
+        {
+          "path": "plates/1139.png",
+          "bytes": 271794,
+          "sha256": "3b5704519fe01f1952324ef79f012ecce5d7710872003d41685d83d50eea5a9b"
+        },
+        {
+          "path": "plates/1140.png",
+          "bytes": 279385,
+          "sha256": "01623999d76e9b1d029e598a76dd643bab09bbf7c014664f958d50b6a6f8a799"
+        },
+        {
+          "path": "plates/1141.png",
+          "bytes": 283453,
+          "sha256": "213b0fd78f59188de9d29353ddfdf0cce1cabd927ddaf9ebbff8083aa3c091ad"
+        },
+        {
+          "path": "plates/1142.png",
+          "bytes": 278179,
+          "sha256": "116427ec626453c7e5dabaf028f62358d6a678e5447ad2ed3a8dc4a3f6ac2a70"
+        },
+        {
+          "path": "plates/1143.png",
+          "bytes": 275513,
+          "sha256": "25d383cf9178cb45a7935ce05426401289309753f2a910252617c6fbcf9f48e0"
+        },
+        {
+          "path": "plates/1144.png",
+          "bytes": 297227,
+          "sha256": "8a86ce36eb06156eea080edec633a26656165d81ec6bcae9c4abf28a5c6148c9"
+        },
+        {
+          "path": "plates/1145.png",
+          "bytes": 268402,
+          "sha256": "2b6048dca532a5735a3ec04415b417d2a06f8931012c5a89e75d114d173f95a0"
+        },
+        {
+          "path": "plates/1146.png",
+          "bytes": 269280,
+          "sha256": "37d163b8f301b83c8d28262b7270757f2c97877383ec5e62ce5b4c665a5a5722"
+        },
+        {
+          "path": "plates/1147.png",
+          "bytes": 269030,
+          "sha256": "c647aae3b1dfc0d0a29f3fa5a917fb06b6f9cd63ed659768df949c857ce48063"
+        },
+        {
+          "path": "plates/1148.png",
+          "bytes": 277434,
+          "sha256": "d608724046729be9e1147f465d40496a4413892c05cea7822716875e1733a427"
+        },
+        {
+          "path": "plates/1149.png",
+          "bytes": 286745,
+          "sha256": "0d4997c145e49fff890c838d088564970df8c196c53563c05d869eb30ec8f615"
+        },
+        {
+          "path": "plates/1150.png",
+          "bytes": 279885,
+          "sha256": "ba8b8aa0e48e77fa70d14158769c3c1f487fdaa282908b25eee5682f44b6bb99"
+        },
+        {
+          "path": "plates/1151.png",
+          "bytes": 277230,
+          "sha256": "eee1b6c539f92aa0b3cbb13db202a7303917687796dcaa25d5debba88a6d8257"
+        },
+        {
+          "path": "plates/1152.png",
+          "bytes": 285589,
+          "sha256": "6e55eda1a7382e6d4d6756a356d18b6beeae3e803ee3330c84bbd46c9870ce7f"
+        },
+        {
+          "path": "plates/1153.png",
+          "bytes": 275607,
+          "sha256": "016b018466f8c1712821f086a4aaf8af52eaefe10d72de40fd9f79b054f38f6d"
+        },
+        {
+          "path": "plates/1154.png",
+          "bytes": 272562,
+          "sha256": "c593c91962a564da8d790735757792c8eaa1dd0341a08fe8abc4a97a89fa723e"
+        },
+        {
+          "path": "plates/1155.png",
+          "bytes": 278429,
+          "sha256": "2163aeb19b48d248c1ad41ed50530d3521cd2f5e0ce75de2ce56e2c8cc10b3db"
+        },
+        {
+          "path": "plates/1156.png",
+          "bytes": 279081,
+          "sha256": "27fcb52c02d4b37a56e28d491ab72db3b4eb4fd61c6696230f18f27de4d61c3f"
+        },
+        {
+          "path": "plates/1157.png",
+          "bytes": 279360,
+          "sha256": "c11df6e075ef2615bec109918aa993bc3caa965d06031b8e0180371a6561480b"
+        },
+        {
+          "path": "plates/1158.png",
+          "bytes": 284285,
+          "sha256": "899e2253746d6aec57eb6022e78acd20621f21f9a9206fd932eb1b2066eed795"
+        },
+        {
+          "path": "plates/1159.png",
+          "bytes": 274091,
+          "sha256": "5ecc40a1dbf22f9dc39eed4a87bd6a4d681c91331d6312428ef3482e815d77b3"
+        },
+        {
+          "path": "plates/1160.png",
+          "bytes": 272030,
+          "sha256": "76477a2b9768b28f81ad1cf8cbea242379db3ae2258419ea242ed71264f725de"
+        },
+        {
+          "path": "plates/1161.png",
+          "bytes": 282858,
+          "sha256": "a72e467b0a80fdee65c7901f1c8e1b9247979a39caad8376aaa54a1b32786db6"
+        },
+        {
+          "path": "plates/1162.png",
+          "bytes": 275866,
+          "sha256": "4970c7aa07524138faad7aeb225aba4051a7eb9b2f1c56472e7fd05e579f7e07"
+        },
+        {
+          "path": "plates/1163.png",
+          "bytes": 266458,
+          "sha256": "94461df08f99c0b6c2353bdbc35f2ce52e56bae45f5b74a7bce96a6185f05764"
+        },
+        {
+          "path": "plates/1164.png",
+          "bytes": 276643,
+          "sha256": "ad483877f8d263de8b48a96725d2cad1f85f0808a502ce80200040afc7dff357"
+        },
+        {
+          "path": "plates/1165.png",
+          "bytes": 278260,
+          "sha256": "f1a8bfc93f2e4cd36459a3c55a594f317f608fd0043238dbd384b5bb64f12009"
+        },
+        {
+          "path": "plates/1166.png",
+          "bytes": 270111,
+          "sha256": "3a610bf16de44f2ecd23d40b1bdba03b5204ab22365d59ab117aba0ab019090c"
+        },
+        {
+          "path": "plates/1167.png",
+          "bytes": 273894,
+          "sha256": "2fe756707a3babfb9f769927f015106b78ab9992afdef50a9209e42dba8e11df"
+        },
+        {
+          "path": "plates/1168.png",
+          "bytes": 277768,
+          "sha256": "91e45d22076af6b53e66e4880ffe153704170d89ce0f00b06c007f33ac4140ba"
+        },
+        {
+          "path": "plates/1169.png",
+          "bytes": 280288,
+          "sha256": "d46d432a6e9b5d0b29151e70c456c9eab8b952ddebab710e3c8cfc8842d13ab2"
+        },
+        {
+          "path": "plates/1170.png",
+          "bytes": 276911,
+          "sha256": "508a01d49389cd4c3f18bb12045ecdd5de5273b2d194b8a19e9940b67f9410e1"
+        },
+        {
+          "path": "plates/1171.png",
+          "bytes": 275116,
+          "sha256": "7aa68849dd917a8cc8703717aaa06fca02abd4f7cc893772e3beae3727ad51fc"
+        },
+        {
+          "path": "plates/1172.png",
+          "bytes": 268954,
+          "sha256": "683948a1e0a19eb3c7a8eca6d758623dd7fb6fbd41d11851468e807be8876f98"
+        },
+        {
+          "path": "plates/1173.png",
+          "bytes": 289035,
+          "sha256": "23de54e2d3025a13297a8119c63ea590babceca50356c9475f25c463d6229a79"
+        },
+        {
+          "path": "plates/1174.png",
+          "bytes": 282844,
+          "sha256": "535f219a8090fb1c3a93a9be27b97c32702abd63ebb8bc586f8b49e86d372f74"
+        },
+        {
+          "path": "plates/1175.png",
+          "bytes": 279126,
+          "sha256": "68f01fb55b2d180494f6f658bdcccf9dfd968e5a8a9f535f7aed4851230f638e"
+        },
+        {
+          "path": "plates/1176.png",
+          "bytes": 281791,
+          "sha256": "523fe9af2380b0ecc7934373cce603ee619c301def5e08bc17490e5a908431a5"
+        },
+        {
+          "path": "plates/1177.png",
+          "bytes": 278257,
+          "sha256": "2f0553c0209651e1f2d5fac37335e787cf632c566362e5ddd1713de733e3a136"
+        },
+        {
+          "path": "plates/1178.png",
+          "bytes": 276038,
+          "sha256": "b4b0352eff28667d53a43b780d94a4b53fb600d6a4a9889a2b8e00c40addfe77"
+        },
+        {
+          "path": "plates/1179.png",
+          "bytes": 285918,
+          "sha256": "4ce51cc4c65ad7cbbdeb4d463fcdc17811b6e4d000e0986067780048f2a24a9c"
+        },
+        {
+          "path": "plates/1180.png",
+          "bytes": 288448,
+          "sha256": "5b26b83bda160cd3406fa7fd1d70de438efde3b65e1da43ad10b30460e1c0234"
+        },
+        {
+          "path": "plates/1181.png",
+          "bytes": 228168,
+          "sha256": "23a1f12a3eb86d770cc7a20f9a851ca88c8728732047df35dd07ed29468d1a80"
+        },
+        {
+          "path": "plates/1252.png",
+          "bytes": 236500,
+          "sha256": "0ad2add855f35d20216d99db655b069f0ddae765220ecf43783f853f9417ee73"
+        },
+        {
+          "path": "plates/1253.png",
+          "bytes": 281038,
+          "sha256": "a8937a899679f5500e71b4ea0b0be97bc6569c6be11c576f0bd976fe5dfa7bb5"
+        },
+        {
+          "path": "plates/1254.png",
+          "bytes": 269116,
+          "sha256": "24e3eeab7a9ab5bb21fe7c77c58a58a69728ca7b422c29d3d76b83b340a71e9c"
+        },
+        {
+          "path": "plates/1255.png",
+          "bytes": 270917,
+          "sha256": "49647117953ab65f6229b46e3f8c96cbe74eeb84c4e6ca4c295ef2a8d3ce33b2"
+        },
+        {
+          "path": "plates/1256.png",
+          "bytes": 274787,
+          "sha256": "d871218b71f2456c75b231b2b26bc637a5a549996f5a7c4bfad17815d42febfd"
+        },
+        {
+          "path": "plates/1257.png",
+          "bytes": 272932,
+          "sha256": "9a287d8848712cff6f9976e9b99a9ffca4cc1ecafc286bfcb95894c3e641e1c2"
+        },
+        {
+          "path": "plates/1258.png",
+          "bytes": 271767,
+          "sha256": "a25da65ee2ef4112a8c6b8e5dc109d457aab7637e708d4bbd96959515ea3b90c"
+        },
+        {
+          "path": "plates/1259.png",
+          "bytes": 278173,
+          "sha256": "4f63192f01e64fdb972eac15e86afb30731d2dd06fa3e331516bbee2e01a1df8"
+        },
+        {
+          "path": "plates/1260.png",
+          "bytes": 282302,
+          "sha256": "e86fddb8f16ea39d3538abc22b138d8e7e93a8e7f83ff9c8c61a164973011f90"
+        },
+        {
+          "path": "plates/1261.png",
+          "bytes": 277217,
+          "sha256": "ad3e4cd3d9f18a4797958e6c76f3634360075b9ba76c3167bef3c9f3b5519e2b"
+        },
+        {
+          "path": "plates/1262.png",
+          "bytes": 275132,
+          "sha256": "21ed2f8d45c81638f202ebdfa1bbd1c9304bc4ccddbabd2f229f5a86abbee11f"
+        },
+        {
+          "path": "plates/1263.png",
+          "bytes": 278924,
+          "sha256": "32d8248dd1b4ea03ea9139ce75b18867bdada80972bda066e0a71becd8a832d7"
+        },
+        {
+          "path": "plates/1264.png",
+          "bytes": 289644,
+          "sha256": "86796511d1f81a1e16265e773f77eff0720e41b0b3e89531c0f9415406aa5276"
+        },
+        {
+          "path": "plates/1265.png",
+          "bytes": 289344,
+          "sha256": "4db560af3b7befec9d827d780ce3f38e8cb4317d57b19dde680069671575b3cb"
+        },
+        {
+          "path": "plates/1266.png",
+          "bytes": 271411,
+          "sha256": "14c37164a8c5d63be2596b20524276fc7db27de88bca9e2ff8c185665f9d6027"
+        },
+        {
+          "path": "plates/1267.png",
+          "bytes": 282699,
+          "sha256": "1a243d654b2cc9db56732d05d7fca29c165c8535eb5172750a0625fd395fdd0d"
+        },
+        {
+          "path": "plates/1268.png",
+          "bytes": 287034,
+          "sha256": "5944b4bb3e20d0744dbd6bdf13a49b7f98e03740a43af3bcf82858def1cc7d11"
+        },
+        {
+          "path": "plates/1269.png",
+          "bytes": 277648,
+          "sha256": "0ed511f10b61c4ff985399ed8a819f3ad72b5080a9c77806d88ba62f0fc7c299"
+        },
+        {
+          "path": "plates/1270.png",
+          "bytes": 271722,
+          "sha256": "f813885543e122fb50d228039a5f03e54b160035afc8536fa564320c27c29bfe"
+        },
+        {
+          "path": "plates/1271.png",
+          "bytes": 278789,
+          "sha256": "099da0a25b8c548a0c26def08f3b34ddafc655748a2585c4ec8c565d61cacc36"
+        },
+        {
+          "path": "plates/1272.png",
+          "bytes": 281199,
+          "sha256": "795b26ce61d41fa1ab710b43e5f894b7a5d466b01bd7e3604de29b4844fe2d76"
+        },
+        {
+          "path": "plates/1273.png",
+          "bytes": 271534,
+          "sha256": "29a686ded4f68af50ddcdcbd0bf45d905e59da155fc34b4d54058df7ea07b1d1"
+        },
+        {
+          "path": "plates/1274.png",
+          "bytes": 270039,
+          "sha256": "8228c803f1ddede5bd5604c2026f74e2bf36d6ef114b36102a39bc4a90aa7992"
+        },
+        {
+          "path": "plates/1275.png",
+          "bytes": 270975,
+          "sha256": "9015237a3cf2fb98bd41764d9768cdbaa0d310ebc43af8e05e8ff235aecdb691"
+        },
+        {
+          "path": "plates/1276.png",
+          "bytes": 285145,
+          "sha256": "4d648d4569465c394ff81c49a08543a896a2e7a8e6db3b5704dcc4167c59aa1c"
+        },
+        {
+          "path": "plates/1277.png",
+          "bytes": 276628,
+          "sha256": "4c5b452f557760a88c2e4ef5fa77ad4b9711dfa2ecd71911b59b5647733e430c"
+        },
+        {
+          "path": "plates/1278.png",
+          "bytes": 268886,
+          "sha256": "b7a0b8c006240933d4a78a9720be2145d8628d0cba327e80a1ec11de25c453e4"
+        },
+        {
+          "path": "plates/1279.png",
+          "bytes": 275933,
+          "sha256": "c0fe6e84654bb105e8fa417ca79583260f320cbc3a1ccccdbd80b64daa0f175c"
+        },
+        {
+          "path": "plates/1280.png",
+          "bytes": 271792,
+          "sha256": "a946544e240b4d978079e4798e9245cd0b08a61dc97b71fbbc7f0e21cd213287"
+        },
+        {
+          "path": "plates/1281.png",
+          "bytes": 277012,
+          "sha256": "222e64aa3293dfdc7bb80b33e6c7813673881396311a5be71109d5d6ca6f85ff"
+        },
+        {
+          "path": "plates/1282.png",
+          "bytes": 274333,
+          "sha256": "12059e6ab657d6e8e14f9e5cb03f3391026124526feedce988107b17c615637b"
+        },
+        {
+          "path": "plates/1283.png",
+          "bytes": 280219,
+          "sha256": "20dfa7460f76fbae85312b832ed8b405608f828f15ec8e7512899697636eb458"
+        },
+        {
+          "path": "plates/1284.png",
+          "bytes": 277325,
+          "sha256": "429f6c22e82d0acee0f027c116bcce80287d304a79aee67d4009c494a49b7e2e"
+        },
+        {
+          "path": "plates/1285.png",
+          "bytes": 271730,
+          "sha256": "c515d8abb21542fb6d8598f6a399428d17b8fedef5aaec970122eedeab257dd8"
+        },
+        {
+          "path": "plates/1286.png",
+          "bytes": 282002,
+          "sha256": "7af05102ee5010daf848565062d8ecf7e8c658ad3d0dce894bdaf4188084cf6a"
+        },
+        {
+          "path": "plates/1287.png",
+          "bytes": 285527,
+          "sha256": "ddc86430a042ddabcd6d5e4d9cba0923dc38d64869863a0deef59785eb5cff35"
+        },
+        {
+          "path": "plates/1288.png",
+          "bytes": 274645,
+          "sha256": "bda217b4b4494b571d1eb6569aec5c2946108fcc5b59f3814d71ce01013a3e88"
+        },
+        {
+          "path": "plates/1289.png",
+          "bytes": 278837,
+          "sha256": "423045b4075006f373ab4d8cd1d9ba9ddfff76643629998852eda3c097566803"
+        },
+        {
+          "path": "plates/1290.png",
+          "bytes": 269236,
+          "sha256": "ac5b667b32c4d3cfe888ec3992e558eaf78181ca0aaa66678a9a29d8497b27b1"
+        },
+        {
+          "path": "plates/1291.png",
+          "bytes": 280128,
+          "sha256": "ee29e6b8df1e5c464b3d1ff410b6c7ff76007ae9b24317e9a4ee22f358e454e7"
+        },
+        {
+          "path": "plates/1292.png",
+          "bytes": 287208,
+          "sha256": "a804de86f263164041348653c2d498bbc1356e0252c8f0ebdee99f2ccc712449"
+        },
+        {
+          "path": "plates/1293.png",
+          "bytes": 286880,
+          "sha256": "0eae89c1070bd3d44e767c47540d74352a36abd7675dfbbe44bb823563501271"
+        },
+        {
+          "path": "plates/1294.png",
+          "bytes": 280317,
+          "sha256": "d1bb5f17b5cefec8eab7e6d4308266030d4c67af2686cb8f17fe541408765915"
+        },
+        {
+          "path": "plates/1295.png",
+          "bytes": 286214,
+          "sha256": "81218339bacd134c6745d63bdcea24ffa2ce6213ed6ec5892a9ba5e89c23979f"
+        },
+        {
+          "path": "plates/1296.png",
+          "bytes": 274297,
+          "sha256": "a7d579a3d8a70e8ad8c3b6295e2d3e1395656cd714c642d533fb441e369a2219"
+        },
+        {
+          "path": "plates/1297.png",
+          "bytes": 283180,
+          "sha256": "6365820357c2eb31c2533b79da24a99d3ee230da498b9327945caa386efee526"
+        },
+        {
+          "path": "plates/1298.png",
+          "bytes": 274507,
+          "sha256": "c784319a85039adf6761ad47a77858673741159abbba85dd4d3530666d57e0e9"
+        },
+        {
+          "path": "plates/1299.png",
+          "bytes": 274903,
+          "sha256": "523692834ebee42c78d9d0041d07ef9064247040700357482e27cdbae14ab068"
+        },
+        {
+          "path": "plates/1300.png",
+          "bytes": 277238,
+          "sha256": "431c6c9631d432f8d0ff38fe1594635f62b131f2c49600f6db26152e831b8cbf"
+        },
+        {
+          "path": "plates/1301.png",
+          "bytes": 268578,
+          "sha256": "8f7349f318a989694ffceb67e6e48124ea4486334b9a22ee13cfac1b7e0020e8"
+        },
+        {
+          "path": "plates/1302.png",
+          "bytes": 275027,
+          "sha256": "90a249374a73f55dc1ff3ad82dc27f525f50d6471eaf0b6c99d5aaba4c5b1195"
+        },
+        {
+          "path": "plates/1303.png",
+          "bytes": 274794,
+          "sha256": "534996bb12f6f25340743fa0fec5bf78296893378b5d164aaea38ae1463729a3"
+        },
+        {
+          "path": "plates/1304.png",
+          "bytes": 278033,
+          "sha256": "6cfe2442d37e2e632d0f59a147fa1a804c61c37cc34b07124e944f972ac0474d"
+        },
+        {
+          "path": "plates/1305.png",
+          "bytes": 288915,
+          "sha256": "02eb71fc56ca0709f8537634758ff6f8deb4b41cab31f5ce4448ffb7b3924320"
+        },
+        {
+          "path": "plates/1306.png",
+          "bytes": 275879,
+          "sha256": "16caf8e734d9de7159dfd955161a9e55d678bb7124cfb9284367d80116e1038a"
+        },
+        {
+          "path": "plates/1307.png",
+          "bytes": 271523,
+          "sha256": "632f6066d075ea9a57e397011061fa82704c1ad241c7af23bf03d1e79aba8d36"
+        },
+        {
+          "path": "plates/1308.png",
+          "bytes": 276439,
+          "sha256": "bd643d40166936b402e113e34592d4741bce1870d07d5b8b9080ac15b6502e27"
+        },
+        {
+          "path": "plates/1309.png",
+          "bytes": 280301,
+          "sha256": "a4b21e0ad06834e3c17640c3717b0e7fbcf9c94240e0814f603bb0f3628786cf"
+        },
+        {
+          "path": "plates/1310.png",
+          "bytes": 269080,
+          "sha256": "58416c4a0495a30bade99669184cb316b7423fa2a3593ee05aafae61dd872343"
+        },
+        {
+          "path": "plates/1311.png",
+          "bytes": 276339,
+          "sha256": "1b3478e66bec56d7458e5696027b7375b6cb675b31a8836c13f99b7f8008c19d"
+        },
+        {
+          "path": "plates/1312.png",
+          "bytes": 276391,
+          "sha256": "5c4696e7325028a553405e31143b924d4cff03a4d9526daaf59b93db986a6d84"
+        },
+        {
+          "path": "plates/1313.png",
+          "bytes": 281003,
+          "sha256": "c80f748a76c01051fb85c9d0f227759f8c3740810827dfbaa6984ca607517637"
+        },
+        {
+          "path": "plates/1314.png",
+          "bytes": 275261,
+          "sha256": "912746116797861af6a185b8dcfd5243277d851d5915d273b812f91701f3a6eb"
+        },
+        {
+          "path": "plates/1315.png",
+          "bytes": 274745,
+          "sha256": "06f250a1eccc4dabec63e1762a57e0a106ed28ef3359226a868d236e8b509557"
+        },
+        {
+          "path": "plates/1316.png",
+          "bytes": 268442,
+          "sha256": "b43d85d70930651e83bee84a4e26e7b19ad8325ae2e8bfdde975950c5607ee67"
+        },
+        {
+          "path": "plates/1317.png",
+          "bytes": 284047,
+          "sha256": "d16e845f02976ab4f1eb7ea72ac9c0494dd4c67f8e8800edeeebb9fb24590e17"
+        },
+        {
+          "path": "plates/1318.png",
+          "bytes": 270922,
+          "sha256": "5de985151231864fdf1e98c70c58948602c246ed9e17934fd306ab7e0f05d2e3"
+        },
+        {
+          "path": "plates/1319.png",
+          "bytes": 265221,
+          "sha256": "43ecf9dea4da59e0bac153324c6c5e674dfdf8a6c78b442a4162d9e6cf341888"
+        },
+        {
+          "path": "plates/1320.png",
+          "bytes": 269879,
+          "sha256": "1394d95e1efdb0c4577fa1ca0ea4c7551e7b28099b7c59d95a5e4d37f6d370eb"
+        },
+        {
+          "path": "plates/1321.png",
+          "bytes": 277615,
+          "sha256": "35d718d395593c7834de248c0a9da94c4d79dcf11414d6316233da6b258e7e89"
+        },
+        {
+          "path": "plates/1322.png",
+          "bytes": 272115,
+          "sha256": "6282a9edb62385d05298bbd443a4f73cc7cf140280ba642be4ab814a50b5008e"
+        },
+        {
+          "path": "plates/1323.png",
+          "bytes": 268919,
+          "sha256": "e43778029859c7cd047e5cf3b11b526a34312773e83522c778a668a26d74261d"
+        },
+        {
+          "path": "plates/1324.png",
+          "bytes": 281610,
+          "sha256": "0441b64cc121e9641b930515c69a075c99902c39a975f563b77e61500a9f078a"
+        },
+        {
+          "path": "plates/1325.png",
+          "bytes": 278239,
+          "sha256": "03fa73b0da4d071c7770b6b452641de06f6751347bd350f7e298d334650cd8ef"
+        },
+        {
+          "path": "plates/1326.png",
+          "bytes": 273979,
+          "sha256": "e9ce49ae66ad86a76926f6b19c4c5571a4233ef7aef67ee083988f20a9fd22ef"
+        },
+        {
+          "path": "plates/1327.png",
+          "bytes": 267646,
+          "sha256": "f2cf26eb924bc786d76fa063ee14b61c5220f36a10448018a838f35bc1fbd3cf"
+        },
+        {
+          "path": "plates/1328.png",
+          "bytes": 274351,
+          "sha256": "9793369dcf7063494170fc3d5881cbedf55b399daa93a6deb8581cd06ea52207"
+        },
+        {
+          "path": "plates/1329.png",
+          "bytes": 273217,
+          "sha256": "0831156aa1dd6ab28f5fa847d02295ae79de954cb72d0be926add8ca639f3b10"
+        },
+        {
+          "path": "plates/1330.png",
+          "bytes": 271661,
+          "sha256": "0f09e4f18a56b9ca6d7f42e48b93e61da1114fd8ea16766583fcb9c55538e6fe"
+        },
+        {
+          "path": "plates/1331.png",
+          "bytes": 282294,
+          "sha256": "4cda75b012a7440373ca8389bbebada94079f95e0e24d83eebd6a7a45d1fa7f3"
+        },
+        {
+          "path": "plates/1332.png",
+          "bytes": 279975,
+          "sha256": "e0f1d5f0bd9f96f90e8f8527de12fd300143f48c5e233ba82917bf9787ba3de6"
+        },
+        {
+          "path": "plates/1333.png",
+          "bytes": 274671,
+          "sha256": "3e0efae62695c6b43ff4af46d06daa1824681a69f9e6979e7b29c3fefcbbbf4d"
+        },
+        {
+          "path": "plates/1334.png",
+          "bytes": 274238,
+          "sha256": "ba5a804b677b78de4ffec7aaa93433804211b90bb72c756d7d0bb906e2fe4709"
+        },
+        {
+          "path": "plates/1335.png",
+          "bytes": 271825,
+          "sha256": "6d982fe3670a3c52187533ef4f03bee35291c688f837ae1173d4846f14fd4867"
+        },
+        {
+          "path": "plates/1336.png",
+          "bytes": 280970,
+          "sha256": "2aae27bc7069bb9030ce79b516734342a4f6e181f74198d3aa77e4fc4e87c617"
+        },
+        {
+          "path": "plates/1337.png",
+          "bytes": 263802,
+          "sha256": "be6fce6833e3413641a2026b81f56c538a694fd58cd4a3d8e8ec0f54b22dfc82"
+        },
+        {
+          "path": "plates/1338.png",
+          "bytes": 273722,
+          "sha256": "c23798c48b96abed7db3f564b7eb40b9034135dcce07e1369bb9dfed72c19840"
+        },
+        {
+          "path": "plates/1339.png",
+          "bytes": 283626,
+          "sha256": "adb759ba8ccb7b572e2bec40a638c04838436c7112a7eeb98edfcd4d7d9634ac"
+        },
+        {
+          "path": "plates/1340.png",
+          "bytes": 286529,
+          "sha256": "62af70fd48dd9e8bdb63da41483164dedd28d115083bcad9c2dba9ed7ada3bd6"
+        },
+        {
+          "path": "plates/1341.png",
+          "bytes": 279315,
+          "sha256": "b3bca14eb2a3ae777541508ebbabc390fee94f9f3bf3be11601dd973f144509f"
+        },
+        {
+          "path": "plates/1342.png",
+          "bytes": 235581,
+          "sha256": "c1f6edb07dc5d22291b48ac91cb76121d1b2eab2991520d59820f111508a02cf"
+        },
+        {
+          "path": "plates/1447.png",
+          "bytes": 221190,
+          "sha256": "88cccdb0fc366c230e4f4479d250be008aee81b90102549ee4bc5e24da792610"
+        },
+        {
+          "path": "plates/1448.png",
+          "bytes": 276296,
+          "sha256": "38d021df795b075b803a01436230a65a061afb0eac6b5873e2de086daa4c4bec"
+        },
+        {
+          "path": "plates/1449.png",
+          "bytes": 278445,
+          "sha256": "a500fed4e956d3d11adf4f1b001f01efeda6d0148d2e81efa6c77471364158f4"
+        },
+        {
+          "path": "plates/1450.png",
+          "bytes": 276989,
+          "sha256": "893d909fb5885686a2bd20859f54e5713fb9221449f94da547a945c5231ffa57"
+        },
+        {
+          "path": "plates/1451.png",
+          "bytes": 270687,
+          "sha256": "7e3973ec2ec996bbf18574e852cf6aba68a3e8704b2a6055fbe568005ee876e4"
+        },
+        {
+          "path": "plates/1452.png",
+          "bytes": 285313,
+          "sha256": "12dd04cfeb14a7096ccff95c6584689e22aecad356ee2f15afb01a89a1bd73ff"
+        },
+        {
+          "path": "plates/1453.png",
+          "bytes": 279122,
+          "sha256": "bc2682eec38133a7672dec85f04a9820cd899e67d4f769ac2a5ab90cfa73d1f3"
+        },
+        {
+          "path": "plates/1454.png",
+          "bytes": 275583,
+          "sha256": "8946d106ca85829de4650e5787fc3d27b98b6e9bc24b1a82dc97f05144d4732f"
+        },
+        {
+          "path": "plates/1455.png",
+          "bytes": 272789,
+          "sha256": "55b427c02f64dbaadf5123b0860b177d30e59768f9c82f1f9a7344f5ddc0e521"
+        },
+        {
+          "path": "plates/1456.png",
+          "bytes": 264842,
+          "sha256": "fe201f3159b381dde6a8c9bb66f42a0c165ce842b18e2f2b1657efe8d7cca65c"
+        },
+        {
+          "path": "plates/1457.png",
+          "bytes": 275771,
+          "sha256": "d5e4ded573bc9b95bbdb40de5ff035e42b2f2bdb11d2714e548260b45f84ce83"
+        },
+        {
+          "path": "plates/1458.png",
+          "bytes": 267617,
+          "sha256": "8b71e06d9634ef75271da6bc3aed5f4dc103f44e29f2ace2c3d6a9ca2c19c793"
+        },
+        {
+          "path": "plates/1459.png",
+          "bytes": 273885,
+          "sha256": "9fc8f03399d6784525b58ee35b0f746ae994a4ba6672a4e68922c52fbbf4cd63"
+        },
+        {
+          "path": "plates/1460.png",
+          "bytes": 279636,
+          "sha256": "14bf5fc1f64e68337de4aedff5afc3fdad1d8c933d8140049b5ab6b111c9e2da"
+        },
+        {
+          "path": "plates/1461.png",
+          "bytes": 267713,
+          "sha256": "3b2a84a780eade7f6c2945b6238862b585402d2735dc2334f562191991101504"
+        },
+        {
+          "path": "plates/1462.png",
+          "bytes": 158609,
+          "sha256": "fb1976f5f7d42c89b5c6dc59845fa661a0fbbc5f0eb8807324e45e6e09c8c094"
+        },
+        {
+          "path": "plates/402.png",
+          "bytes": 249705,
+          "sha256": "cbf2745be579a8cd6138cc29c6a50ecc1c5cb74499ec78521dc46743d1149969"
+        },
+        {
+          "path": "plates/403.png",
+          "bytes": 293258,
+          "sha256": "e2d45a9bb894a45dd7b190faefc775bed49cd3a75223720a05183dbd9ea1d92f"
+        },
+        {
+          "path": "plates/404.png",
+          "bytes": 286031,
+          "sha256": "bcb208a71e7ab34a2c7acd9efc1d8d489831f4bba774300ace66d0a11bd609b0"
+        },
+        {
+          "path": "plates/405.png",
+          "bytes": 284834,
+          "sha256": "aebe937ad5af5d0897d4dc8cc7d24f489a6bf08b4e95759bb0a57f681b39a434"
+        },
+        {
+          "path": "plates/406.png",
+          "bytes": 286995,
+          "sha256": "509d35c09094be77e7d62a4c5d48989cae2ad3ceb0dd012a45fff08cd95011d1"
+        },
+        {
+          "path": "plates/407.png",
+          "bytes": 295300,
+          "sha256": "fb189513b88349c831aeffa53abf8c48856e02f4687582bd5ba39694343b9167"
+        },
+        {
+          "path": "plates/408.png",
+          "bytes": 284006,
+          "sha256": "22b9ea28d100b280786f1bf0cda4c03937c8c8aca6b9dc4dc883dcbc730da1b5"
+        },
+        {
+          "path": "plates/409.png",
+          "bytes": 280729,
+          "sha256": "c0f196a6c26d4c4d6df8835135218bb82bbebb48b38a5a20d40cfc397aca9fed"
+        },
+        {
+          "path": "plates/410.png",
+          "bytes": 276020,
+          "sha256": "c6e5d06d8a18af49a3fadea56c2189ec61baf1d238b33815e878851df4a61241"
+        },
+        {
+          "path": "plates/411.png",
+          "bytes": 276458,
+          "sha256": "7a47aebbbd0cd4bb8dcf6b3908552574735f00eaea1d419d750ab3079d04f126"
+        },
+        {
+          "path": "plates/412.png",
+          "bytes": 275082,
+          "sha256": "46888a01c1a5ab9810f0c7d0911a459f2aa77c2791b1cca29569e0520754e264"
+        },
+        {
+          "path": "plates/413.png",
+          "bytes": 284465,
+          "sha256": "d0e3eda35f2a054b3b9d138369d0cbd3a4ff3d7b96e48b97943c70a30bc4e762"
+        },
+        {
+          "path": "plates/414.png",
+          "bytes": 283890,
+          "sha256": "1ac1b2c9a1feab470832c75cb278c139c9ac2889f370edfe33b482bab1b0e95e"
+        },
+        {
+          "path": "plates/415.png",
+          "bytes": 285506,
+          "sha256": "c264ce27f913f269295ee515874017811b39cf802f4905e8d397ee577f400666"
+        },
+        {
+          "path": "plates/416.png",
+          "bytes": 285514,
+          "sha256": "344fbb1e7aecdb2bed59fed0c17d55368342e90057184dbeb9938faf13255ac7"
+        },
+        {
+          "path": "plates/417.png",
+          "bytes": 292470,
+          "sha256": "478cb176a5b03409bb57f56a6d6c5fa520e85031c5e9554a8dff411f9dc11065"
+        },
+        {
+          "path": "plates/418.png",
+          "bytes": 278711,
+          "sha256": "bc38a750eb65f66c83cc7107319392809eec945f249ee8d390e727fd307ff5e4"
+        },
+        {
+          "path": "plates/419.png",
+          "bytes": 288997,
+          "sha256": "a7a350b3fd558de34ec0990f308eac0edfa5e3a3d41eb0d0b5c173fde31a27a4"
+        },
+        {
+          "path": "plates/420.png",
+          "bytes": 276840,
+          "sha256": "8ccdf5060c382e1a423fb9e29da412b660170bca117f3518044c1b3104d80c3a"
+        },
+        {
+          "path": "plates/421.png",
+          "bytes": 290931,
+          "sha256": "16e70895f417dbe932e3652af7527f4296d7ce981087588c1dddc170f1d16185"
+        },
+        {
+          "path": "plates/422.png",
+          "bytes": 289731,
+          "sha256": "2d88039a626677ba31e071f7b88a7d54e375265e92a277b872fa7661b351cc0b"
+        },
+        {
+          "path": "plates/423.png",
+          "bytes": 297768,
+          "sha256": "42c3d53c6574d397018c93403797fdb12e5551a74c52fc431644ef301dec68cd"
+        },
+        {
+          "path": "plates/424.png",
+          "bytes": 284079,
+          "sha256": "a6e52ac8656b892061df34d097975504f1a3f6891ec5a9023e361c9ff197fc17"
+        },
+        {
+          "path": "plates/425.png",
+          "bytes": 280972,
+          "sha256": "266e19dda870927c3f8cb53e514c11a3939efd8a72b8d37c657836fa08a1e0ae"
+        },
+        {
+          "path": "plates/426.png",
+          "bytes": 286850,
+          "sha256": "96ff2c3546b5d6008d01fec18e52492729f3f60e16f57d9b304fcb17568b0367"
+        },
+        {
+          "path": "plates/427.png",
+          "bytes": 275624,
+          "sha256": "06084184266a9398428b098efe8f2cb1d7775788c38574e8061c66f0460d30ec"
+        },
+        {
+          "path": "plates/428.png",
+          "bytes": 288377,
+          "sha256": "c0636f09925735d811d70c2f1f5313e6b92a58154d20aa2c58e7b03c426be88e"
+        },
+        {
+          "path": "plates/429.png",
+          "bytes": 285583,
+          "sha256": "906cb608fd89c5fffd3160ade9f7b5176334f7f0b6b9a0bd75ace7d2f3ab24fe"
+        },
+        {
+          "path": "plates/430.png",
+          "bytes": 276919,
+          "sha256": "c2706fe3e6b7bedff4a1de84b78400ed0bbd0bf3752da3939be5358116009445"
+        },
+        {
+          "path": "plates/431.png",
+          "bytes": 289138,
+          "sha256": "1cae29ad8ad44ee1b615996f160fc998feb41b342c95902c0703c9fa19c089c2"
+        },
+        {
+          "path": "plates/432.png",
+          "bytes": 277757,
+          "sha256": "b994d663b861a9d043b61874e76e849349c63776aba0c8947c5a51d5170187a0"
+        },
+        {
+          "path": "plates/433.png",
+          "bytes": 278463,
+          "sha256": "8d9f995bfc177ee583072d0f14a00093f74c2083fac0e42d439872fb5974c8c2"
+        },
+        {
+          "path": "plates/434.png",
+          "bytes": 284370,
+          "sha256": "60ce41b13b535255b4f360f57eb308974c0f51d34f8ccf894296a010015fba8b"
+        },
+        {
+          "path": "plates/435.png",
+          "bytes": 220894,
+          "sha256": "6b9d2e35c38695aec65db61d792990c95d7fdd45e3024e3b9fc23e2c84e76f17"
+        },
+        {
+          "path": "plates/980.png",
+          "bytes": 242563,
+          "sha256": "47be4806071800d93a448c1a366ae0290b4e1d8a9c12fa2358743cc864a88cb7"
+        },
+        {
+          "path": "plates/981.png",
+          "bytes": 280538,
+          "sha256": "82df0aa225a24932b0f72e0f5cb9563532e6c7cbe01b77a0909636c359fc1e55"
+        },
+        {
+          "path": "plates/982.png",
+          "bytes": 269121,
+          "sha256": "168058d5c459b10ca15c969537084e81d09f3c473c1fb890be956a04b2e87510"
+        },
+        {
+          "path": "plates/983.png",
+          "bytes": 276227,
+          "sha256": "a09fc8bc22a613256635164975decb389e29d350d88d20d52c9a3a7d48a638bc"
+        },
+        {
+          "path": "plates/984.png",
+          "bytes": 280974,
+          "sha256": "0d337290db271f35a6b9f7a886b5eb32fe1b648c90072da31add9e134170c653"
+        },
+        {
+          "path": "plates/985.png",
+          "bytes": 277642,
+          "sha256": "e6d1470543a0dd7f23dc5e9d92aad6fcef4dbd20bb2a12b7b0d85ce2af225901"
+        },
+        {
+          "path": "plates/986.png",
+          "bytes": 272741,
+          "sha256": "6171d707231b87b14c77faff90fef36dde516dd73ed03b0950bb801c76f9431f"
+        },
+        {
+          "path": "plates/987.png",
+          "bytes": 278655,
+          "sha256": "137d1c260841c6d3d6984ccb2ef9ac494a5d093f88807f0fc57c9697ee637ab9"
+        },
+        {
+          "path": "plates/988.png",
+          "bytes": 276443,
+          "sha256": "a1fcbba878da9acc52e0cdffcc5630f53a0ec00dce8c516819351c87b8d83a55"
+        },
+        {
+          "path": "plates/989.png",
+          "bytes": 274544,
+          "sha256": "6e4db81b3f4612f55bc3691773fe44e72684371fd0517a1e4acb88bdb966eea7"
+        },
+        {
+          "path": "plates/990.png",
+          "bytes": 274324,
+          "sha256": "1bccfbc1fb977b347f8f1de5cc82e455142ee21e79bb1235a3bb9162457f33df"
+        },
+        {
+          "path": "plates/991.png",
+          "bytes": 270912,
+          "sha256": "cf96691bf605fa8d6ae5285080d43450a1c195c3ed57b58d5817b6511cd3b01e"
+        },
+        {
+          "path": "plates/992.png",
+          "bytes": 271354,
+          "sha256": "f003a557a4ed7dfa4a25196fb72ea3c9ab67aed79004808c1de3bf25ca2f6a17"
+        },
+        {
+          "path": "plates/993.png",
+          "bytes": 265437,
+          "sha256": "06b35e60c92ba345a30c8067c7c6e1efd68bd2e175357c89db1e899b85ea2ea5"
+        },
+        {
+          "path": "plates/994.png",
+          "bytes": 272035,
+          "sha256": "a1594ec84ea7001a7296f0e27847179a5593fe3826dcc20a9a99c06c29a9460d"
+        },
+        {
+          "path": "plates/995.png",
+          "bytes": 276952,
+          "sha256": "4cb4bc17ef69a95f04f1cdc94c5712476bdefad3a3c8f0d4d06d3946efae128d"
+        },
+        {
+          "path": "plates/996.png",
+          "bytes": 286247,
+          "sha256": "593b24ec2caee5c041e5d22fee43b7678bfb4132c766877445873cfde3afd1c1"
+        },
+        {
+          "path": "plates/997.png",
+          "bytes": 284898,
+          "sha256": "7e1a9f6dabfe2d986f114a588bdfbf66190957340a339503806863dfce1fbe72"
+        },
+        {
+          "path": "plates/998.png",
+          "bytes": 276805,
+          "sha256": "d79f2d01f60fe26404eb0b0bdb87d35c56e88fa9dfd539a73a97cf20c429b3ac"
+        },
+        {
+          "path": "plates/999.png",
+          "bytes": 270314,
+          "sha256": "54e5c0fe201823cf01aaae2374166c601669ea10d87aef6198d27a0f0ff3c0d7"
+        },
+        {
+          "path": "share-card.css",
+          "bytes": 1800,
+          "sha256": "5eeab63b86e85fcab1f60241a50cd2616c171bbe675daecda2b4c49d9e86b188"
+        },
+        {
+          "path": "share-card.mjs",
+          "bytes": 16900,
+          "sha256": "f9a63736d6a513afb2876b716c71c842b920d3e7a8278e72130d1677d4957a5b"
+        },
+        {
+          "path": "share.mjs",
+          "bytes": 1342,
+          "sha256": "d36eef065c7baf34c32696fbe1c0ec04876aecec7420802ab41b21ca2fef1f3f"
+        },
+        {
+          "path": "style.css",
+          "bytes": 39090,
+          "sha256": "7bd4c918cb1868f92aad35a8f483fdbe4917b9e1ff465b6171b362f3b211ca00"
+        },
+        {
+          "path": "sw.js",
+          "bytes": 37778,
+          "sha256": "d19bf9a2f9c8dcf40cff664f9f422467377112540c3b1d4f198b6c526d46d9cd"
+        },
+        {
+          "path": "text.mjs",
+          "bytes": 3489,
+          "sha256": "0d8f19406b7c0e9e635ecffc1067e4578fc92df0a7a5939f698e7aff2b8a9fe5"
+        }
+      ]
     }
   ],
   "showcaseUrl": "https://read.lookatseel.com/"

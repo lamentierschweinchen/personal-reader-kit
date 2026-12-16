@@ -5,6 +5,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 
 const sourceAssets = Object.freeze({
+  aristotle: /^(?:library\.json|app\.mjs|plates\/[0-9]{3,4}\.png)$/,
   kant: /^(?:collection\.json|orrery\.jpg|moon\.jpg|shell\.jpg|waterfall\.jpg)$/,
   'world-english-bible': /^(?:data\/[0-9A-Za-z_-]+\.json|catalog\.json|publisher-notice\.json|folio(?:-print)?\.jpg)$/,
   quran: /^(?:library\.json|quran-data\.xml|herat\.jpg)$/,
@@ -12,7 +13,7 @@ const sourceAssets = Object.freeze({
   torah: /^(?:torah\.json|478r\.jpg)$/,
   candide: /^(?:library\.json|candide-portrait\.jpg|candide-title\.png|lisbon-rijks\.jpg)$/
 });
-export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada', torah:'torah',candide:'candide', kant:'kant'});
+export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada', torah:'torah', aristotle:'aristotle',candide:'candide', kant:'kant'});
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 
 export function routeNativeInput(id, name) {
