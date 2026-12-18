@@ -47,6 +47,13 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false playwright@1.62.1
       - run: npx playwright install --with-deps chromium webkit
+      - name: Fetch and verify the reviewed analytics provider script
+        if: hashFiles('showcase/check-analytics.mjs') != ''
+        run: |
+          mkdir -p .reader/analytics-2026-10-22
+          curl --fail --silent --show-error --retry 2 --connect-timeout 10 --max-time 30 https://newreading.app/_vercel/insights/script.js -o .reader/analytics-2026-10-22/vendor-script.js ||
+            curl --fail --silent --show-error --retry 2 --connect-timeout 10 --max-time 30 https://va.vercel-scripts.com/v1/script.js -o .reader/analytics-2026-10-22/vendor-script.js
+          node --input-type=module -e 'import { createHash } from "node:crypto"; import { readFileSync } from "node:fs"; import { PROVIDER_INTEGRITY } from "./showcase/analytics.mjs"; const digest="sha256-"+createHash("sha256").update(readFileSync(".reader/analytics-2026-10-22/vendor-script.js")).digest("base64"); if(digest!==PROVIDER_INTEGRITY)throw Error("Provider script changed: review before updating the integrity pin");'
       - run: node showcase/check.mjs
         if: hashFiles('showcase/check.mjs') != ''
       - run: node showcase/check-shelf.mjs --skip-build
@@ -68,8 +75,6 @@ jobs:
       - name: Verify bounded analytics with the reviewed provider script
         if: hashFiles('showcase/check-analytics.mjs') != ''
         run: |
-          mkdir -p .reader/analytics-2026-10-22
-          curl --fail --silent --show-error https://va.vercel-scripts.com/v1/script.js -o .reader/analytics-2026-10-22/vendor-script.js
           node showcase/check-analytics.mjs --skip-build
           node showcase/check-analytics.mjs --skip-build --integrity-only
           node showcase/check-native-analytics.mjs --skip-build

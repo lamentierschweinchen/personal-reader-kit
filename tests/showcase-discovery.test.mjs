@@ -59,3 +59,16 @@ test('host routing separates the personal entrance and its robots response from 
   for(const b of data.editions)assert.ok(routes.some(route=>route.src&&matching(route,publicHost,`/${b.id}/`)&&route.headers?.['X-Robots-Tag']?.includes('noindex')),b.id);
   assert.ok(routes.some(route=>route.src&&matching(route,publicHost,'/personal/')&&route.headers?.['X-Robots-Tag']==='noindex'));
 });
+
+// The downloaded Google file verifies only the canonical catalog host.
+test('website ownership proof is scoped to the canonical host and omitted from the sitemap',async()=>{
+  const proof='/google34f7ddfca7200d2b.html';
+  const destinations=host=>routes.filter(route=>route.src&&matching(route,host,proof)&&(route.dest||route.status));
+  const main=destinations('newreading.app');
+  assert.equal(main[0].dest,proof);
+  assert.equal(main[0].headers['X-Robots-Tag'],'noindex');
+  for(const host of ['read.lookatseel.com','example.vercel.app'])assert.equal(destinations(host)[0].status,404);
+  assert.ok(!discoveryFiles(editionPages).get('sitemap.xml').includes(proof));
+  const text=await readFile(new URL('../showcase'+proof,import.meta.url),'utf8');
+  assert.equal(text.trim(),'google-site-verification: '+proof.slice(1));
+});

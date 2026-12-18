@@ -87,6 +87,23 @@
       "continue": true
     },
     {
+      "src": "^/google34f7ddfca7200d2b\\.html$",
+      "dest": "/google34f7ddfca7200d2b.html",
+      "headers": {
+        "X-Robots-Tag": "noindex"
+      },
+      "has": [
+        {
+          "type": "host",
+          "value": "newreading.app"
+        }
+      ]
+    },
+    {
+      "src": "^/google34f7ddfca7200d2b\\.html$",
+      "status": 404
+    },
+    {
       "src": "^/robots\\.txt$",
       "dest": "/personal/robots.txt",
       "has": [

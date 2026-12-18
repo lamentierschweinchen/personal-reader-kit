@@ -51,6 +51,8 @@ try{
     const edition=['reader-kit-v1','dubliners-v1','ancient-mariner-v1','darwin-wallace-v1','sor-juana-v1','african-farm-v1'].includes(readerRuntime(e))?'library.json':'edition.json';
     assert.ok((await readFile(path.join(output,slug,edition))).equals(await readFile(path.join(root,e.directory,'dist',edition))),slug+' exact public edition');
   }
+  const proof='google34f7ddfca7200d2b.html';
+  assert.ok((await readFile(path.join(output,proof))).equals(await readFile(path.join(root,'showcase',proof))),'Exact site ownership verification file');
   const sitemap=(await readFile(path.join(output,'sitemap.xml'),'utf8'));
   const urls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1]);
   const paths=['/','/learn/','/library/','/privacy/',...expected.map(entry=>'/library/'+readerPaths[entry.id]+'/')];
