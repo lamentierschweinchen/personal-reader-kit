@@ -2115,6 +2115,7 @@
     "examples/aristotle/site/style.css",
     "examples/aristotle/site/sw.js",
     "examples/aristotle/site/text.mjs",
-    "showcase/assets/social-aristotle.jpg"
+    "showcase/assets/social-aristotle.jpg",
+    "showcase/discovery.mjs"
   ]
 }

@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import path from 'node:path';
 import assert from 'node:assert/strict';
-import {injectAnalytics,appendAnalyticsLoader} from './analytics.mjs';
+import {PUBLIC_EDITIONS,injectAnalytics,appendAnalyticsLoader,readingAnalyticsPins,adaptStandardReadingAnalytics} from './analytics.mjs';
 import {injectSocialMetadata,socialMetadata} from './social.mjs';
 import {createContinuationProfile,injectContinuation,adaptContinuationApp} from './continuation.mjs';
 
@@ -79,6 +79,7 @@ export async function buildReaders(output){
   const catalog=JSON.parse(await readFile(path.join(root,'examples/catalog.json'),'utf8'));
   assert.equal(catalog.schema,1);
   assert.deepEqual(catalog.examples.map(e=>e.id).sort(),Object.keys(readerPaths).sort(),'Only the explicitly reviewed examples may be mounted');
+  assert.deepEqual([...PUBLIC_EDITIONS].sort(),Object.values(readerPaths).sort(),'Public analytics and admitted library editions must match exactly');
   const receipt=[],continuationProfiles=[];
   for(const entry of catalog.examples){
     assert.equal(entry.directory,'examples/'+entry.id);
@@ -157,10 +158,32 @@ export async function buildReaders(output){
         const books=JSON.parse(outputs.get('library.json')).map(validateBook);
         assert.deepEqual(books.map(book=>book.id),['african-farm']);
       }
+      // These independently built readers have no shared continuation profile.
+      // All receive the same entrance analytics; only known compatible restored
+      // reading views receive the additional exact-edition admission marker.
+      const standardReading=['ancient-mariner-v1','darwin-wallace-v1','sor-juana-v1','african-farm-v1'].includes(runtime);
+      const scriptPath=runtime==='goblin-market-v1'?'reader.mjs':'app.mjs';
+      let publicBooks=[],app=outputs.get(scriptPath).toString();
+      if(standardReading){
+        const {validateBook}=await import(pathToFileURL(path.join(source,'site/core.mjs')));
+        const books=JSON.parse(outputs.get('library.json')).map(validateBook);
+        const pins=await readingAnalyticsPins(books);publicBooks=pins.map(pin=>pin.id);
+        app=adaptStandardReadingAnalytics(app,pins);
+      }
+      outputs.set(scriptPath,Buffer.from(appendAnalyticsLoader(app,{originOnly:true})));
+      let html=outputs.get('index.html').toString();
+      if(!html.includes('href="/privacy/"')&&!html.includes('href="https://newreading.app/privacy/"')){
+        html=replace(html,'</footer>','<a class="analytics-privacy" href="/privacy/">Privacy</a></footer>');
+        const stylePath=runtime==='flatland-v1'?'reader.css':'style.css';
+        const css=outputs.get(stylePath).toString();
+        outputs.set(stylePath,Buffer.from(css+'\n.analytics-privacy{display:inline-flex;align-items:center;min-height:44px;min-width:44px;color:inherit;text-decoration:underline;text-underline-offset:.2em}\n'));
+      }
+      outputs.set('index.html',Buffer.from(injectAnalytics(html,{edition:slug,publicBooks})));
       const worker=builder.workerFor(outputs);
       outputs.set('sw.js',worker.bytes);
+      const changed=entry.reviewedBuild.filter(asset=>sha(outputs.get(asset.path))!==asset.sha256).map(asset=>asset.path);
       for(const [name,bytes] of outputs)await writeFile(path.join(destination,name),bytes);
-      receipt.push({id:entry.id,path:base,runtime,outputs:outputs.size,version:worker.version,changed:['index.html','manifest.webmanifest','sw.js'],unchanged:outputs.size-3,exactEdition:true,offline:true,sharedContinuation:false,storage:runtime==='flatland-v1'?'localStorage':'IndexedDB'});
+      receipt.push({id:entry.id,path:base,runtime,outputs:outputs.size,version:worker.version,changed,unchanged:outputs.size-changed.length,exactEdition:true,offline:true,sharedContinuation:false,storage:runtime==='flatland-v1'?'localStorage':'IndexedDB'});
       continue;
     }
     const changed=[],unchanged=[];

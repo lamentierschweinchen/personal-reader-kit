@@ -24,9 +24,13 @@ export async function validateSocialCards(){
 export function socialMetadata(id,{listing=false}={}){
   const card=socialCards[id];assert.ok(card,'Missing social card: '+id);
   const b=editions.find(b=>b.id===id);
+  // Search titles and summaries on static catalogue pages identify the work,
+  // credits, and language. The mounted reader's metadata remains as reviewed.
+  const credit=b?.shortAuthor;
+  const listingTitle=b?[b.title,credit.length<=40&&!b.title.toLowerCase().includes(credit.toLowerCase())?credit:null,'New reading'].filter(Boolean).join(' · '):'';
   return {
-    title:b?`${b.title} · New reading`:'The library · New reading',
-    description:b?`${b.author}. ${b.description}`:'Books prepared by readers, for readers. Browse complete books and meetings of writers, then share an edition of your own.',
+    title:b?(listing?listingTitle:`${b.title} · New reading`):'Free online library of classic books · New reading',
+    description:b?(listing?`${b.shortAuthor}. Read in ${b.language}. ${b.description}`:`${b.author}. ${b.description}`):'Read classic books online in prepared editions with illustrations, notes and reading companions. Explore the library or make your own edition.',
     url:origin+(id==='library'?'/library/':listing?`/library/${id}/`:`/${id}/`),
     image:`${origin}/${card.file}?v=${card.sha256.slice(0,12)}`,
     alt:card.alt,width:card.width,height:card.height

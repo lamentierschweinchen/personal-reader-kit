@@ -1,8 +1,8 @@
-# Reading, in good company
+# New reading · Personal reader kit
 
-A personal reader kit for people who carry books into the world—and want to spend a little more time inside them.
+Turn a digital copy of a book into your personal reader. New reading is an open-source, local-first reading kit with offline reading, passage annotation, and optional literary companions.
 
-Give your own agent this repository and one or more book files. This is a reusable reader shell plus a supervised editorial workflow: your agent prepares faithful editions, helps you choose useful exploration, and guides your personal site online. The kit includes a working example, an agent guide, and original writing you can freely share.
+Give your coding agent this repository and a book file, such as an EPUB or plain text. The agent helps you prepare a faithful edition, design your reading experience, and put the reader on your phone. The kit includes a working sample, an agent guide, and original writing you can freely share.
 
 An exported personal starter contains only the files listed in its `publication.json`. This README and the retained guidance also describe the upstream kit; references to `examples/` and `showcase/` concern the optional collection, which is not included in a starter. Its publication permissions do not apply to your books.
 
@@ -22,7 +22,7 @@ The separate public catalogue at newreading.app uses [bounded usage counts](http
 
 [How writers write](https://newreading.app/writers/) collects twelve writers’ advice with comparative essays and writing exercises.
 
-**Browse the [library](https://newreading.app/library/):** thirty-nine editions, including bilingual collections and meetings of writers, with maker credit, companion previews and source details. [Propose a public edition](docs/LIBRARY.md) for review; keep personal books and reading records out of proposals.
+**Browse the [library](https://newreading.app/library/):** complete classics, bilingual collections, and literary companions, with maker credits, edition previews, and source details. [Propose a public edition](docs/LIBRARY.md) for review; keep personal books and reading records out of proposals.
 
 **Read a complete example:** [Pride and Prejudice](https://newreading.app/austen/), [Alice](https://newreading.app/alice/), [Walden & Civil Disobedience](https://newreading.app/walden/), [Two lecture halls: Schopenhauer and Hegel](https://newreading.app/two-halls/), [The Odyssey](https://newreading.app/odyssey/), or [Dracula](https://newreading.app/dracula/). Alice, Odyssey and Dracula also have short visual games beside the reader. Each has its own visual identity, source adapter, credited edition and offline reading. [Example source and hosting details](examples/README.md). The public entrance is [newreading.app](https://newreading.app/); [release status](docs/STATUS.md) records the live verification and its limits.
 

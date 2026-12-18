@@ -4,6 +4,7 @@ import path from 'node:path';
 import {buildLibrary} from './library/render.mjs';
 import {socialCards,validateSocialCards} from './social.mjs';
 import {buildPages} from './pages.mjs';
+import {discoveryFiles} from './discovery.mjs';
 import {mountDirectScan} from './direct-scan.mjs';
 import {injectAnalytics,appendAnalyticsLoader} from './analytics.mjs';
 import {injectContinuation,adaptContinuationLibrary} from './continuation.mjs';
@@ -96,6 +97,7 @@ export async function buildShowcase({readers=true,output=path.join(root,'dist')}
   const library=await buildLibrary();
   await buildPages();
   const publicFiles=[...files,...Object.values(socialCards).map(card=>card.file)];
+  const discovery=discoveryFiles(library.pages);
   // Check every input before removing the previous build.
   for(const file of publicFiles)if(!(await lstat(path.join(root,file))).isFile())throw Error('Showcase inputs must be regular files: '+file);
   // Generators take time; re-check that a custom output is still ours to replace.
@@ -114,7 +116,13 @@ export async function buildShowcase({readers=true,output=path.join(root,'dist')}
   }
   for(const page of library.pages){
     await mkdir(path.dirname(path.join(output,page.path)),{recursive:true});
-    await writeFile(path.join(output,page.path),page.html);
+    // Static edition pages also use the existing optional, fail-closed analytics.
+    const html=injectAnalytics(page.html,{libraryItem:page.path.split('/')[1]}).replace('</head>','<script type="module" async src="/analytics.mjs"></script></head>');
+    await writeFile(path.join(output,page.path),html);
+  }
+  for(const [file,content] of discovery){
+    await mkdir(path.dirname(path.join(output,file)),{recursive:true});
+    await writeFile(path.join(output,file),content);
   }
   const {editions,continuationProfiles}=readers?await (await import('./readers.mjs')).buildReaders(output):{editions:[],continuationProfiles:[]};
   if(continuationProfiles.length){
@@ -123,7 +131,7 @@ export async function buildShowcase({readers=true,output=path.join(root,'dist')}
   }
   const directRoutes=readers?[await mountDirectScan(output)]:[];
   if(custom)await markCompleted(output);
-  const result={catalogueFiles:publicFiles.length+library.pages.length,readers:editions,directRoutes,personalBooksIncluded:false};
+  const result={catalogueFiles:publicFiles.length+library.pages.length+discovery.size,readers:editions,directRoutes,personalBooksIncluded:false};
   console.log(JSON.stringify(result));return result;
 }
 if(process.argv[1]===fileURLToPath(import.meta.url))await buildShowcase();

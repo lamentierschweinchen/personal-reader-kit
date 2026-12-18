@@ -7,6 +7,7 @@
 import {writeFile, mkdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {buildShelf} from './shelf/render.mjs';
+import {homepageDiscovery,cataloguePageDiscovery,catalogueOrigin} from './discovery.mjs';
 const dir = fileURLToPath(new URL('.', import.meta.url));
 export async function buildPages() {
 const shelf = await buildShelf();
@@ -70,7 +71,7 @@ const head = ({title, desc, url, script}) => `<!doctype html>
 <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:type" content="website"><meta property="og:url" content="${url}"><meta property="og:image" content="https://newreading.app/assets/read-share.jpg?v=20261019"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="New reading: Make any book your own. Austen’s peacock binding, Rackham’s White Rabbit and Thoreau’s pond survey."><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="${url}">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/im-fell-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/reenie-beanie.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/martian-mono-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">${script === '/home.mjs' ? '<link rel="stylesheet" href="/shelf/covers.css"><link rel="stylesheet" href="/shelf/style.css"><script type="module" src="/shelf/app.mjs"></script>' : ''}${script ? `<script type="module" src="${script}"></script>` : ''}</head>
+<link rel="stylesheet" href="/style.css">${script === '/home.mjs' ? '<link rel="stylesheet" href="/shelf/covers.css"><link rel="stylesheet" href="/shelf/style.css"><script type="module" src="/shelf/app.mjs"></script>' : ''}${script ? `<script type="module" src="${script}"></script>` : ''}${url===catalogueOrigin+'/'?homepageDiscovery():cataloguePageDiscovery({title,description:desc,url})}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
@@ -80,7 +81,7 @@ const head = ({title, desc, url, script}) => `<!doctype html>
 const foot = `<footer class="foot"><div><a class="brand brand-foot" href="/" aria-label="new reading, home"><span class="brand-new">new</span><svg class="caret" viewBox="0 0 18 12" aria-hidden="true" focusable="false"><path d="m1 11 8-9 8 9"/></svg><span class="brand-reading">reading</span></a><p>Turn any book into your personal reader.</p></div><div class="foot-links"><a href="/learn/">How it works</a><a href="/privacy/">Privacy</a><a href="https://lookatseel.com/">Made by Lukas Seel</a><a href="${GH}">Free &amp; open source ${arrow}</a></div><p class="support"><span class="hand">Please support writers.</span> Buy the ebook from <a href="https://bookshop.org/">Bookshop.org</a>, <a href="https://www.kobo.com/">Kobo</a> or <a href="https://www.ebooks.com/">eBooks.com</a>, or straight from the publisher. Classics are free at <a href="https://standardebooks.org/">Standard Ebooks</a>.</p></footer>
 <div class="toast" role="status" aria-live="polite"></div>
 <dialog class="fallback" aria-labelledby="fb-title"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="fb-title">Copy by hand.</h2><p>Automatic copying wasn’t available. Select and copy the text below.</p><textarea readonly aria-label="Text to copy"></textarea></dialog>`;
-const html = `${head({title: 'new reading · Turn any book into your personal reader', desc: 'Read complete books in their own editions, then make yours.', url: 'https://newreading.app/', script: '/home.mjs'})}
+const html = `${head({title: 'New reading · Make your own digital book reader', desc: 'Read classic books online, or make a personal ebook reader with a free open-source kit and an AI coding app. Keep passages, write notes and read offline.', url: 'https://newreading.app/', script: '/home.mjs'})}
 <main id="main">
 
 <section class="hero" data-thread="love" aria-labelledby="hero-title">
@@ -165,7 +166,7 @@ await writeFile(dir + 'index.html', html);
 console.log('Built homepage and mixed shelf.');
 
 // ── How it works ─────────────────────────────────────────────────────────
-const learn = `${head({title: 'How it works · new reading', desc: 'Make your own reader with an AI coding app: which app to open, what to paste, and how to take it with you.', url: 'https://newreading.app/learn/', script: '/learn.mjs'})}
+const learn = `${head({title: 'How to make a personal ebook reader · New reading', desc: 'Use an AI coding app and the open-source New reading kit to turn a book into a reader for your phone. Learn how to add books, customize your reader and read offline.', url: 'https://newreading.app/learn/', script: '/learn.mjs'})}
 <main id="main" class="guide">
 <section class="g-hero"><p class="kicker">How it works</p><h1>From a book to <em>your own reader.</em></h1><p class="g-lead">An AI coding app builds it with you. You bring the book and the decisions. Set it up on a computer, then read on your phone.</p></section>
 
@@ -219,7 +220,7 @@ const privacy = `${head({title: 'Privacy · New reading', desc: 'What stays in y
 <section class="g-hero"><p class="kicker">Privacy</p><h1>Your reading<br><em>stays with you.</em></h1><p class="g-lead">Books you import, notes, kept passages and reading places stay in your browser. They are not sent to our analytics.</p></section>
 <section class="g-step"><div class="g-body">
 <h2>What we count</h2>
-<p>New reading uses Vercel Web Analytics to count visits to the public site and editions, and a few actions such as opening an edition preview, copying the maker instruction or following the repository link. We also count when a public book’s text has been visible for a total of thirty seconds.</p>
+<p>New reading uses Vercel Web Analytics to count visits to the public catalog, edition pages and public reader apps, and a few actions such as opening an edition preview, copying the maker instruction or following the repository link. On supported reader paths, we also count when the restored public book’s text has been visible for a total of thirty seconds.</p>
 <p>We send fixed public page and action labels. We leave out URL queries and fragments, searches, book titles you enter, prompt text, quotations, notes and your place in a book. We do not record your screen or keystrokes.</p>
 <p>Vercel reports aggregate visits, referring sites, approximate location, browser and device type. It processes connection information to produce those reports. This integration sets no analytics cookies or persistent browser identifier. We skip analytics when your browser sends Do Not Track or Global Privacy Control, and when you are offline.</p>
 <p>Counts have limits: an open page does not prove someone read it, and a copied prompt does not prove they built a reader. Blocked scripts and offline visits are absent.</p>
@@ -231,7 +232,7 @@ const privacy = `${head({title: 'Privacy · New reading', desc: 'What stays in y
 <p>Reading records use local browser storage. They do not automatically sync, and clearing site data can remove them. Keep a private reading bundle as a backup. A shared device or browser profile is not a private vault.</p>
 <p>The library’s Continue link uses a small local record of the last public book you read. It checks that reader’s saved place in this browser. Neither the record nor the saved place is sent to analytics.</p>
 <p>The reusable reader kit and private readers do not inherit this catalogue’s analytics. The separate personal entrance at read.lookatseel.com is also excluded. Our host may keep ordinary access logs.</p>
-<p>New reading is made by <a href="https://lookatseel.com/">Lukas Seel</a>. For a privacy question, use the contact links there. Last updated 23 October 2026.</p>
+<p>New reading is made by <a href="https://lookatseel.com/">Lukas Seel</a>. For a privacy question, use the contact links there. Last updated December 18, 2026.</p>
 </div></section>
 </main>${foot}</body></html>`;
 await mkdir(dir + 'privacy', {recursive: true});

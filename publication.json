@@ -1340,6 +1340,7 @@
     "showcase/capture.mjs",
     "showcase/check-alice-game.mjs",
     "showcase/check-analytics.mjs",
+    "showcase/check-native-analytics.mjs",
     "showcase/check-collection-recovery.mjs",
     "showcase/check-continuation.mjs",
     "showcase/check-dialog-returns.mjs",
@@ -2884,7 +2885,9 @@
     "examples/aristotle/site/sw.js",
     "examples/aristotle/site/text.mjs",
     "showcase/assets/social-aristotle.jpg",
-    "examples/aristotle/docs/SOURCE-RIGHTS.md"
+    "examples/aristotle/docs/SOURCE-RIGHTS.md",
+    "showcase/discovery.mjs",
+    "tests/showcase-discovery.test.mjs"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",

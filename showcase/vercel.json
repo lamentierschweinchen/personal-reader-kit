@@ -87,6 +87,52 @@
       "continue": true
     },
     {
+      "src": "^/robots\\.txt$",
+      "dest": "/personal/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "read.lookatseel.com"
+        }
+      ]
+    },
+    {
+      "src": "^/sitemap\\.xml$",
+      "status": 404,
+      "has": [
+        {
+          "type": "host",
+          "value": "read.lookatseel.com"
+        }
+      ]
+    },
+    {
+      "src": "^/(?:index\\.html|learn/(?:index\\.html)?|library/(?:index\\.html|[a-z0-9-]+/(?:index\\.html)?)?|privacy/(?:index\\.html)?)$",
+      "headers": {
+        "X-Robots-Tag": "noindex"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "read.lookatseel.com"
+        }
+      ]
+    },
+    {
+      "src": "^/personal/(?:index\\.html)?$",
+      "headers": {
+        "X-Robots-Tag": "noindex"
+      },
+      "continue": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "newreading.app"
+        }
+      ]
+    },
+    {
       "src": "^/$",
       "dest": "/personal/index.html",
       "has": [

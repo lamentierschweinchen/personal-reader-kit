@@ -12,7 +12,9 @@ await mkdir(out,{recursive:true});
 const integrityOnly=process.argv.includes('--integrity-only');
 const loadingOnly=process.argv.includes('--loading-only');
 const admissionOnly=process.argv.includes('--admission-only');
-assert.ok([integrityOnly,loadingOnly,admissionOnly].filter(Boolean).length<=1,'Choose one bounded check');
+const coverageOnly=process.argv.includes('--coverage-only');
+const lateAdmissionOnly=process.argv.includes('--late-admission-only');
+assert.ok([integrityOnly,loadingOnly,admissionOnly,coverageOnly,lateAdmissionOnly].filter(Boolean).length<=1,'Choose one bounded check');
 if(!integrityOnly&&!process.argv.includes('--skip-build'))await buildShowcase();
 const integrationSource=integrityOnly?await readFile(new URL('showcase/analytics.mjs',root),'utf8'):null;
 const vendorBytes=await readFile(process.env.ANALYTICS_VENDOR_SCRIPT||new URL('vendor-script.js',out));
@@ -185,6 +187,77 @@ async function canonicalAdmission(browser,engine){
   }
   receipts.push({engine,passed:true,sameIdSameSourceModifiedImportExcluded:true,exactRestoredPublicEditionMeasured:true,navigationRevokesAdmission:true,heldAndFailedAdmissionPreserveReadingAndPageview:true,unverifiedDwellNotReplayed:true});
 }
+async function lateStandardAdmission(browser,engine){
+  const works=[
+    ['ancient-mariner','ancient-mariner-oxford-1912','rime'],
+    ['darwin-wallace','darwin-wallace-1858','wallace-essay'],
+    ['sor-juana','sor-juana-madrid-es','carta'],
+    ['sor-juana','sor-juana-madrid-en','respuesta'],
+    ['african-farm','african-farm','part-1-01'],
+  ];
+  for(const [edition,book,section] of works){
+    const path=`/${edition}/`,f=await fixture(browser);
+    await f.page.clock.install();
+    try{
+      await f.page.goto(f.url(path+`#read/${book}/${section}`));
+      const marker=f.page.locator('#reading-text[data-position-ready="true"][data-public-edition="verified"]');
+      await marker.waitFor();
+      assert.equal(await marker.getAttribute('data-book'),book);
+      assert.equal(await marker.getAttribute('data-section'),section);
+      await publicPageview(f,path);
+      if(['ancient-mariner','darwin-wallace'].includes(edition)){
+        const notice=f.page.locator('dialog[open]');await notice.waitFor();
+        await f.page.clock.fastForward(31000);
+        assert.equal(f.bodies.some(body=>body.en==='reading_visible_30s'),false,'First-use source notice must pause dwell');
+        const action=edition==='ancient-mariner'?'mariner-license-continue':'journal-license-continue';
+        await notice.locator(`[data-action="${action}"]`).click();await notice.waitFor({state:'hidden'});
+      }
+      await marker.locator('[data-block]').first().scrollIntoViewIfNeeded();
+      const readingState=()=>f.page.evaluate(()=>{
+        const node=document.querySelector('#reading-text'),bounds=node?.getBoundingClientRect();
+        return {hash:location.hash,visible:document.visibilityState,dialog:!!document.querySelector('dialog[open]'),books:document.querySelector('meta[data-newreading-analytics]')?.getAttribute('data-public-books'),admission:node?.dataset.publicEdition,block:!!node?.querySelector('[data-block]'),height:innerHeight,bounds:bounds?.toJSON(),now:performance.now()};
+      });
+      const before=await readingState();
+      await f.page.clock.fastForward(31000);
+      try{await until(()=>f.bodies.some(body=>body.en==='reading_visible_30s'),'late verified reading interval '+edition);}
+      catch(error){throw new Error(JSON.stringify({edition,before,after:await readingState(),bodies:f.bodies,errors:f.errors}),{cause:error});}
+      assert.deepEqual(f.bodies.filter(body=>body.en==='reading_visible_30s').map(body=>body.ed),[{page:'reader',edition}]);
+      assertBodies(f.bodies);assert.deepEqual(f.errors,[]);
+      await f.page.evaluate(()=>{window.qaPreviousReadingNode=document.querySelector('#reading-text');location.hash='#shelf';});
+      await f.page.waitForFunction(()=>!document.querySelector('#reading-text'));
+      assert.equal(await f.page.evaluate(()=>window.qaPreviousReadingNode.getAttribute('data-public-edition')),null);
+    }finally{await f.context.close();}
+  }
+  receipts.push({engine,passed:true,lateStandardPublicBooks:works.length,exactEditionMarkerAndDwell:true,navigationRevokesAdmission:true});
+}
+async function entranceCoverage(browser,engine){
+  const roots=['/learn/','/library/',...PUBLIC_EDITIONS.map(id=>`/${id}/`),'/alice/play/','/odyssey/play/','/dracula/play/'];
+  for(const path of roots){
+    const f=await fixture(browser);
+    try{
+      await f.page.goto(f.url(path+'?private='+sentinel+'#'+sentinel));
+      await publicPageview(f,path);
+    }finally{await f.context.close();}
+  }
+  // Direct, server-rendered catalogue item entrances use the canonical item URL.
+  // In-page previews retain the shelf URL (covered by the ordinary library flow).
+  const items=['alice','candide','aristotle','kant'];
+  for(const edition of items){
+    const path=`/library/${edition}/`,f=await fixture(browser);
+    try{
+      await f.page.goto(f.url(path+'?private='+sentinel+'#'+sentinel));
+      assert.equal(await f.page.locator('meta[data-newreading-analytics]').getAttribute('data-library-item'),edition);
+      await publicPageview(f,path);
+      await f.page.locator(`a[href="/${edition}/"]`).first().evaluate(anchor=>{
+        document.addEventListener('click',event=>event.preventDefault(),{once:true});
+        anchor.click();
+      });
+      await until(()=>f.bodies.some(body=>body.en==='reader_link'),'direct item reader link');
+      assert.equal(f.bodies.find(body=>body.en==='reader_link').o,site+path);assertBodies(f.bodies);
+    }finally{await f.context.close();}
+  }
+  receipts.push({engine,passed:true,publicReaderRoots:PUBLIC_EDITIONS.length,gameVisits:3,directCatalogueItems:items.length});
+}
 async function independentLoading(browser,engine){
   const route='#read/odyssey-butler-1727/book-01';
   let f=await fixture(browser,{delayIntegration:true});
@@ -260,10 +333,13 @@ try{
       assert.equal(await f.page.evaluate(()=>!!window.vai),false,'Mismatched provider never executes');assert.equal(f.bodies.length,0);assert.deepEqual(f.errors,[]);await f.context.close();
       receipts.push({engine,passed:true,matchingIntegrity:true,mismatchedIntegrityBlocked:true,readerRenderedWithoutProvider:true});continue;
     }
-    if(admissionOnly){await canonicalAdmission(browser,engine);continue;}
+    if(admissionOnly){await canonicalAdmission(browser,engine);await lateStandardAdmission(browser,engine);continue;}
+    if(coverageOnly){await entranceCoverage(browser,engine);continue;}
+    if(lateAdmissionOnly){await lateStandardAdmission(browser,engine);continue;}
     await independentLoading(browser,engine);
     if(loadingOnly)continue;
     await canonicalAdmission(browser,engine);
+    await lateStandardAdmission(browser,engine);
     // Actual SDK bytes, actual UI copy path and provider network bodies, including query/hash.
     let f=await fixture(browser);await f.page.goto(f.url('/?private='+sentinel+'#'+sentinel));
     await until(()=>f.bodies.length===1,'initial pageview');
@@ -305,11 +381,7 @@ try{
 
     await publicReadiness(browser,engine);
 
-    // Every public root and the three game entrances has only a canonical pageview.
-    for(const path of ['/learn/',...PUBLIC_EDITIONS.map(id=>`/${id}/`),'/alice/play/','/odyssey/play/','/dracula/play/']){
-      f=await fixture(browser);await f.page.goto(f.url(path+'?private='+sentinel+'#'+sentinel));
-      await publicPageview(f,path);await f.context.close();
-    }
+    await entranceCoverage(browser,engine);
 
     // Privacy preferences and unmeasurable referrers never load the SDK.
     for(const options of [{hostname:'preview.vercel.app'},{hostname:'read.lookatseel.com'},{dnt:'1'},{gpc:true},{webdriver:true},{offline:true},{referrer:'https://example.com/private/'+sentinel},{referrer:'https://example.com/?private='+sentinel},{referrer:'https://NEWREADING.APP/private/'+sentinel},{attribution:true},{flags:true},{blockedStorage:true}]){
@@ -384,6 +456,6 @@ try{
     receipts.push({engine,passed:true,publicReaderRoots:PUBLIC_EDITIONS.length,gameVisits:3,nativeClipboard,limits:engine==='webkit'?'Clipboard outcome paths use API stubs; no physical device or recipient testing.':'Native browser clipboard used for successful copy; failure/stale paths use API stubs.'});
   }finally{await browser.close();}
  }
- await writeFile(new URL(integrityOnly?'integrity-receipt.json':loadingOnly?'loading-receipt.json':admissionOnly?'admission-receipt.json':'browser-receipt.json',out),JSON.stringify({passed:true,providerSha256,receipts,limits:'Local intercepted HTTPS and real provider script. No provider activation, usage-cost acceptance, production deployment or external network delivery was performed.'},null,2)+'\n');
+ await writeFile(new URL(integrityOnly?'integrity-receipt.json':loadingOnly?'loading-receipt.json':admissionOnly?'admission-receipt.json':coverageOnly?'coverage-receipt.json':lateAdmissionOnly?'late-admission-receipt.json':'browser-receipt.json',out),JSON.stringify({passed:true,providerSha256,receipts,limits:'Local intercepted HTTPS and real provider script. No provider activation, usage-cost acceptance, production deployment or external network delivery was performed.'},null,2)+'\n');
  console.log(JSON.stringify({passed:true,providerSha256,receipts}));
 }finally{await new Promise(resolve=>server.close(resolve));}

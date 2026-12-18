@@ -38,6 +38,7 @@ before(async()=>{
     await writeFile(path.join(showcase,file),text);
   }
   await copyFile(source,path.join(showcase,'build.mjs'));
+  await copyFile(fileURLToPath(new URL('../showcase/discovery.mjs',import.meta.url)),path.join(showcase,'discovery.mjs'));
   ({buildShowcase,files}=await import(pathToFileURL(path.join(showcase,'build.mjs')).href));
   for(const file of [...files,'assets/social-sample.jpg']){
     const target=path.join(showcase,file);
@@ -135,7 +136,7 @@ test('keeps the default unchanged and new, empty or own-marked outside destinati
   probe.calls=[];
   const result=await buildShowcase({readers:false});
   assert.deepEqual(probe.calls,['validateSocialCards','buildLibrary','buildPages']);
-  assert.equal(result.catalogueFiles,files.length+2);
+  assert.equal(result.catalogueFiles,files.length+5);
   assert.equal(await exists(path.join(dist,'stale.txt')),false,'The previous generated build is replaced');
   assert.equal(await readFile(path.join(dist,'start.txt'),'utf8'),'placeholder start.txt');
   assert.equal(await readFile(path.join(dist,'library/sample/index.html'),'utf8'),'<p>sample</p>');

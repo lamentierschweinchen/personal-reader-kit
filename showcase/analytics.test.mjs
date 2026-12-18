@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {PUBLIC_EDITIONS,publicPage,safeReferrer,eligible,fixedEvent,beforeSend,injectAnalytics,appendAnalyticsLoader,startAnalytics} from './analytics.mjs';
+import {readFile} from 'node:fs/promises';
+import {PUBLIC_EDITIONS,publicPage,safeReferrer,eligible,fixedEvent,beforeSend,injectAnalytics,appendAnalyticsLoader,startAnalytics,readingAnalyticsPins,adaptStandardReadingAnalytics} from './analytics.mjs';
 const site='https://newreading.app';
 test('only exact approved public entrances are measured; payload URL data is removed',()=>{
   for(const path of ['/','/learn/','/library/',...PUBLIC_EDITIONS.map(id=>`/${id}/`),'/alice/play/','/odyssey/play/','/dracula/play/']){
@@ -60,7 +61,7 @@ test('dwell requires current canonical admission, observes revocation and never 
   const text={getAttribute:name=>({'data-book':'austen-pride-1894','data-section':'chapter-1'}[name]),querySelector:()=>({}),getBoundingClientRect:()=>({width:500,top:0,bottom:800})};
   Object.defineProperty(text,'textContent',{get(){throw Error('Analytics must not inspect text');}});
   Object.assign(doc,{visibilityState:'visible',referrer:'',body:{},createElement:()=>({dataset:{}}),head:{appendChild(script){doc.provider=script;}},querySelector(selector){
-    if(selector==='meta[data-newreading-analytics]')return {getAttribute:()=> 'austen-pride-1894'};
+    if(selector==='meta[data-newreading-analytics]')return {getAttribute:name=>name==='data-public-books'?'austen-pride-1894':null};
     if(selector.startsWith('#reading-text'))return selector.includes('[data-public-edition="verified"]')&&!verified?null:text;
     return null;
   }});
@@ -81,4 +82,69 @@ test('library item addresses keep the existing canonical analytics boundary',()=
   assert.deepEqual(beforeSend({type:'event',url:current,payload:{name:'edition_preview',data:{page:'library',edition:id}}},current),{type:'event',url:site+'/library/',payload:{name:'edition_preview',data:{page:'library',edition:id}}});
  }
  assert.equal(publicPage(site+'/library/private-book/'),null);
+});
+
+
+test('measurement admission exactly matches the tracked public catalogue',async()=>{
+  const {editions}=JSON.parse(await readFile(new URL('./library/entries.json',import.meta.url),'utf8'));
+  assert.deepEqual([...PUBLIC_EDITIONS].sort(),editions.map(book=>book.id).sort());
+  assert.equal(new Set(PUBLIC_EDITIONS).size,PUBLIC_EDITIONS.length);
+  for(const edition of PUBLIC_EDITIONS){
+    const current=site+`/library/${edition}/?private=DO_NOT_SEND#PRIVATE_BOOK`,options={libraryItem:edition};
+    assert.deepEqual(publicPage(current,options),{url:site+`/library/${edition}/`,page:'library'});
+    assert.deepEqual(beforeSend({type:'pageview',url:current},current,options),{type:'pageview',url:site+`/library/${edition}/`});
+    assert.deepEqual(beforeSend({type:'event',url:current,payload:{name:'reader_link',data:{edition,page:'library'}}},current,options),{type:'event',url:site+`/library/${edition}/`,payload:{name:'reader_link',data:{edition,page:'library'}}});
+    assert.equal(beforeSend({type:'pageview',url:site+'/library/'},current,options),false);
+    assert.equal(publicPage(site+'/library/',options),null);
+  }
+  assert.equal(publicPage(site+'/library/alice/',{libraryItem:'private-book'}),null);
+  assert.equal(publicPage(site+'/library/alice/',{libraryItem:'austen'}),null);
+  assert.equal(beforeSend({type:'pageview',url:site+'/library/alice/'},site+'/library/austen/',{libraryItem:'austen'}),false);
+});
+test('static landing and fixed native reading marker configurations are opt-in and mutually exclusive',()=>{
+  const html='<html><head></head><body></body></html>';
+  assert.match(injectAnalytics(html,{libraryItem:'candide'}),/data-library-item="candide"/);
+  for(const edition of ['bible','torah','kant'])assert.match(injectAnalytics(html,{edition,nativeReading:true}),/data-native-reading="verified"/);
+  for(const options of [{libraryItem:'private-book'},{libraryItem:'alice',edition:'alice'},{libraryItem:'alice',publicBooks:['book']},{edition:'candide',nativeReading:true},{edition:'kant',nativeReading:true,publicBooks:['book']}])assert.throws(()=>injectAnalytics(html,options));
+  const guarded=appendAnalyticsLoader('window.essentialRan=true;', {originOnly:true});
+  assert.match(guarded,/if\(window.location.origin==='https:\/\/newreading.app'\)void import/);
+  const tasks=[],win={location:{origin:'https://preview.example.com'},setTimeout:callback=>tasks.push(callback)};
+  new Function('window','document',guarded)(win,{readyState:'complete'});
+  assert.ok(win.essentialRan);assert.equal(tasks.length,1);tasks[0]();
+});
+test('standard mounted admission is exact, revocable and does not change rendering or book data',async()=>{
+  const original={id:'work',source:{sha256:'a'.repeat(64)},sections:[{id:'one',blocks:[{id:'p1',text:'Original'}]}]};
+  const pins=await readingAnalyticsPins([original]);
+  const text=`let activeBook,activeSection,route;
+async function render({keepScroll=false}={}) {
+  const $=selector=>document.querySelector(selector);
+    $('#reading-text').dataset.positionReady='true';
+}
+return {render,setView:(book,section)=>{activeBook=book;activeSection=section;route={view:'read',book:book.id,section:section.id};}};`;
+  const adapted=adaptStandardReadingAnalytics(text,pins);
+  assert.throws(()=>adaptStandardReadingAnalytics(adapted,pins));assert.throws(()=>adaptStandardReadingAnalytics(text,[]));
+  const tasks=[],location={origin:site,hash:'#read/work/one'},dataset={book:'work',section:'one'},node={dataset,isConnected:true,removeAttribute(name){if(name==='data-public-edition')delete dataset.publicEdition;}};
+  const document={querySelector:()=>node};const app=new Function('document','location','crypto','TextEncoder','setTimeout',adapted)(document,location,crypto,TextEncoder,fn=>tasks.push(fn));
+  const settle=()=>new Promise(resolve=>setTimeout(resolve,30));
+  app.setView(original,original.sections[0]);await app.render();assert.equal(dataset.publicEdition,undefined);tasks.shift()();await settle();assert.equal(dataset.publicEdition,'verified');
+  const modified=structuredClone(original);modified.sections[0].blocks[0].text='Private edit';app.setView(modified,modified.sections[0]);await app.render();assert.equal(dataset.publicEdition,undefined);tasks.shift()();await settle();assert.equal(dataset.publicEdition,undefined);
+  app.setView(original,original.sections[0]);await app.render();const stale=tasks.shift();location.hash='#shelf';stale();await settle();assert.equal(dataset.publicEdition,undefined);
+  assert.deepEqual(original.sections[0].blocks,[{id:'p1',text:'Original'}]);
+});
+test('native dwell requires admitted config and a visible verified reading node',()=>{
+  const win=new EventTarget(),doc=new EventTarget(),events=[],timers=new Map();let now=0,next=0,verified=false,notify,modal=false;
+  const node={firstElementChild:{},getBoundingClientRect:()=>({width:500,top:0,bottom:800})};
+  Object.defineProperty(node,'textContent',{get(){throw Error('Analytics must not inspect native text');}});
+  Object.assign(doc,{visibilityState:'visible',referrer:'',body:{},createElement:()=>({dataset:{}}),head:{appendChild(script){doc.provider=script;}},querySelector(selector){
+    if(selector==='meta[data-newreading-analytics]')return {getAttribute:name=>name==='data-native-reading'?'verified':null};
+    if(selector==='dialog[open]')return modal?{}:null;
+    if(selector==='[data-public-native-reading="verified"]')return verified?node:null;
+    return null;
+  }});
+  Object.assign(win,{navigator:{onLine:true},location:{href:site+'/kant/',hash:'#PRIVATE_DO_NOT_INSPECT'},localStorage:{getItem:()=>null},performance:{now:()=>now},innerHeight:900,setTimeout(callback,delay){const id=++next;timers.set(id,{callback,at:now+delay});return id;},clearTimeout:id=>timers.delete(id),MutationObserver:class {constructor(callback){notify=callback;}observe(_target,options){assert.ok(options.attributeFilter.includes('data-public-native-reading'));}disconnect(){}}});
+  const controller=startAnalytics(win,doc);win.vai=true;win.va=(name,payload)=>events.push({name,payload});doc.provider.onload();
+  const advance=ms=>{now+=ms;for(const [id,timer] of [...timers])if(timer.at<=now){timers.delete(id);timer.callback();}};
+  advance(40000);assert.equal(events.some(e=>e.name==='event'),false);
+  verified=true;notify();advance(10000);modal=true;notify();advance(40000);assert.equal(events.some(e=>e.name==='event'),false);
+  modal=false;notify();advance(20000);assert.deepEqual(events.find(e=>e.name==='event')?.payload,{name:'reading_visible_30s',data:{page:'reader',edition:'kant'}});controller.stop();
 });
