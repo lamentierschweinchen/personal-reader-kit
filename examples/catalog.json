@@ -10456,11 +10456,12 @@
       "title": "A Christmas Carol",
       "description": "Read Dickens’s ghost story alongside Elizabeth Barrett Browning’s poem, a young factory worker’s testimony, and the original letters and accounts behind the Christmas book.",
       "directory": "examples/christmas-carol",
-      "sourceCommit": "75bf2a2fce641c1435445f488163f3deb720f0ca",
+      "sourceCommit": "f66ffce0c77ee730390d9a66ad265928a737f190",
       "sourceFileCount": 19,
       "runtime": "route-native-v1",
       "packagingChanges": [
-        "Canonical route-scoped paths, service worker, storage namespace and social metadata. Source data unchanged."
+        "Canonical route-scoped paths, service worker, storage namespace and social metadata. Source data unchanged.",
+        "Revised companion introductions and bridges are presented only for the exact verified original book; the original supplied edition and all bundled source bytes remain immutable."
       ],
       "rights": "docs/SOURCE-RIGHTS.md",
       "browserCommands": [],
@@ -10468,8 +10469,8 @@
       "reviewedBuild": [
         {
           "path": "app.mjs",
-          "bytes": 86409,
-          "sha256": "dff7bc4b6b2671c41478e94d7fe1470c021ce95a892b510391ffa6ff68ed1558"
+          "bytes": 92303,
+          "sha256": "d0db6376ffae3fe12f0497f125f2f32900a8fe3a10549a52d0d2236f02e28e70"
         },
         {
           "path": "apple-touch-icon.png",
@@ -10554,7 +10555,7 @@
         {
           "path": "sw.js",
           "bytes": 1596,
-          "sha256": "e76bcdcad32c7af9dd477d9ea58bde3a934672f4c3bef83afba7e7a7d9916171"
+          "sha256": "960e8dbdf03d4f48583a2bf348b364601ee60cb95f5f03776b938a2a1dc18898"
         },
         {
           "path": "text.mjs",

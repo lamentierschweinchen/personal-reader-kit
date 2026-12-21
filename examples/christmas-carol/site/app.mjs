@@ -152,10 +152,10 @@ function historicalArt(book,id){
 function carolCompanion(book){
   if(!book.study)return `<section class="page"><header class="page-head"><h1>Historical documents</h1></header>${returnLink()}<p>Find the book’s sources under About this work.</p></section>`;
   const documents=book.study.documents;
-  if(route.book!=='documents')return `<section class="page carol-study"><header class="page-head"><p class="eyebrow">Historical documents · 1841–1844</p><h1>${esc(book.study.title)}</h1><p>${esc(book.study.intro)}</p></header><p>Contains passages and details from the whole story.</p><a class="primary" href="${documentPath(documents[0].id)}">Open the documents ${arrow('right')}</a>${returnLink()}</section>`;
+  if(route.book!=='documents')return `<section class="page carol-study"><header class="page-head"><p class="eyebrow">Historical documents · 1841–1844</p><h1>${esc(book.study.title)}</h1><p>${esc(carolStudyText(book,null,'intro'))}</p></header><p>Contains passages and details from the whole story.</p><a class="primary" href="${documentPath(documents[0].id)}">Open the documents ${arrow('right')}</a>${returnLink()}</section>`;
   const index=Math.max(0,documents.findIndex(d=>d.id===route.section)),d=documents[index];
   const previous=documents[index-1],next=documents[index+1];
-  return `<section class="page carol-study"><header class="study-header"><a class="text-link" href="#companion">${arrow('left')} ${esc(book.study.title)}</a>${returnLink()}</header><details class="study-contents"><summary>Documents · ${index+1} of ${documents.length}</summary><ol>${documents.map((item,i)=>`<li><a href="${documentPath(item.id)}" ${i===index?'aria-current="page"':''}>${esc(item.heading)}</a></li>`).join('')}</ol></details><article class="historical-document" id="${esc(d.id)}"><p class="eyebrow">${esc(d.date)}</p><h1>${esc(d.heading)}</h1><p>${esc(d.intro)}</p>${d.art.length?`<div class="document-artwork">${d.art.map(id=>historicalArt(book,id)).join('')}</div>`:''}<div class="historical-source ${d.verse?'historical-verse':''}" data-document-source="${esc(d.id)}"></div>${d.notes?`<div class="historical-poem-notes">${esc(d.notes)}</div>`:''}${d.table.length?`<table class="historical-ledger"><caption>First edition, 6,000 copies</caption><thead><tr>${d.table[0].map(c=>`<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${d.table.slice(1).map(r=>`<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}<p class="historical-citation"><a href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.citation)}</a></p>${d.after?`<p>${esc(d.after)}</p>`:''}${d.related.map(r=>`<p class="historical-citation"><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.label)}</a></p>`).join('')}${d.refs.map((ref,i)=>`<button class="text study-reference" data-action="study-reference" data-document="${esc(d.id)}" data-reference="${i}">${esc(ref.label)} ${arrow('right')}</button>`).join('')}</article><nav class="study-turn" aria-label="Documents">${previous?`<a href="${documentPath(previous.id)}">${arrow('left')} ${esc(previous.heading)}</a>`:'<span></span>'}${next?`<a href="${documentPath(next.id)}">${esc(next.heading)} ${arrow('right')}</a>`:`<a href="#shelf">Return to book ${arrow('right')}</a>`}</nav></section>`;
+  return `<section class="page carol-study"><header class="study-header"><a class="text-link" href="#companion">${arrow('left')} ${esc(book.study.title)}</a>${returnLink()}</header><details class="study-contents"><summary>Documents · ${index+1} of ${documents.length}</summary><ol>${documents.map((item,i)=>`<li><a href="${documentPath(item.id)}" ${i===index?'aria-current="page"':''}>${esc(item.heading)}</a></li>`).join('')}</ol></details><article class="historical-document" id="${esc(d.id)}"><p class="eyebrow">${esc(d.date)}</p><h1>${esc(d.heading)}</h1><p>${esc(carolStudyText(book,d,'intro'))}</p>${d.art.length?`<div class="document-artwork">${d.art.map(id=>historicalArt(book,id)).join('')}</div>`:''}<div class="historical-source ${d.verse?'historical-verse':''}" data-document-source="${esc(d.id)}"></div>${d.notes?`<div class="historical-poem-notes">${esc(d.notes)}</div>`:''}${d.table.length?`<table class="historical-ledger"><caption>First edition, 6,000 copies</caption><thead><tr>${d.table[0].map(c=>`<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${d.table.slice(1).map(r=>`<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''}<p class="historical-citation"><a href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.citation)}</a></p>${carolStudyText(book,d,'after')?`<p>${esc(carolStudyText(book,d,'after'))}</p>`:''}${d.related.map(r=>`<p class="historical-citation"><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.label)}</a></p>`).join('')}${d.refs.map((ref,i)=>`<button class="text study-reference" data-action="study-reference" data-document="${esc(d.id)}" data-reference="${i}">${esc(ref.label)} ${arrow('right')}</button>`).join('')}</article><nav class="study-turn" aria-label="Documents">${previous?`<a href="${documentPath(previous.id)}">${arrow('left')} ${esc(previous.heading)}</a>`:'<span></span>'}${next?`<a href="${documentPath(next.id)}">${esc(next.heading)} ${arrow('right')}</a>`:`<a href="#shelf">Return to book ${arrow('right')}</a>`}</nav></section>`;
 }
 function wireCarolIndex(){
   if(activeBook?.profile!=='christmas-carol/illustrated@1'||activeSection?.id!=='index')return;
@@ -421,15 +421,59 @@ const sampleContextCopy={
     'Three original fragments about a window, a table and leaving a room. Created with an AI assistant for this kit; free to reuse under the MIT license.'
   ]}
 };
+// Editorial copy for the exact publicly selected Carol. Preserve the immutable
+// book, including the original study, for existing exports and restoration.
+const carolStudyCopy={
+  "revision": "1eea0c15e6446c588f08beedda2ea19959d30c756ee21ff14b3e870518b8537b",
+  "edition": "6784dd6a4e30b1089547409691353ba86a193309ab45fdbb771ac9c17a9aeec3",
+  "intro": "In March 1843, a parliamentary report on child labor moved Charles Dickens to plan a pamphlet in defense of poor children. Four days later, he promised his correspondent, the physician Southwood Smith, something far more powerful. His letters, the inquiry’s testimony, and the literary responses it provoked illuminate how A Christmas Carol came to be and what Dickens hoped it would accomplish.",
+  "documents": {
+    "evidence": {
+      "intro": "Many of Britain’s trades still fell outside factory legislation in 1840, when Parliament called for an inquiry into the employment of children. The commission’s report gave lawmakers an opportunity to hear from children themselves. In the metalworking town of Wolverhampton, the writer R. H. Horne questioned Sarah Field and her two younger sisters. He ends this interview with his own observations of Sarah.",
+      "after": "Sarah’s family survives on three children’s wages supplemented by soup from the old workhouse, yet Sarah cannot afford shoes for school. The Poor Law of 1834 sought to discourage applications for relief through harsh conditions in workhouses. Scrooge invokes their existence when two men appeal to him for money for the destitute. When Scrooge says he does not know whether people would rather die than go there, one visitor replies, “But you might know it.”"
+    },
+    "letters": {
+      "intro": "Thomas Southwood Smith was a physician, a public health reformer, and a member of the Children’s Employment Commission. He and Dickens had corresponded about mines the previous year. In March 1843, Smith sent him the latest report. The findings moved Dickens to ask for Smith’s advice on a pamphlet that would bear his own name. Four days later he wrote again, this time with a promise of extraordinary force.",
+      "after": "Dickens leaves his new plan unnamed. The Carol, which appeared that December, brings the subject of neglected childhood into the life of a man who has put other people out of his mind. When the first spirit takes Scrooge back to his old school, the lonely boy whom an indifferent adult might have overlooked is Scrooge himself."
+    },
+    "poem": {
+      "intro": "Horne was also a poet and a friend of Elizabeth Barrett, later Elizabeth Barrett Browning. In an August 7 letter to him, Barrett credited his work with inspiring “The Cry of the Children,” which had just appeared in Blackwood’s Edinburgh Magazine. Like Dickens, she found in the inquiry a reason to address the nation through literature. This is her poem as it first appeared, with its notes pointing back to the commissioners’ evidence.",
+      "after": "For the children in Barrett’s poem, little Alice’s death offers the only prospect of rest. At the Cratchits’ Christmas dinner, Scrooge learns that Tiny Tim may die. The Ghost turns his earlier dismissal of the poor back on him in almost identical terms. He must reckon with the possible death of a child he has already seen and come to care for."
+    },
+    "speech": {
+      "intro": "In October, Dickens addressed the Manchester Athenæum, whose members could use its library, attend lectures, and take classes for sixpence a week. The institution had struggled after a severe downturn left many young office and warehouse workers unemployed. Dickens appealed for support and challenged the old maxim that “a little learning is a dangerous thing.”",
+      "after": "Sarah Field’s hopes of an education depended on circumstances beyond her control. In the Carol, two emaciated children appear beneath the second spirit’s robe. The warning on the brow of Ignorance is addressed to Scrooge and to the world he belongs to. The spirit says the writing can be erased, making Doom a fate that society still has the power to avert."
+    },
+    "ledger": {
+      "intro": "By December 1843, Dickens had published a lavish Christmas gift book. A copy cost five shillings, two and a half times Sarah Field’s reported weekly earnings. Dickens’s friend and biographer John Forster preserved the accounts for the first six thousand copies. The expense of hand coloring the illustrations and binding the book explains some of that price.",
+      "after": "In February, Dickens told Forster he had hoped for £1,000 in profit. The December 1843 accounts credited him with £186 16s. 7d., and by the end of 1844 the recorded profit on fifteen thousand copies totaled £726."
+    },
+    "audience": {
+      "intro": "In the spring of 1844, Dickens heard from James Verry Staples, who had read the Carol aloud to poor people in his Bristol neighborhood. Forster preserves Dickens’s answer, written on April 3.",
+      "after": "Staples’s reading took the five-shilling gift book beyond its buyers. Dickens’s reply returns to the ambition behind the pamphlet he proposed in March. He wanted the lives of poor people to matter to the rich, and he wanted to deserve the attention of the people he portrayed."
+    }
+  }
+};
+const reviewedCarolStudyCopy=new WeakSet();
+function carolStudyText(book,document,field){
+  const original=document?document[field]:book.study[field];
+  if(!reviewedCarolStudyCopy.has(book))return original;
+  const revised=document?carolStudyCopy.documents[document.id]:carolStudyCopy;
+  return revised?.[field]??original;
+}
 const reviewedSampleCopy=new WeakSet();
 const hasReviewedSample=id=>reviewedSampleCopy.has(bookById(id));
 const hasReviewedSamples=()=>[...sampleIds].every(hasReviewedSample);
 const currentExperiment=()=>experiment==='walk'&&!hasReviewedSample('bell')?'echo':experiment;
 async function prepareSampleCopy(){
   for(const book of books){
-    const copy=sampleContextCopy[book.id];
+    const carol=book.id==='christmas-carol-pg46';
+    const copy=carol?carolStudyCopy:sampleContextCopy[book.id];
     if(!copy||copy.revision!==book.source.sha256)continue;
-    try{if(await sha256(new TextEncoder().encode(canonical(book)))===copy.edition)reviewedSampleCopy.add(book);}catch{/* Retain supplied context if verification is unavailable. */}
+    try{
+      if(await sha256(new TextEncoder().encode(canonical(book)))===copy.edition)
+        (carol?reviewedCarolStudyCopy:reviewedSampleCopy).add(book);
+    }catch{/* Retain supplied context if verification is unavailable. */}
   }
 }
 function backgroundText(book,context){
@@ -703,6 +747,7 @@ window.addEventListener('beforeunload',event=>{if(dirtyNote()||dirtyReflection()
 // Local reading must not depend on the optional demonstration download.
 try {state=await loadState();}catch {stateDamaged=true;showWarning('Saved reader data is unreadable and has not been replaced. Use Settings to export recovery data and repair it from a valid backup.');}
 try {const local=await loadBooks();books=local.books;if(local.rejected.length)showWarning(`${local.rejected.length} local book record(s) need recovery. Other books are available. Nothing was removed; export original recovery data from Settings.`);}catch {showWarning('Local books could not be opened. Stored data has not been removed. Keep original files and export your notes from Settings.');}
+await prepareSampleCopy();
 route=parseRoute();await render();
 try {
   const response=await fetch('/christmas-carol/library.json',{signal:AbortSignal.timeout(90000)});if(!response.ok)throw new Error('Unavailable');

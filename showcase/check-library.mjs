@@ -8,7 +8,9 @@ if(!process.argv.includes('--skip-build'))await buildShowcase();
 const require=createRequire(import.meta.url),pw=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const out=new URL('../test-results/library/',import.meta.url);await mkdir(out,{recursive:true});
 const server=await serve(),base='http://127.0.0.1:'+server.address().port,receipts=[];
-const editionCount=JSON.parse(await readFile(new URL('./library/entries.json',import.meta.url))).editions.length;
+const editions=JSON.parse(await readFile(new URL('./library/entries.json',import.meta.url))).editions;
+const editionCount=editions.length;
+const titleOrder=[...editions].sort((a,b)=>a.title.localeCompare(b.title,'en')).map(entry=>entry.id);
 const sizes=[{width:320,height:740},{width:390,height:844},{width:874,height:402},{width:768,height:1024},{width:1024,height:768},{width:1280,height:900},{width:1440,height:1000}];
 async function settle(page){await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));await Promise.allSettled(document.getAnimations().filter(a=>Number.isFinite(a.effect?.getComputedTiming().endTime)).map(a=>a.finished));});}
 async function layout(page,label){
@@ -90,7 +92,7 @@ try{
     const cardWidth=await page.locator('.book[data-edition="alice"]').evaluate(e=>e.getBoundingClientRect().width);await page.locator('[data-filter="game"]').click();assert.equal(await page.locator('.book[data-edition="alice"]').evaluate(e=>e.getBoundingClientRect().width),cardWidth);assert.equal(await page.locator('.book:not([hidden])').count(),3);await alignedCards(page,'Filtered shelf');
     await page.locator('[data-filter="all"]').click();await page.locator('#search').fill('Haldane');assert.equal(await page.locator('.book:not([hidden])').getAttribute('data-edition'),'two-halls');
     await page.locator('#search').fill('not on this shelf');assert.equal(await page.locator('.empty').isVisible(),true);await page.locator('#reset').click();assert.equal(await page.locator('#search').evaluate(e=>e===document.activeElement),true);
-    await page.locator('#sort').selectOption('title');assert.equal(await page.locator('.book').first().getAttribute('data-edition'),'a-dolls-house');await alignedCards(page,'Sorted shelf');await page.locator('#sort').selectOption('shelf');
+    await page.locator('#sort').selectOption('title');assert.deepEqual(await page.locator('.book').evaluateAll(nodes=>nodes.map(node=>node.dataset.edition)),titleOrder,'Title sort covers the entire current catalog');await alignedCards(page,'Sorted shelf');await page.locator('#sort').selectOption('shelf');
     // Native macOS WebKit Tab skips buttons; Option-Tab traversal is checked separately.
     // Native selection keeps a visible keyboard baseline without a large focus box.
     await page.locator('[data-filter="game"]').focus();await page.keyboard.press('Tab');

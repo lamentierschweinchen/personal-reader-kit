@@ -8,6 +8,8 @@ Read Kant in English and German, compare translation choices, and follow argumen
 
 The complete illustrated Christmas book and six historical documents on its origins and audience. [Read A Christmas Carol](https://newreading.app/christmas-carol/) · [Sources and rights](../examples/christmas-carol/docs/SOURCE-RIGHTS.md)
 
+Following the owner’s editorial feedback, the documentary introduction now identifies the origin of the story and Dickens’s purpose. Revised introductions and bridges connect the parliamentary inquiry, correspondence, poem, speech, publication and reception. The application presents the revised prose only for the verified exact edition, preserving prior full-book exports and the literary data. The agent guide and copyeditor now ask for the companion’s question to be evident from its opening and answered through the complete source sequence.
+
 ## Candide
 
 The complete 1918 English edition, with a reading on the Lisbon earthquake and Voltaire’s poem. [Read Candide](https://newreading.app/candide/) · [Sources and rights](../examples/candide/docs/SOURCE-RIGHTS.md)
