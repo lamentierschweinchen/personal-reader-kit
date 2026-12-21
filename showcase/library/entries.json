@@ -1359,6 +1359,37 @@
         "url": "https://newreading.app/"
       },
       "rightsPath": "examples/aristotle/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "christmas-carol",
+      "exampleId": "christmas-carol",
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "shortAuthor": "Charles Dickens",
+      "kind": "Fiction",
+      "language": "English",
+      "editionLabel": "1843 · Illustrated",
+      "edition": "The complete illustrated Project Gutenberg 46 transcription, with the preface and all eight original illustrations by John Leech.",
+      "feature": "The poor man’s child",
+      "description": "Read Dickens’s ghost story alongside Elizabeth Barrett Browning’s poem, a young factory worker’s testimony, and the original letters and accounts behind the Christmas book.",
+      "categories": [
+        "words",
+        "ideas",
+        "art"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://www.gutenberg.org/ebooks/46",
+        "https://dvpp.uvic.ca/poems/blackwoods/1843/pom_9964_the_cry_of_the_children.html"
+      ],
+      "sourceLabels": [
+        "Illustrated A Christmas Carol",
+        "The Cry of the Children · 1843"
+      ],
+      "rightsPath": "examples/christmas-carol/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

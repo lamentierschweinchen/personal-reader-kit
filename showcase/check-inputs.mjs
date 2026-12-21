@@ -30,6 +30,7 @@ try{
     quran:['index.html','app.mjs','sw.js'],
     dhammapada:['index.html','app.mjs','sw.js'],
     candide:['index.html','app.mjs','sw.js'],
+    'christmas-carol':['index.html','app.mjs','sw.js'],
     aristotle:['index.html','app.mjs','sw.js']
   };
   for(const e of expected){

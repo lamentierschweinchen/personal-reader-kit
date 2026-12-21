@@ -2888,7 +2888,28 @@
     "examples/aristotle/docs/SOURCE-RIGHTS.md",
     "showcase/google34f7ddfca7200d2b.html",
     "showcase/discovery.mjs",
-    "tests/showcase-discovery.test.mjs"
+    "tests/showcase-discovery.test.mjs",
+    "examples/christmas-carol/site/index.html",
+    "examples/christmas-carol/site/app.mjs",
+    "examples/christmas-carol/site/core.mjs",
+    "examples/christmas-carol/site/db.mjs",
+    "examples/christmas-carol/site/bundle.mjs",
+    "examples/christmas-carol/site/library.mjs",
+    "examples/christmas-carol/site/text.mjs",
+    "examples/christmas-carol/site/share.mjs",
+    "examples/christmas-carol/site/share-card.mjs",
+    "examples/christmas-carol/site/share-card.css",
+    "examples/christmas-carol/site/style.css",
+    "examples/christmas-carol/site/manifest.webmanifest",
+    "examples/christmas-carol/site/icon.svg",
+    "examples/christmas-carol/site/apple-touch-icon.png",
+    "examples/christmas-carol/site/icon-192.png",
+    "examples/christmas-carol/site/icon-512.png",
+    "examples/christmas-carol/site/robots.txt",
+    "examples/christmas-carol/edition/library.json",
+    "examples/christmas-carol/site/sw.js",
+    "showcase/assets/social-christmas-carol.jpg",
+    "examples/christmas-carol/docs/SOURCE-RIGHTS.md"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -8623,6 +8644,12 @@
       "sha256": "54e5c0fe201823cf01aaae2374166c601669ea10d87aef6198d27a0f0ff3c0d7",
       "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
       "reason": "Exact reviewed facsimile leaf of the 1831 Bekker Greek text."
+    },
+    {
+      "path": "examples/christmas-carol/edition/library.json",
+      "sha256": "c1babacc561a3170ef7d1356f5c2cd7c043921302cf7dcdee202bf5aac7d1ae1",
+      "provenance": "examples/christmas-carol/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed historical text, ten original JPEGs, six primary documents and source notices."
     }
   ],
   "reviewedSiteAssets": [
@@ -9117,6 +9144,12 @@
       "sha256": "ffc859138cff4e14e6fa0895108777a95403660ec8672a8bbd6113114d609cec",
       "provenance": "showcase/ASSETS.md",
       "reason": "Aristotle’s pale green Selected Works jacket, with his name in Greek and English."
+    },
+    {
+      "path": "showcase/assets/social-christmas-carol.jpg",
+      "sha256": "2ebfcd2530d7ab2e59f26b975ec11f001666be53271f380234db26474e352504",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "The historical title page and cloth cover of A Christmas Carol alongside the title and edition description."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -10223,6 +10256,24 @@
       "sha256": "89744513fd62d971de28b8efbb9e685880f7c4ddd399d6d21260d453dc8cb7e5",
       "provenance": "examples/aristotle/docs/SOURCE-RIGHTS.md",
       "reason": "Original Home Screen artwork for Aristotle."
+    },
+    {
+      "path": "examples/christmas-carol/site/apple-touch-icon.png",
+      "sha256": "41afa0e0d42f18aecc0984097d81cbba8414bdaa0bac4c788fe52d7544baa19f",
+      "provenance": "examples/christmas-carol/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Christmas Carol candle Home Screen artwork."
+    },
+    {
+      "path": "examples/christmas-carol/site/icon-192.png",
+      "sha256": "5d9eada2843efb034e20d4d713e8c37e202ae4006f08880631542a12dd086fd8",
+      "provenance": "examples/christmas-carol/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Christmas Carol candle Home Screen artwork."
+    },
+    {
+      "path": "examples/christmas-carol/site/icon-512.png",
+      "sha256": "255de297268c77fb7a7a24933bd518b9ae8811415c52b05fd8aef04768226cb1",
+      "provenance": "examples/christmas-carol/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Christmas Carol candle Home Screen artwork."
     }
   ]
 }

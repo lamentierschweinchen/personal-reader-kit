@@ -13,9 +13,10 @@ const sourceAssets = Object.freeze({
   quran: /^(?:library\.json|quran-data\.xml|herat\.jpg)$/,
   dhammapada: /^(?:library|dhammapada-(?:data|alignment))\.json$/,
   torah: /^(?:torah\.json|478r\.jpg)$/,
+  'christmas-carol': /^(?:library\.json)$/,
   candide: /^(?:library\.json|candide-portrait\.jpg|candide-title\.png|lisbon-rijks\.jpg)$/
 });
-export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada', torah:'torah', aristotle:'aristotle',candide:'candide', kant:'kant'});
+export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada', torah:'torah', aristotle:'aristotle',candide:'candide','christmas-carol':'christmas-carol', kant:'kant'});
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 
 export function routeNativeInput(id, name) {
@@ -68,6 +69,7 @@ const nativeProfiles = Object.freeze({
   aristotle: {module:'app.mjs', generic:true},
   kant: {module:'reader.mjs', fixed:true},
   candide: {module:'app.mjs', generic:true},
+  'christmas-carol': {module:'app.mjs', generic:true},
 });
 const canonicalJSON = value => JSON.stringify(value, (_key,item) => item && typeof item === 'object' && !Array.isArray(item)
   ? Object.fromEntries(Object.keys(item).sort().map(key => [key,item[key]])) : item);
@@ -183,6 +185,7 @@ function updateWorker(id,base,original,files){
     files.set('offline-manifest.json',Buffer.from(JSON.stringify(manifest,null,2)+'\n'));
   }else if(id==='quran')replaceVersion(/^const VERSION = '([a-f0-9]+)';$/m);
   else if(id==='torah')replaceVersion(/^const cacheName="torah-([a-f0-9]+)"/m);
+  else if(id==='christmas-carol')replaceVersion(/^const CACHE='christmas-carol-reader-([a-f0-9]+)';$/m);
   else if(id==='candide')replaceVersion(/^const CACHE='candide-reader-([a-f0-9]+)';$/m);
   else if(id==='dhammapada'){
     updatedPinMap(/^const FILES=(\{[^\n]+\});$/m,base+'index.html');

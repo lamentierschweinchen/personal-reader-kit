@@ -4,6 +4,10 @@
 
 Read Kant in English and German, compare translation choices, and follow arguments by Patricia Kitcher, Paul Guyer, and their fellow Kant scholars. [Read the collection](https://newreading.app/kant/) · [Sources and rights](../examples/kant/docs/SOURCE-RIGHTS.md)
 
+## A Christmas Carol
+
+The complete illustrated Christmas book and six historical documents on its origins and audience. [Read A Christmas Carol](https://newreading.app/christmas-carol/) · [Sources and rights](../examples/christmas-carol/docs/SOURCE-RIGHTS.md)
+
 ## Candide
 
 The complete 1918 English edition, with a reading on the Lisbon earthquake and Voltaire’s poem. [Read Candide](https://newreading.app/candide/) · [Sources and rights](../examples/candide/docs/SOURCE-RIGHTS.md)

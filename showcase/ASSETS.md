@@ -183,3 +183,5 @@ The Kant jacket and `assets/social-kant.jpg` crop William Pether’s *A Philosop
 The Candide jacket and `assets/social-candide.jpg` use original lettering and colors adapted from this reader’s entrance. The historical artwork inside the reader is credited in its [source record](../examples/candide/docs/SOURCE-RIGHTS.md).
 
 The Aristotle jacket and `assets/social-aristotle.jpg` use original lettering and rules derived from the edition’s Greek and English title treatment.
+
+The Christmas Carol jacket and `assets/social-christmas-carol.jpg` use original lettering, colors, and the candle emblem from the reviewed reader, alongside its historical book-object images. [Source and rights](../examples/christmas-carol/docs/SOURCE-RIGHTS.md).

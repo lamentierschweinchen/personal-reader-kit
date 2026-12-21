@@ -242,3 +242,10 @@
 .mixed-library .cover-aristotle .cover-meta{position:absolute;inset:13% 9% auto 13%;font:400 6.2cqw/1.1 Georgia,serif;letter-spacing:.11em}
 .mixed-library .cover-aristotle .cover-rule{position:absolute;inset:56% 13% auto;height:5%;border-block:1px solid #627b6b}
 .mixed-library .cover-aristotle .cover-bottom{position:absolute;inset:auto 9% 12% 13%;font:400 4.7cqw/1.1 Martian,monospace;letter-spacing:.08em}
+.mixed-library .cover-christmas-carol{background:#f5edde;color:#702d2e;border-color:#a18a69}
+.mixed-library .cover-christmas-carol:before{content:"";position:absolute;inset:5%;border:1px solid #b5a17f;pointer-events:none}
+.mixed-library .cover-christmas-carol .cover-meta{position:absolute;inset:13% 8% auto;font:600 5cqw/1.1 Martian,monospace;letter-spacing:.08em;text-align:center}
+.mixed-library .cover-christmas-carol strong{position:absolute;inset:29% 7% auto;font:400 12cqw/1.12 Fell,Georgia,serif;text-align:center;letter-spacing:-.03em}
+.mixed-library .cover-christmas-carol strong em{font-size:1.23em}
+.mixed-library .cover-christmas-carol img{position:absolute;left:34%;top:57%;width:32%;height:24%;object-fit:contain}
+.mixed-library .cover-christmas-carol .cover-bottom{position:absolute;inset:auto 11% 11%;font:400 4cqw/1.25 Martian,monospace;letter-spacing:.045em;text-align:center}

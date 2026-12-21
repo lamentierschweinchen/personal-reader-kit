@@ -1,0 +1,21 @@
+# A Christmas Carol — sources and rights
+
+Charles Dickens’s complete 1843 Christmas book follows [Project Gutenberg ebook 46](https://www.gutenberg.org/ebooks/46), the illustrated English HTML transcription credited to Jose Menendez and David Widger (revised November 13, 2021). The selected ZIP has SHA-256 `1eea0c15e6446c588f08beedda2ea19959d30c756ee21ff14b3e870518b8537b`. The original cover, title page, four hand-colored plates and four wood engravings are reproduced from that witness, including their original digital placement and captions. John Leech designed the illustrations and William James Linton engraved the woodcuts. See [the Morgan Library's first-issue description](https://www.themorgan.org/printed-books/168654), [Frederic G. Kitton’s account](https://www.gutenberg.org/ebooks/40410), and [the McGill 1843 comparison copy](https://archive.org/details/McGillLibrary-97856-8). The print edition used for the Gutenberg transcription is unspecified, and the transcription has readings that differ from the early McGill copy. The book is adapted to continuous screen reading with the original wording, emphasis and illustrations preserved.
+
+## The poor man’s child
+
+The optional companion brings together six historical documents, with original introductions, references and source links.
+
+- Sarah Field's complete testimony from March 19, 1841, recorded by Richard Hengist Horne in the [Children’s Employment Commission, Second Report, Appendix, pp. q13–14 (1843)](https://ebbarchive.org/contexts/EmploymentOfChildren.pdf#page=15). Independently transcribed against the printed pages; Horne’s observation is separately styled.
+- Dickens’s complete March 6 and March 10, 1843 letters, in Gertrude Hill Lewes’s 1898 [Dr. Southwood Smith: A Retrospect](https://www.gutenberg.org/ebooks/59510), chapter VI, pp. 90–92.
+- Elizabeth Barrett Browning’s complete poem *The Cry of the Children*, independently transcribed from the [August 1843 Blackwood’s Edinburgh Magazine, pp. 260–262](https://dvpp.uvic.ca/poems/blackwoods/1843/pom_9964_the_cry_of_the_children.html), including its two original notes. The magazine page scans were used for preparation; the modern scholarly transcription, editorial material and scans are excluded.
+- Three complete, expressly separated paragraphs from Dickens's October 5, 1843 [Manchester speech](https://www.gutenberg.org/ebooks/824).
+- First-printing expenses and John Forster’s contemporary commentary, and Dickens’s complete April 3, 1844 reply to James Verry Staples, from [The Life of Charles Dickens, vol. II, chapter III, notes 71 and 73](https://www.gutenberg.org/ebooks/25851).
+
+The embedded historical images are limited to the ten exact JPEGs from Gutenberg 46. Contemporary scholarship and UK Parliament context are credited and linked, with original editorial framing. The jacket design, social image layout and candle icon are original, with the historical book design reflected in their palette.
+
+## Reuse
+
+Project Gutenberg identifies the selected electronic books as public domain in the United States. The original book and illustrations were published in 1843; Dickens died in 1870, Leech in 1864, Linton in 1897, Elizabeth Barrett Browning in 1861, Horne in 1884, and Forster in 1876. The published nineteenth-century texts and art are beyond the ordinary US publication and UK life-plus-70 terms. See the [US Copyright Office](https://www.copyright.gov/what-is-copyright/) and [UK Intellectual Property Office](https://www.gov.uk/copyright/how-long-copyright-lasts). Other jurisdictions and individual digital-source terms may differ. The exact Gutenberg attribution and complete license are recoverable in the reader’s About this work view; [Project Gutenberg’s license](https://www.gutenberg.org/policy/license.html) also applies to use of its name and associated electronic works. This free edition uses the historical texts and artwork credited above. The MIT code license does not supersede literary, artwork, trademark or edition-specific terms.
+
+The reviewed public data are pinned by the exact library JSON hash and package inventory. The source project, raw archives, other scans, prepared working files, and reading records remain independent and local. The route-scoped edition supports private export and recovery in its matching reader.

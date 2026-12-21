@@ -564,6 +564,18 @@
       "alt": "Aristotle’s pale green Selected Works jacket, with his name in Greek and English.",
       "bytes": 48464,
       "sha256": "ffc859138cff4e14e6fa0895108777a95403660ec8672a8bbd6113114d609cec"
+    },
+    "christmas-carol": {
+      "id": "christmas-carol",
+      "file": "assets/social-christmas-carol.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "feature": "The poor man’s child",
+      "alt": "The historical title page and cloth cover of A Christmas Carol alongside the title and edition description.",
+      "bytes": 70606,
+      "sha256": "2ebfcd2530d7ab2e59f26b975ec11f001666be53271f380234db26474e352504"
     }
   }
 }

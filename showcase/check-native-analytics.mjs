@@ -18,6 +18,7 @@ const paths=[
   {slug:'dhammapada',hash:'#read/dhammapada-english/ch1'},
   {slug:'torah',hash:'#1.1.1',fixed:true,text:'article .verse'},
   {slug:'candide',hash:'#read/candide-1918/front-matter'},
+  {slug:'christmas-carol',hash:'#read/christmas-carol-pg46/stave-1'},
   {slug:'kant',hash:'#ground-en/formulae',fixed:true,text:'#text [data-block]',ready:'#offline',receipt:'Offline copy ready'},
   {slug:'aristotle',hash:'#read/ethics-en/b1-c1',receipt:'Reader and texts available offline'},
 ];
