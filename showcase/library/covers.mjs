@@ -3,6 +3,7 @@ export const cover=(b,mini=false)=>`<div class="cover cover-${b.id}${mini?' mini
  'bible':'<span class="cover-meta">WORLD ENGLISH BIBLE</span><strong>The Bible</strong><img src="/bible/folio.jpg" alt=""><span class="cover-bottom">UPDATED ECUMENICAL EDITION</span>',
  'quran':'<span class="cover-meta">ARABIC · ENGLISH</span><strong>The Qur’an</strong><img src="/quran/herat.jpg" alt=""><span class="cover-bottom">UTHMANI TEXT · PICKTHALL</span>',
  'kant':"<span class=\"cover-meta\">SELECTED WORKS</span><strong>Immanuel<br>Kant</strong><img src=\"/kant/orrery.jpg\" alt=\"\"><span class=\"cover-bottom\">ENGLISH · DEUTSCH</span>",
+ 'notes-from-underground':"<span class=\"cover-meta\">FYODOR DOSTOEVSKY</span><strong>Notes from<br><em>Underground</em></strong><img src=\"/notes-from-underground/icon.svg\" alt=\"\"><span class=\"cover-bottom\">1864</span>",
  'christmas-carol':"<span class=\"cover-meta\">CHARLES DICKENS</span><strong>A Christmas<br><em>Carol</em></strong><img src=\"/christmas-carol/icon.svg\" alt=\"\"><span class=\"cover-bottom\">A GHOST STORY OF CHRISTMAS</span>",
  'candide':"<span class=\"cover-meta\">VOLTAIRE</span><strong>Candide<b aria-hidden=\"true\">.</b></strong><span class=\"cover-bottom\">or, Optimism</span>",
  'aristotle':"<span class=\"cover-meta\" lang=\"grc\">ΑΡΙΣΤΟΤΕΛΗΣ</span><strong>Aristotle</strong><span class=\"cover-rule\" aria-hidden=\"true\"></span><span class=\"cover-bottom\">SELECTED WORKS</span>",

@@ -576,6 +576,18 @@
       "alt": "The historical title page and cloth cover of A Christmas Carol alongside the title and edition description.",
       "bytes": 70606,
       "sha256": "2ebfcd2530d7ab2e59f26b975ec11f001666be53271f380234db26474e352504"
+    },
+    "notes-from-underground": {
+      "id": "notes-from-underground",
+      "file": "assets/social-notes-from-underground.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "Notes from Underground",
+      "author": "Fyodor Dostoevsky",
+      "feature": "The palace of crystal",
+      "alt": "Amber stairs descend into a dark passage beside the title Notes from Underground, with Chernyshevsky’s Fourth Dream.",
+      "bytes": 55030,
+      "sha256": "5583ba93361b06f5c76c7730d4de6e117c68995ab55b3242b945db50e524a32d"
     }
   }
 }

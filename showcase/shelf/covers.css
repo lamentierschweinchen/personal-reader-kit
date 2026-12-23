@@ -249,3 +249,9 @@
 .mixed-library .cover-christmas-carol strong em{font-size:1.23em}
 .mixed-library .cover-christmas-carol img{position:absolute;left:34%;top:57%;width:32%;height:24%;object-fit:contain}
 .mixed-library .cover-christmas-carol .cover-bottom{position:absolute;inset:auto 11% 11%;font:400 4cqw/1.25 Martian,monospace;letter-spacing:.045em;text-align:center}
+.mixed-library .cover-notes-from-underground{background:#171614;color:#f8eaca;border-color:#171614}
+.mixed-library .cover-notes-from-underground .cover-meta{position:absolute;inset:10% 6% auto;font:600 5cqw/1.1 Martian,monospace;text-align:center;letter-spacing:.04em}
+.mixed-library .cover-notes-from-underground strong{position:absolute;inset:24% 4% auto;font:400 11cqw/1.08 Fell,Georgia,serif;text-align:center;letter-spacing:-.03em}
+.mixed-library .cover-notes-from-underground strong em{font-size:.89em;color:#f3ad36}
+.mixed-library .cover-notes-from-underground img{position:absolute;left:22%;top:52%;width:56%;height:34%;object-fit:contain}
+.mixed-library .cover-notes-from-underground .cover-bottom{position:absolute;inset:auto 10% 6%;font:400 5cqw/1.1 Martian,monospace;text-align:center;color:#f3ad36}

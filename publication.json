@@ -2909,7 +2909,29 @@
     "examples/christmas-carol/edition/library.json",
     "examples/christmas-carol/site/sw.js",
     "showcase/assets/social-christmas-carol.jpg",
-    "examples/christmas-carol/docs/SOURCE-RIGHTS.md"
+    "examples/christmas-carol/docs/SOURCE-RIGHTS.md",
+    "examples/notes-from-underground/site/index.html",
+    "examples/notes-from-underground/edition/gallery.jpg",
+    "examples/notes-from-underground/site/app.mjs",
+    "examples/notes-from-underground/site/core.mjs",
+    "examples/notes-from-underground/site/db.mjs",
+    "examples/notes-from-underground/site/bundle.mjs",
+    "examples/notes-from-underground/site/library.mjs",
+    "examples/notes-from-underground/site/text.mjs",
+    "examples/notes-from-underground/site/share.mjs",
+    "examples/notes-from-underground/site/share-card.mjs",
+    "examples/notes-from-underground/site/share-card.css",
+    "examples/notes-from-underground/site/style.css",
+    "examples/notes-from-underground/site/manifest.webmanifest",
+    "examples/notes-from-underground/site/icon.svg",
+    "examples/notes-from-underground/site/apple-touch-icon.png",
+    "examples/notes-from-underground/site/icon-192.png",
+    "examples/notes-from-underground/site/icon-512.png",
+    "examples/notes-from-underground/site/robots.txt",
+    "examples/notes-from-underground/edition/library.json",
+    "examples/notes-from-underground/site/sw.js",
+    "showcase/assets/social-notes-from-underground.jpg",
+    "examples/notes-from-underground/docs/SOURCE-RIGHTS.md"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -8650,6 +8672,18 @@
       "sha256": "c1babacc561a3170ef7d1356f5c2cd7c043921302cf7dcdee202bf5aac7d1ae1",
       "provenance": "examples/christmas-carol/docs/SOURCE-RIGHTS.md",
       "reason": "Exact reviewed historical text, ten original JPEGs, six primary documents and source notices."
+    },
+    {
+      "path": "examples/notes-from-underground/edition/gallery.jpg",
+      "sha256": "cd35373d10ef039e42cadc8ec5ec0f7d3c2627945486f499d6f2e71aeb2bee1d",
+      "provenance": "examples/notes-from-underground/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact public-domain 1854 museum photograph by Philip Henry Delamotte."
+    },
+    {
+      "path": "examples/notes-from-underground/edition/library.json",
+      "sha256": "520a0ade92a23a7408762755454b7592f66703e89ea1c9cc6decc3cfce8d8680",
+      "provenance": "examples/notes-from-underground/docs/SOURCE-RIGHTS.md",
+      "reason": "Exact reviewed Garnett text and complete Fourth Dream, with source apparatus and licensed transcription adaptation."
     }
   ],
   "reviewedSiteAssets": [
@@ -9150,6 +9184,12 @@
       "sha256": "2ebfcd2530d7ab2e59f26b975ec11f001666be53271f380234db26474e352504",
       "provenance": "showcase/ASSETS.md",
       "reason": "The historical title page and cloth cover of A Christmas Carol alongside the title and edition description."
+    },
+    {
+      "path": "showcase/assets/social-notes-from-underground.jpg",
+      "sha256": "5583ba93361b06f5c76c7730d4de6e117c68995ab55b3242b945db50e524a32d",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "Amber stairs descend into a dark passage beside the title Notes from Underground, with Chernyshevsky’s Fourth Dream."
     }
   ],
   "reviewedHistoricalFiles": [
@@ -10274,6 +10314,24 @@
       "sha256": "255de297268c77fb7a7a24933bd518b9ae8811415c52b05fd8aef04768226cb1",
       "provenance": "examples/christmas-carol/docs/SOURCE-RIGHTS.md",
       "reason": "Original Christmas Carol candle Home Screen artwork."
+    },
+    {
+      "path": "examples/notes-from-underground/site/apple-touch-icon.png",
+      "sha256": "2e951e79c2c40be261287a30e434c326124c38568963d773d5d787d8addde09f",
+      "provenance": "examples/notes-from-underground/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Notes from Underground staircase Home Screen artwork."
+    },
+    {
+      "path": "examples/notes-from-underground/site/icon-192.png",
+      "sha256": "e8104056744d1c448672a1541a06f63c5fe321d359eb32979502a6bf64ebce5a",
+      "provenance": "examples/notes-from-underground/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Notes from Underground staircase Home Screen artwork."
+    },
+    {
+      "path": "examples/notes-from-underground/site/icon-512.png",
+      "sha256": "83d5ffbb8d3452743791f4eb5a4c03fd6c9fe9df57a97a73b888470e917f8b20",
+      "provenance": "examples/notes-from-underground/docs/SOURCE-RIGHTS.md",
+      "reason": "Original Notes from Underground staircase Home Screen artwork."
     }
   ]
 }

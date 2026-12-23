@@ -10563,6 +10563,123 @@
           "sha256": "c4f36c5ae4628ff82a8682d2a9a3444846d2e17aeb242b3ae473dc1338813f24"
         }
       ]
+    },
+    {
+      "id": "notes-from-underground",
+      "title": "Notes from Underground",
+      "description": "Dostoevsky’s Underground Man meets Chernyshevsky’s dream of a society built on cooperation and freedom. Read both visions and explore their dispute over the limits of happiness.",
+      "directory": "examples/notes-from-underground",
+      "sourceCommit": "6f5db79c9f396d704c58ffff8f7f65cd9854bb3a",
+      "sourceFileCount": 20,
+      "runtime": "route-native-v1",
+      "packagingChanges": [
+        "Canonical route-scoped paths, service worker, storage namespace and social metadata. Source JSON unchanged; the historical photograph is an exact separately cached asset."
+      ],
+      "rights": "docs/SOURCE-RIGHTS.md",
+      "browserCommands": [],
+      "url": "https://newreading.app/notes-from-underground/",
+      "reviewedBuild": [
+        {
+          "path": "app.mjs",
+          "bytes": 93708,
+          "sha256": "bbd6b418a1bf24631716df9e71b2348299969b4249b07590ed2b178398eafc11"
+        },
+        {
+          "path": "apple-touch-icon.png",
+          "bytes": 2398,
+          "sha256": "2e951e79c2c40be261287a30e434c326124c38568963d773d5d787d8addde09f"
+        },
+        {
+          "path": "bundle.mjs",
+          "bytes": 4496,
+          "sha256": "14dfd6b8dcecce836a5a18a830a3c986ec8e0193641e1a38110edeeee44673ea"
+        },
+        {
+          "path": "core.mjs",
+          "bytes": 17935,
+          "sha256": "15700c44e8fe1aaec87be7bea0614b8fb6d91db67079c0212412d10f5e82984c"
+        },
+        {
+          "path": "db.mjs",
+          "bytes": 7280,
+          "sha256": "218ab03983c45f27c2e1fcb9f4705f8502c341aced4f9b90be27489730bd2321"
+        },
+        {
+          "path": "gallery.jpg",
+          "bytes": 120639,
+          "sha256": "cd35373d10ef039e42cadc8ec5ec0f7d3c2627945486f499d6f2e71aeb2bee1d"
+        },
+        {
+          "path": "icon-192.png",
+          "bytes": 1416,
+          "sha256": "e8104056744d1c448672a1541a06f63c5fe321d359eb32979502a6bf64ebce5a"
+        },
+        {
+          "path": "icon-512.png",
+          "bytes": 5084,
+          "sha256": "83d5ffbb8d3452743791f4eb5a4c03fd6c9fe9df57a97a73b888470e917f8b20"
+        },
+        {
+          "path": "icon.svg",
+          "bytes": 326,
+          "sha256": "1fd4a4844cb6859948effbbaaf30346406510976b5e4c804261f41d0a4b013ec"
+        },
+        {
+          "path": "index.html",
+          "bytes": 5082,
+          "sha256": "b2a8e0cdd5ba791639a142718e4b5256e344ebcd84cb2e48713735d4b38ca6f2"
+        },
+        {
+          "path": "library.json",
+          "bytes": 338069,
+          "sha256": "520a0ade92a23a7408762755454b7592f66703e89ea1c9cc6decc3cfce8d8680"
+        },
+        {
+          "path": "library.mjs",
+          "bytes": 1088,
+          "sha256": "0e3b0d5250f5bd881c68d4882df9a4d04d86c3ea4c087d8088918e1a44f1c186"
+        },
+        {
+          "path": "manifest.webmanifest",
+          "bytes": 589,
+          "sha256": "93b15af47962bdde2f54121fe2fdd61aaf1729a0cf34805f18eb1615e2b3b2cc"
+        },
+        {
+          "path": "robots.txt",
+          "bytes": 26,
+          "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+        },
+        {
+          "path": "share-card.css",
+          "bytes": 1800,
+          "sha256": "5eeab63b86e85fcab1f60241a50cd2616c171bbe675daecda2b4c49d9e86b188"
+        },
+        {
+          "path": "share-card.mjs",
+          "bytes": 16900,
+          "sha256": "f9a63736d6a513afb2876b716c71c842b920d3e7a8278e72130d1677d4957a5b"
+        },
+        {
+          "path": "share.mjs",
+          "bytes": 1342,
+          "sha256": "d36eef065c7baf34c32696fbe1c0ec04876aecec7420802ab41b21ca2fef1f3f"
+        },
+        {
+          "path": "style.css",
+          "bytes": 30492,
+          "sha256": "367ef21c667249cf05f8751bb2bfb539d8d8462694934aec3ca49d68dffeb8eb"
+        },
+        {
+          "path": "sw.js",
+          "bytes": 1795,
+          "sha256": "5a764775f4e51d0a92b1e0250ae844432d5fdf41e62f20ec5eab67290ef0fb12"
+        },
+        {
+          "path": "text.mjs",
+          "bytes": 4094,
+          "sha256": "020229da9e97a8254e15acdfd3d32d56354d1b6067d49c2f5919e13d94161f1d"
+        }
+      ]
     }
   ],
   "showcaseUrl": "https://read.lookatseel.com/"

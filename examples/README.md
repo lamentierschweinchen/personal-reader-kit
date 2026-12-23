@@ -5,6 +5,7 @@ These are complete, runnable examples of what an agent can build with the kit. E
 | Reader | Character and optional companion | Source |
 | --- | --- | --- |
 | [Immanuel Kant · Selected Works](https://newreading.app/kant/) | The three Critiques, Prolegomena, and Groundwork in English and German, including both German versions of the first Critique. | [Edition and reuse terms](kant/docs/SOURCE-RIGHTS.md) |
+| [Notes from Underground](https://newreading.app/notes-from-underground/) | The complete novella paired with Chernyshevsky’s Fourth Dream. | [Edition and reuse terms](notes-from-underground/docs/SOURCE-RIGHTS.md) |
 | [A Christmas Carol](https://newreading.app/christmas-carol/) | The illustrated book and a companion of original documents, letters and poetry. | [Edition and reuse terms](christmas-carol/docs/SOURCE-RIGHTS.md) |
 | [Candide](https://newreading.app/candide/) | The complete satire and Voltaire’s poem on the Lisbon earthquake. | [Edition and reuse terms](candide/docs/SOURCE-RIGHTS.md) |
 | [Aristotle · Selected Works](https://newreading.app/aristotle/) | Eleven complete works in English and Ancient Greek, including Metaphysics and the six treatises of the Organon. | [Edition and reuse terms](aristotle/docs/SOURCE-RIGHTS.md) |

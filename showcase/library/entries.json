@@ -1390,6 +1390,36 @@
         "The Cry of the Children · 1843"
       ],
       "rightsPath": "examples/christmas-carol/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "notes-from-underground",
+      "exampleId": "notes-from-underground",
+      "title": "Notes from Underground",
+      "author": "Fyodor Dostoevsky",
+      "shortAuthor": "Fyodor Dostoevsky",
+      "kind": "Fiction",
+      "language": "English",
+      "editionLabel": "1864 · Garnett translation",
+      "edition": "The complete novella in Constance Garnett’s translation, paired with the complete Fourth Dream from Chernyshevsky’s What Is to Be Done? in the 1886 English translation.",
+      "feature": "The palace of crystal",
+      "description": "Dostoevsky’s Underground Man meets Chernyshevsky’s dream of a society built on cooperation and freedom. Read both visions and explore their dispute over the limits of happiness.",
+      "categories": [
+        "words",
+        "ideas"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://www.gutenberg.org/ebooks/600",
+        "https://en.wikisource.org/w/index.php?title=A_vital_question;_or,_What_is_to_be_done%3F/Part_Fourth&oldid=7021312"
+      ],
+      "sourceLabels": [
+        "Notes from Underground",
+        "Viéra Pavlovna’s Fourth Dream"
+      ],
+      "rightsPath": "examples/notes-from-underground/docs/SOURCE-RIGHTS.md"
     }
   ]
 }

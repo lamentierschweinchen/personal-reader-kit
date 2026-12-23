@@ -4,6 +4,10 @@
 
 Read Kant in English and German, compare translation choices, and follow arguments by Patricia Kitcher, Paul Guyer, and their fellow Kant scholars. [Read the collection](https://newreading.app/kant/) · [Sources and rights](../examples/kant/docs/SOURCE-RIGHTS.md)
 
+## Notes from Underground
+
+The complete Garnett novella and the complete 1886 Fourth Dream in conversation about freedom and happiness. [Read Notes from Underground](https://newreading.app/notes-from-underground/) · [Sources and rights](../examples/notes-from-underground/docs/SOURCE-RIGHTS.md)
+
 ## A Christmas Carol
 
 The complete illustrated Christmas book and six historical documents on its origins and audience. [Read A Christmas Carol](https://newreading.app/christmas-carol/) · [Sources and rights](../examples/christmas-carol/docs/SOURCE-RIGHTS.md)

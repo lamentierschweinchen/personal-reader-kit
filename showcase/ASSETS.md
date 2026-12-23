@@ -185,3 +185,5 @@ The Candide jacket and `assets/social-candide.jpg` use original lettering and co
 The Aristotle jacket and `assets/social-aristotle.jpg` use original lettering and rules derived from the edition’s Greek and English title treatment.
 
 The Christmas Carol jacket and `assets/social-christmas-carol.jpg` use original lettering, colors, and the candle emblem from the reviewed reader, alongside its historical book-object images. [Source and rights](../examples/christmas-carol/docs/SOURCE-RIGHTS.md).
+
+The Notes from Underground jacket and `assets/social-notes-from-underground.jpg` use original staircase artwork, lettering and amber palette. [Source and rights](../examples/notes-from-underground/docs/SOURCE-RIGHTS.md).
