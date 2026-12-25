@@ -588,6 +588,18 @@
       "alt": "Amber stairs descend into a dark passage beside the title Notes from Underground, with Chernyshevsky’s Fourth Dream.",
       "bytes": 55030,
       "sha256": "5583ba93361b06f5c76c7730d4de6e117c68995ab55b3242b945db50e524a32d"
+    },
+    "blake": {
+      "id": "blake",
+      "file": "assets/social-blake.jpg",
+      "width": 1200,
+      "height": 630,
+      "title": "Songs of Innocence and of Experience",
+      "author": "William Blake",
+      "feature": "Which song comes last?",
+      "alt": "William Blake’s illuminated title page beside the title Songs of Innocence and of Experience and the question “Which song comes last?”",
+      "bytes": 182544,
+      "sha256": "4340c4512fd7e4fa7c84563bc80958cbd9e7572d60598f989e4853b1911da77d"
     }
   }
 }

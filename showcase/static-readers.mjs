@@ -13,11 +13,12 @@ const sourceAssets = Object.freeze({
   quran: /^(?:library\.json|quran-data\.xml|herat\.jpg)$/,
   dhammapada: /^(?:library|dhammapada-(?:data|alignment))\.json$/,
   torah: /^(?:torah\.json|478r\.jpg)$/,
+  blake: /^(?:library\.json|readings\.json|title\.jpg|plates\/y-(?:0[1-9]|[1-4]\d|5[0-4])\.jpg)$/,
   'notes-from-underground': /^(?:library\.json|gallery\.jpg)$/,
   'christmas-carol': /^(?:library\.json)$/,
   candide: /^(?:library\.json|candide-portrait\.jpg|candide-title\.png|lisbon-rijks\.jpg)$/
 });
-export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada', torah:'torah', aristotle:'aristotle',candide:'candide','christmas-carol':'christmas-carol','notes-from-underground':'notes-from-underground', kant:'kant'});
+export const routeNativeReaders = Object.freeze({'world-english-bible':'bible', quran:'quran', dhammapada:'dhammapada', torah:'torah', aristotle:'aristotle',candide:'candide','christmas-carol':'christmas-carol','notes-from-underground':'notes-from-underground', blake:'blake', kant:'kant'});
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 
 export function routeNativeInput(id, name) {
@@ -72,6 +73,7 @@ const nativeProfiles = Object.freeze({
   candide: {module:'app.mjs', generic:true},
   'christmas-carol': {module:'app.mjs', generic:true},
   'notes-from-underground': {module:'app.mjs', generic:true},
+  blake: {module:'app.mjs', generic:true},
 });
 const canonicalJSON = value => JSON.stringify(value, (_key,item) => item && typeof item === 'object' && !Array.isArray(item)
   ? Object.fromEntries(Object.keys(item).sort().map(key => [key,item[key]])) : item);
@@ -187,6 +189,10 @@ function updateWorker(id,base,original,files){
     files.set('offline-manifest.json',Buffer.from(JSON.stringify(manifest,null,2)+'\n'));
   }else if(id==='quran')replaceVersion(/^const VERSION = '([a-f0-9]+)';$/m);
   else if(id==='torah')replaceVersion(/^const cacheName="torah-([a-f0-9]+)"/m);
+  else if(id==='blake'){
+    updatedPinMap(/^const version="[a-f0-9]+", inventory=(\{[^\n]+\});$/m,base+'index.html');
+    replaceVersion(/^const version="([a-f0-9]+)"/m);
+  }
   else if(id==='notes-from-underground')replaceVersion(/^const CACHE='notes-from-underground-reader-([a-f0-9]+)';$/m);
   else if(id==='christmas-carol')replaceVersion(/^const CACHE='christmas-carol-reader-([a-f0-9]+)';$/m);
   else if(id==='candide')replaceVersion(/^const CACHE='candide-reader-([a-f0-9]+)';$/m);
@@ -228,7 +234,9 @@ export async function routeNativeMountFiles(entry,source){
   let publicBooks=[];
   if(profile.generic){
     const {validateBook}=await import(pathToFileURL(path.join(source,'site/core.mjs')));
-    let books=JSON.parse(files.get('library.json')).map(validateBook);
+    const library=JSON.parse(files.get('library.json'));
+    // Blake's restore format stores the book together with its plate manifest.
+    let books=entry.id==='blake' ? [validateBook(library.book)] : library.map(validateBook);
     if(entry.id==='aristotle'){
       // These originals are facsimiles. Their placeholder page labels are not a
       // restored text view, and viewing an illustration isn't a text-read signal.

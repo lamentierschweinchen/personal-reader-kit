@@ -5,7 +5,7 @@ import {escape, validateEntries} from '../library/render.mjs';
 
 const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>';
 const back = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12H5m6-6-6 6 6 6"/></svg>';
-const short = {ballads:'Ballads and a play',shakespeare:'A kingdom for a stage',rome:'Caesar and the emperors',douglass:'Douglass · Narrative',poe:'The House of Usher',alice:'Alice in Wonderland', walden:'Walden', 'two-halls':'Two lecture halls', 'music-and-feeling':'What can music say?'};
+const short = {blake:'Songs · Blake',ballads:'Ballads and a play',shakespeare:'A kingdom for a stage',rome:'Caesar and the emperors',douglass:'Douglass · Narrative',poe:'The House of Usher',alice:'Alice in Wonderland', walden:'Walden', 'two-halls':'Two lecture halls', 'music-and-feeling':'What can music say?'};
 const lines = {
   'at-table':'Asparagus, stock and coffee, compared.',
   'inward-life':'Three accounts of spiritual experience.',

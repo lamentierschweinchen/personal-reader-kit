@@ -187,3 +187,5 @@ The Aristotle jacket and `assets/social-aristotle.jpg` use original lettering an
 The Christmas Carol jacket and `assets/social-christmas-carol.jpg` use original lettering, colors, and the candle emblem from the reviewed reader, alongside its historical book-object images. [Source and rights](../examples/christmas-carol/docs/SOURCE-RIGHTS.md).
 
 The Notes from Underground jacket and `assets/social-notes-from-underground.jpg` use original staircase artwork, lettering and amber palette. [Source and rights](../examples/notes-from-underground/docs/SOURCE-RIGHTS.md).
+
+The jacket for William Blake and `assets/social-blake.jpg` use the engraved title of *Songs of Innocence and of Experience*, copy Y, ca. 1825, The Metropolitan Museum of Art, Rogers Fund, 1917, 17.10.1. Open Access (CC0). [Title plate](https://www.metmuseum.org/art/collection/search/347832) · [Sources](../examples/blake/docs/SOURCE-RIGHTS.md).

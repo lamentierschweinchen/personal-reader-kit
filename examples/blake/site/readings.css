@@ -1,0 +1,132 @@
+.invitation{max-width:33em;padding:0 6px}
+#dialog:has(.study),#consult{overscroll-behavior:contain;width:min(96vw,860px);height:94dvh;max-height:94dvh;scroll-padding-top:80px}
+#dialog:has(.study) .dialog-header{margin:0 auto 1.2em;column-gap:clamp(4px,1vw,12px);flex-wrap:nowrap}
+#dialog:has(.study) .dialog-header h2{min-width:0;font:italic 1.5rem/1.1 var(--serif)}
+#dialog:has(.study) .dialog-header button,.leaf-head button,.likewise button{
+  padding:0 4px;color:var(--accent);font:500 .84rem var(--sans)
+}
+.study [hidden],#dialog .dialog-header [hidden]{display:none}
+.study{max-width:min(100%,calc(var(--measure) + 3rem));margin:auto;line-height:1.45}
+.study button{padding:0;text-align:left;color:var(--accent)}
+.study .ui-icon,#consult .ui-icon{vertical-align:middle}
+.writing,.directory{padding-bottom:2em}
+.study h3{margin:.16em 0 .24em;line-height:1.05;font-weight:400;font-size:clamp(2rem,4.6vw,3rem);letter-spacing:-.03em}
+.study h3:focus,.writer-note:focus,.speech:focus{outline:none}
+.byline,.directory-label,.leaf-title,.group,.note-id{display:block;color:var(--accent);font:500 .81rem/1.45 var(--sans);letter-spacing:.025em}
+.directory h3{font-style:italic;margin-bottom:.6em}
+.directory button{display:block;width:100%;border-top:1px solid var(--line);padding:.85rem 0}
+.directory .work-title{display:block;margin-top:.18em;color:var(--ink);font:1.68rem/1.15 var(--serif)}
+.directory button:hover .work-title{color:var(--accent)}
+.directory .ui-icon{color:var(--accent);width:.65em}
+.attribution p{margin:.35em 0 0;font:1.36rem/1.28 var(--serif);text-wrap:pretty}
+.attribution nav,.coda,.likewise{display:flex;align-items:center;gap:4px 1.25em;flex-wrap:wrap;font:500 .85rem/1.3 var(--sans);color:var(--accent)}
+.attribution nav{border-bottom:1px solid var(--line);margin:.2em 0 .65em}
+.witness,.covering summary,.witness-id,.clarification,.fold,.note-id{font:.9rem/1.45 var(--sans)}
+.witness-id{color:var(--muted);margin:0 auto}
+.study summary{color:var(--accent);cursor:pointer;padding:12px 0;min-height:44px}
+.witness a{display:block;color:var(--accent);line-height:1.45;text-underline-offset:.2em;min-height:44px;padding:.7em 0}
+.witness[open]{margin-bottom:1em;border-bottom:1px solid var(--line)}
+.essay{font:var(--size)/calc(var(--leading)*.92) var(--serif);font-variant-numeric:oldstyle-nums}
+.essay .speech{display:block;white-space:pre-wrap;margin:0 auto .93em}
+.speech.signature{text-align:right;margin-bottom:.2em}
+.signature+.prose{margin-top:1.6em}
+.speech.subhead{text-align:center;font-size:.95em}
+.speech.entry{padding:.25em 0;margin:0;border-bottom:1px solid var(--line)}
+.speech.entry+.prose{margin-top:1.25em}
+.speech.verse{margin:1em 0 1em clamp(0em,2vw,2em);line-height:calc(var(--leading)*.82)}
+.speech.key{border-block:1px solid var(--line);padding:.8em 0;margin:1.3em 0}
+.speech .small-caps{font-variant-caps:small-caps;letter-spacing:.02em}
+.speech u{text-underline-offset:.13em;text-decoration-skip-ink:none}
+.speech .citation{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.speech .citation:hover,.speech .citation:focus-visible,.study .arrival{background:var(--wash)}
+.speech .note-call{display:inline;min-width:30px;min-height:28px;vertical-align:super;font:500 .72em/1.1 var(--serif);text-align:center}
+.speech .writer-note{display:block;border-inline-start:2px solid var(--accent);margin:.7em 0;padding:.6em .7em;background:var(--wash);font-size:.95em}
+.essay .writer-note .speech{margin:.65em 0}
+.clarification{display:block;font-style:italic}
+.study .writer-note .fold{font-weight:500;min-height:44px}
+.essay .group{margin:2em 0 .65em;text-transform:uppercase;letter-spacing:.12em}
+.coda{justify-content:space-between;border-top:1px solid var(--line);margin-top:2rem;padding:.5rem 0}
+#consult{width:min(97vw,1240px);padding:0 clamp(12px,3vw,40px) 25px}
+.leaf-head{position:sticky;z-index:2;top:0;background:var(--paper);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);color:var(--muted);font:500 .82rem var(--sans)}
+.leaf-head button{font-size:.94rem;padding:0}
+.likewise{gap:0 .9rem;border-bottom:1px solid var(--line)}
+.likewise span{color:var(--muted)}
+.likewise button{padding:0}
+.proof{padding-block:1.5em}
+.proof+.proof{border-top:1px solid var(--line)}
+.proof figure{top:72px}
+.proof .leaf-title{margin:0 auto 1.6em;color:var(--muted)}
+@media(max-width:760px){
+  #dialog:has(.study),#consult{height:100dvh;width:100%;max-width:100%;max-height:100dvh;border:0}
+  #dialog:has(.study) .dialog-header{margin-bottom:1em;gap:4px}
+  #dialog:has(.study) .dialog-header h2{font-size:1.2rem}
+  #dialog:has(.study) .dialog-header button{font-size:.78rem;padding:0}
+  .study .attribution p{font-size:1.19rem}
+  .study .attribution nav{gap:0 12px;font-size:.8rem}
+  .study .directory .work-title{font-size:1.4rem}
+  .byline,.leaf-title{font-size:.78rem;letter-spacing:0}
+  .witness-id,.covering summary,.witness{font-size:.83rem}
+  .essay{font-size:calc(var(--size)*.95);line-height:calc(var(--leading)*.86)}
+  .speech.verse{margin:1em 0}
+  .proof .leaf-title{margin:0 0 1em}
+  .likewise{font-size:.8rem}
+}
+@media(max-height:500px){
+  .proof figure{top:54px}
+}
+
+.speech .writer-note{white-space:normal}
+.study .lead{display:none;margin:0 0 .75em;outline:none}
+.study .lead.visible{display:block}
+.study .lead button,.undo-turn{font:500 .84rem var(--sans);min-height:44px;color:var(--accent)}
+.study .lead.arrival{background:var(--paper)}
+.study .lead h3{margin:0 auto .45em}
+.leaf-head label{font-size:.77rem}
+.leaf-head select{border:0;border-bottom:1px solid var(--line);background:var(--paper);min-height:44px;padding:0 3px;color:var(--accent);font-size:.85rem}
+#consult .leaf-title span{display:inline-block;margin-left:1em;font-weight:600;color:var(--accent)}
+.undo-turn{padding:0}
+.turns,.gap{max-width:37rem;margin:1.75rem auto}
+.turns h4{margin:0 0 .35em;font:italic 1.65rem var(--serif)}
+.turns button,.turns .end{padding:.75em 0;display:flex;align-items:baseline;gap:12px;width:100%;text-align:left;border-top:1px solid var(--line);color:var(--accent)}
+.turns button span:first-child,.turns .end span{min-width:7rem;font:500 .85rem/1.3 var(--sans);color:var(--muted)}
+.turns button span+span,.turns .end em{font:1.35rem/1.18 var(--serif)}
+.turns small{display:block;font:500 .76rem var(--sans);margin-bottom:.25em}
+.turns .end em{font-style:italic;color:var(--muted)}
+.turns .earlier{font-size:.9rem;align-items:center}
+.turns button:hover span+span{text-decoration:underline}
+@media(max-width:480px){
+ .turns button span:first-child,.turns .end span{min-width:5.7rem;font-size:.81rem}
+ .turns button span+span,.turns .end em{font-size:1.14rem}
+ .leaf-head select{font-size:.8rem}
+ .leaf-head button{font-size:.86rem}
+}
+.study .lead{margin-top:2em}
+#consult .leaf-head button:focus:not(:focus-visible){outline:none}
+.turns .earlier{justify-content:flex-start;line-height:1.35}
+.essay .catalogue{white-space:normal}
+.essay .catalogue .citation{display:flex;align-items:baseline;gap:12px;justify-content:space-between;font:inherit;min-height:44px;padding:.3em 0;line-height:1.28;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
+.essay .catalogue .citation:after{content:attr(data-leaf);font:500 .78rem/1.2 var(--sans);white-space:nowrap;color:var(--accent);min-width:3em;text-align:right}
+.essay .catalogue .citation:hover{color:var(--accent)}
+.follow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2px 20px;font:500 .84rem/1.4 var(--sans);margin-bottom:1em}
+.speech.entry+.follow{margin:0 0 .4em}
+.study .speech.arrival{background:transparent}
+
+#dialog:has(.study) .dialog-header #dialog-title button{font:inherit;color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.18em;text-decoration-thickness:1px;padding:0}
+.essays{border-top:1px solid var(--line);margin-top:1.75rem;padding-top:.45rem}
+.essay .speech.verse{white-space:normal}
+.quoted-line{display:block;white-space:pre-wrap;padding-left:1.45em;text-indent:-1.45em}
+.quoted-line.inset{padding-left:2.45em}
+.quoted-line:empty{height:.9em}
+.quoted-line .writer-note,.quoted-line button{text-indent:0}
+.study .gloss-sign{font:inherit;min-width:0;min-height:0;padding:0 .12em;display:inline}
+.glosses{display:flex;flex-wrap:wrap;gap:0 1.5em;margin:-1em 0 1em;font:500 .84rem var(--sans)}
+.glosses u{font:1.55em var(--serif);text-underline-offset:.12em;margin-right:.16em}
+.evidence,.orders{font:.87rem/1.45 var(--sans);color:var(--muted)}
+.evidence a,.orders a{color:var(--accent);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.evidence a{display:block;min-height:44px;padding:.7em 0}
+.orders summary{cursor:pointer;padding:12px 0;min-height:44px;color:var(--accent)}
+.orders p{margin:0 auto .8em;max-width:42rem}
+#consult>.orders{border-bottom:1px solid var(--line)}
+.gap{max-width:min(100%,26rem)}
+.gap h3{margin:1em 0;font:1.55rem var(--serif);letter-spacing:.04em}
+.gap button{display:block;text-align:left;min-height:44px;padding:.5em 0;color:var(--accent);font:.9rem/1.4 var(--sans)}

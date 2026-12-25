@@ -2931,7 +2931,92 @@
     "examples/notes-from-underground/edition/library.json",
     "examples/notes-from-underground/site/sw.js",
     "showcase/assets/social-notes-from-underground.jpg",
-    "examples/notes-from-underground/docs/SOURCE-RIGHTS.md"
+    "examples/notes-from-underground/docs/SOURCE-RIGHTS.md",
+    "examples/blake/site/Italic.ttf",
+    "examples/blake/site/OFL.txt",
+    "examples/blake/site/Roman.ttf",
+    "examples/blake/site/app.mjs",
+    "examples/blake/site/apple-touch-icon.png",
+    "examples/blake/site/bundle.mjs",
+    "examples/blake/site/core.mjs",
+    "examples/blake/site/db.mjs",
+    "examples/blake/site/folio.css",
+    "examples/blake/site/folio.mjs",
+    "examples/blake/site/icon-192.png",
+    "examples/blake/site/icon-512.png",
+    "examples/blake/site/icon.svg",
+    "examples/blake/site/index.html",
+    "examples/blake/edition/library.json",
+    "examples/blake/site/library.mjs",
+    "examples/blake/site/manifest.webmanifest",
+    "examples/blake/edition/plates/y-01.jpg",
+    "examples/blake/edition/plates/y-02.jpg",
+    "examples/blake/edition/plates/y-03.jpg",
+    "examples/blake/edition/plates/y-04.jpg",
+    "examples/blake/edition/plates/y-05.jpg",
+    "examples/blake/edition/plates/y-06.jpg",
+    "examples/blake/edition/plates/y-07.jpg",
+    "examples/blake/edition/plates/y-08.jpg",
+    "examples/blake/edition/plates/y-09.jpg",
+    "examples/blake/edition/plates/y-10.jpg",
+    "examples/blake/edition/plates/y-11.jpg",
+    "examples/blake/edition/plates/y-12.jpg",
+    "examples/blake/edition/plates/y-13.jpg",
+    "examples/blake/edition/plates/y-14.jpg",
+    "examples/blake/edition/plates/y-15.jpg",
+    "examples/blake/edition/plates/y-16.jpg",
+    "examples/blake/edition/plates/y-17.jpg",
+    "examples/blake/edition/plates/y-18.jpg",
+    "examples/blake/edition/plates/y-19.jpg",
+    "examples/blake/edition/plates/y-20.jpg",
+    "examples/blake/edition/plates/y-21.jpg",
+    "examples/blake/edition/plates/y-22.jpg",
+    "examples/blake/edition/plates/y-23.jpg",
+    "examples/blake/edition/plates/y-24.jpg",
+    "examples/blake/edition/plates/y-25.jpg",
+    "examples/blake/edition/plates/y-26.jpg",
+    "examples/blake/edition/plates/y-27.jpg",
+    "examples/blake/edition/plates/y-28.jpg",
+    "examples/blake/edition/plates/y-29.jpg",
+    "examples/blake/edition/plates/y-30.jpg",
+    "examples/blake/edition/plates/y-31.jpg",
+    "examples/blake/edition/plates/y-32.jpg",
+    "examples/blake/edition/plates/y-33.jpg",
+    "examples/blake/edition/plates/y-34.jpg",
+    "examples/blake/edition/plates/y-35.jpg",
+    "examples/blake/edition/plates/y-36.jpg",
+    "examples/blake/edition/plates/y-37.jpg",
+    "examples/blake/edition/plates/y-38.jpg",
+    "examples/blake/edition/plates/y-39.jpg",
+    "examples/blake/edition/plates/y-40.jpg",
+    "examples/blake/edition/plates/y-41.jpg",
+    "examples/blake/edition/plates/y-42.jpg",
+    "examples/blake/edition/plates/y-43.jpg",
+    "examples/blake/edition/plates/y-44.jpg",
+    "examples/blake/edition/plates/y-45.jpg",
+    "examples/blake/edition/plates/y-46.jpg",
+    "examples/blake/edition/plates/y-47.jpg",
+    "examples/blake/edition/plates/y-48.jpg",
+    "examples/blake/edition/plates/y-49.jpg",
+    "examples/blake/edition/plates/y-50.jpg",
+    "examples/blake/edition/plates/y-51.jpg",
+    "examples/blake/edition/plates/y-52.jpg",
+    "examples/blake/edition/plates/y-53.jpg",
+    "examples/blake/edition/plates/y-54.jpg",
+    "examples/blake/site/portfolio.mjs",
+    "examples/blake/site/readings.css",
+    "examples/blake/edition/readings.json",
+    "examples/blake/site/readings.mjs",
+    "examples/blake/site/robots.txt",
+    "examples/blake/site/share-card.css",
+    "examples/blake/site/share-card.mjs",
+    "examples/blake/site/share.mjs",
+    "examples/blake/site/style.css",
+    "examples/blake/site/sw.js",
+    "examples/blake/site/text.mjs",
+    "examples/blake/edition/title.jpg",
+    "showcase/assets/social-blake.jpg",
+    "examples/blake/docs/SOURCE-RIGHTS.md"
   ],
   "starterFiles": [
     ".github/workflows/check.yml",
@@ -8684,6 +8769,348 @@
       "sha256": "520a0ade92a23a7408762755454b7592f66703e89ea1c9cc6decc3cfce8d8680",
       "provenance": "examples/notes-from-underground/docs/SOURCE-RIGHTS.md",
       "reason": "Exact reviewed Garnett text and complete Fourth Dream, with source apparatus and licensed transcription adaptation."
+    },
+    {
+      "path": "examples/blake/edition/library.json",
+      "sha256": "475f730a0cbc543f707b01bd75e098e569899fbc9b41169942b1382f87265b36",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "Met copy Y, direct lettering, image records, editorial descriptions and recoverable anchors for all 54 designs by William Blake."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-01.jpg",
+      "sha256": "ec6451855751c592f6f84391d312557c78f74b1c72f494efa67ee07aeaba03cb",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 1. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-02.jpg",
+      "sha256": "788ffd155213e605d159f6c9dcbb8ffd3c623f86ee46f7dd2b2db7b838b5e05d",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 2. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-03.jpg",
+      "sha256": "c438540ee9333c301eeb57f64c02426aa9164e687532dac80306af4ff857ddb7",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 3. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-04.jpg",
+      "sha256": "2538ed90d750843ee481f4b56f7550472d4f28594d8bea8c1a24f5aae52f4c3b",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 4. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-05.jpg",
+      "sha256": "44c134394a5384f7e789cf407c3b564611fa123517fda9696e848f55c809c383",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 5. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-06.jpg",
+      "sha256": "e14fe60aaf0b92a8828f48b3234a762efcc438669e0e5a9d260b688688d2822d",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 6. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-07.jpg",
+      "sha256": "fff943ca6c0ad276019b3f0d59d089d8672a02e43c966fd2946207f6f8f8277a",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 7. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-08.jpg",
+      "sha256": "76a2abc6d2b8c528fbdbd41c0b5553b3e537ded3c32d09385182975af7f46294",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 8. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-09.jpg",
+      "sha256": "34914824191b872ed78eedfb10d8526615407e16d16c5216bb9dc1be0de4364f",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 9. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-10.jpg",
+      "sha256": "cdf3072f47908501fec5f1ed10c7abeb03a6b917d9545ac5a778d11d7dd924f9",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 10. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-11.jpg",
+      "sha256": "873eef0f3aed3bc15a0b6fb00ebd86732f444f66ee5778c7be62e226c0a04946",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 11. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-12.jpg",
+      "sha256": "3940ff0a436063d5d9b7dae26371fdf20b92e1c3c11e26ace705652d2898abe8",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 12. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-13.jpg",
+      "sha256": "241c3aaf9360836f883c6cc8fb484aaa710b6413e7b1aa5a6d126ba912fd0c49",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 13. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-14.jpg",
+      "sha256": "271d0cda8254ec93e5fdde41ed26e9c0f6cfbbae295ed8d2474ccac2beed2ad5",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 14. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-15.jpg",
+      "sha256": "558dff9c3f8096e45d535df6167d94715f30ce09ea47eaa858f2f9d92a6a60d6",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 15. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-16.jpg",
+      "sha256": "cf2270ba9d16ec0d617e4e0bdee77741c320e2485ba43afd900c05d5c51cc195",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 16. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-17.jpg",
+      "sha256": "c39031b5264b2162f16e3b8890d248dd35eaaf4e52b94f62a79bd7f4c4e3d5cb",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 17. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-18.jpg",
+      "sha256": "df41f9c7fd7fbc297ef09f2318ffbc566c328b0f5820baacdd0c8f4b7cca85d4",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 18. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-19.jpg",
+      "sha256": "5146e205bdd5cb2674c9a72407def277785eba7b9a474f201234d9b01881ee31",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 19. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-20.jpg",
+      "sha256": "9a965abd1fab7cd383a0eeb30bc02e90957bdc1a257966f781e3cbebba554d7d",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 20. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-21.jpg",
+      "sha256": "5a635b2b6f75a9af3745b612997ba3f7ee019f2d5be95b50f101daa724f18606",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 21. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-22.jpg",
+      "sha256": "fb5bbe587e90a07a5d638b7d566091646a091b2a62d930d4f7e9d51fc1f87572",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 22. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-23.jpg",
+      "sha256": "2c1399d481665eead3cd26280c0cd203da67c0d93a33bd11238716d4db0d7b3b",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 23. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-24.jpg",
+      "sha256": "4da6a47de74891af6940c6c82f00594a3bfc8aacbb83acb462d917bde9588a05",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 24. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-25.jpg",
+      "sha256": "979021c7a04240fe2178e71fb8cf04d10f45d024feabda308f1f43615cdd8dce",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 25. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-26.jpg",
+      "sha256": "6e410713f7db94e22eb2848dbfa029d7edb363b13b0a479c045be83d0bb73242",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 26. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-27.jpg",
+      "sha256": "587eaf14603a3d9146f6f5f3ba27719f656d0870fb43e900ab886ee789a338f6",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 27. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-28.jpg",
+      "sha256": "93ed77763a606be068c19ca1719636fde43ecf4d58c5c656a327e94c18e8449f",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 28. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-29.jpg",
+      "sha256": "c0fc326e86b0b47965c18c0a69b7f08ac22e6ec1d0ab40e01f20553e7f8c9c8f",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 29. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-30.jpg",
+      "sha256": "2f476bbb3bd0f4edf1c516e946e8c7d5fa9d4c4faac58fdc0e9c865179074afb",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 30. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-31.jpg",
+      "sha256": "95be756fe5b0b4bcc4d397fe880434f5f04698d2a1d552aac829edf8082591a4",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 31. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-32.jpg",
+      "sha256": "78590a5015c133d3a531fc93365c1c96a79d2d17e2d2aa31306ab1c96621143b",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 32. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-33.jpg",
+      "sha256": "1e2a74119dfec60cee02dccbf1eef4d6d8dbce661da3a10ae9007ca9ab247a93",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 33. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-34.jpg",
+      "sha256": "db1a7b749b4220c4c88811f0871aedc274c7135a34ba071dba76a922724c6a40",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 34. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-35.jpg",
+      "sha256": "e7c655a05f81b68d3480c0f461f617d3ccb60c2eccba8f6a323f51d15841e849",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 35. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-36.jpg",
+      "sha256": "4492b69ecc98ccfcdf333a1e3e8787fa71b4bd7f20e022600caf53c05fc23ff1",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 36. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-37.jpg",
+      "sha256": "e213407bd068b437497504f02f2d765999017bd2152348389cca7ae00345843e",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 37. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-38.jpg",
+      "sha256": "b813dbf320b7e5b6d5d3960273b0f6fcd679f7f1734fc55e96b50033581a390f",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 38. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-39.jpg",
+      "sha256": "2d6bb86c8bc4407b51f9a9022cbec32c066e173aae655361f65cf117ab3307b6",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 39. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-40.jpg",
+      "sha256": "d7a550d21c4111ae022acd68957216272a5df1b9b708e8620f0a397fc338b502",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 40. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-41.jpg",
+      "sha256": "4869b642eb1275185645c534c88160c0b0fb6d56ea7d3a2a262a7b7f39fa78ea",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 41. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-42.jpg",
+      "sha256": "0323c091128fd40935619533cd5b9310d445af30966a97da637b4c3d4a4f5712",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 42. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-43.jpg",
+      "sha256": "1ef0bad82983f8522edd7878ed505a94e4d90ae77d366eae3815f818e632c133",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 43. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-44.jpg",
+      "sha256": "17f61dade7088f85a85d21522d04cb7a343e91c57a3c5a9a7d358c5e3f19660f",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 44. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-45.jpg",
+      "sha256": "33a067a07c2a562d8db67410bfe6963fb4bd88ccdd5028090277ff009a1b7ec9",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 45. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-46.jpg",
+      "sha256": "a5c42e9fa96af018091eed06a8a9124ff1dd3d07cb419f9ba19a663b81f93aa5",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 46. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-47.jpg",
+      "sha256": "f9abbecfa95a3051b72df77095495072ec2288bf842a85ca4f42952ed5d5bae1",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 47. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-48.jpg",
+      "sha256": "58e06249f5a61cdb8888337261070259fdfdfe3a45b62064f2c37addef8ec894",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 48. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-49.jpg",
+      "sha256": "5bf1c172e0b9ef219c835b78434a65c99123f601fe9aa17fb6a91f1d96b00336",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 49. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-50.jpg",
+      "sha256": "d4352147ac0fbfc620fd1a442672e82a74c7ef418c360ccb926352ddab87a2b2",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 50. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-51.jpg",
+      "sha256": "9f666d472f9d5baffd0af63b02890c0af7b38b6e54480ce5b0cb8f6224c0f834",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 51. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-52.jpg",
+      "sha256": "4a25b9bc8fd3affc126eed91c1661352868c633269e2e32ec3c1b8fc286dff20",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 52. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-53.jpg",
+      "sha256": "3a001a7ddf1f367caa51a84f4bd4791425d3a2f4cca1ae668fbe2692bffc715f",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 53. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/plates/y-54.jpg",
+      "sha256": "95ac37af323a8be2695324b583eeb5e767e8ea3cb88b8199aed5b0adf9728b9e",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake, Songs, copy Y, plate 54. Met Open Access, CC0, numbered source in plate table."
+    },
+    {
+      "path": "examples/blake/edition/readings.json",
+      "sha256": "b28d4349e90c656cc84a8916f7d1d958194d99968fd4c73c949c0f4170505fd6",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "Historical readings, letters, commentary and alternate orders from the exact editions published in 1824–1921, with newly prepared links and editorial labels."
+    },
+    {
+      "path": "examples/blake/edition/title.jpg",
+      "sha256": "120a660a7ce43c4b6ffbb14492fab8945b80a4343d5fddda0d67156f5fe1dfe5",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "William Blake’s title design, cropped for the library jacket. The Met, Open Access CC0, 17.10.1."
     }
   ],
   "reviewedSiteAssets": [
@@ -9190,6 +9617,12 @@
       "sha256": "5583ba93361b06f5c76c7730d4de6e117c68995ab55b3242b945db50e524a32d",
       "provenance": "showcase/ASSETS.md",
       "reason": "Amber stairs descend into a dark passage beside the title Notes from Underground, with Chernyshevsky’s Fourth Dream."
+    },
+    {
+      "path": "showcase/assets/social-blake.jpg",
+      "sha256": "4340c4512fd7e4fa7c84563bc80958cbd9e7572d60598f989e4853b1911da77d",
+      "provenance": "showcase/ASSETS.md",
+      "reason": "William Blake’s illuminated title page beside the title Songs of Innocence and of Experience and the question “Which song comes last?”"
     }
   ],
   "reviewedHistoricalFiles": [
@@ -9448,6 +9881,22 @@
       "license": "examples/torah/site/Licenses.txt",
       "licenseSha256": "cd29dbb1528a3ce89e66e76c7287b0866e93c43d49a8cf8a1c73804109c28214",
       "reason": "Unmodified Ezra SIL with the full redistributed font notice."
+    },
+    {
+      "path": "examples/blake/site/Italic.ttf",
+      "sha256": "bba2c4499c93c9612b90b9825d32b07da52fce2fe57562a1eb6b833553f93c4e",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "license": "examples/blake/site/OFL.txt",
+      "licenseSha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+      "reason": "EB Garamond distributed with the complete SIL Open Font License 1.1."
+    },
+    {
+      "path": "examples/blake/site/Roman.ttf",
+      "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "license": "examples/blake/site/OFL.txt",
+      "licenseSha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+      "reason": "EB Garamond distributed with the complete SIL Open Font License 1.1."
     }
   ],
   "reviewedIconFiles": [
@@ -10332,6 +10781,24 @@
       "sha256": "83d5ffbb8d3452743791f4eb5a4c03fd6c9fe9df57a97a73b888470e917f8b20",
       "provenance": "examples/notes-from-underground/docs/SOURCE-RIGHTS.md",
       "reason": "Original Notes from Underground staircase Home Screen artwork."
+    },
+    {
+      "path": "examples/blake/site/apple-touch-icon.png",
+      "sha256": "e0a302d30ac3672665d96e3845ee625d7cca5acf3dc5bf194f6454717c9edfa8",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "Blake edition Home Screen artwork, credited with its reproduction sources."
+    },
+    {
+      "path": "examples/blake/site/icon-192.png",
+      "sha256": "901743dc3332f1822abaf883adf80001dfe8cf6b4e891905ef9fc31ac06ddbb5",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "Blake edition Home Screen artwork, credited with its reproduction sources."
+    },
+    {
+      "path": "examples/blake/site/icon-512.png",
+      "sha256": "058b171136d7ea1f1770a9cbe757abc7714815db145d03f9cc34dd2874ed37f7",
+      "provenance": "examples/blake/docs/SOURCE-RIGHTS.md",
+      "reason": "Blake edition Home Screen artwork, credited with its reproduction sources."
     }
   ]
 }

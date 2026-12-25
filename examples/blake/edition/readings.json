@@ -1,0 +1,3542 @@
+{
+  "edition": "110f08e80786294fa03d414e652a7b086a6dc15dea8c685505d6f095d09c5e1f",
+  "title": "Which song comes last?",
+  "invitation": "Swinburne calls To Tirzah the last song in Experience. Copy Y goes on for two more songs.",
+  "writers": [
+    {
+      "id": "coleridge",
+      "author": "Samuel Taylor Coleridge",
+      "year": "February 12, 1818",
+      "title": "Coleridge borrowed Blake",
+      "description": "When he returned the Songs to Charles Augustus Tulk, Coleridge enclosed a list. He marked the poems and sometimes the pictures too.",
+      "source": "Letters of Samuel Taylor Coleridge, edited by Ernest Hartley Coleridge (London, 1895), vol. II, letter CCXIX, pp. 684–688.",
+      "href": "https://www.gutenberg.org/cache/epub/44554/pg44554-images.html#fna_163",
+      "more": [
+        {
+          "label": "The printed marks on page 687",
+          "href": "https://archive.org/details/lettersofsamuelt02coleuoft/page/687/mode/1up"
+        },
+        {
+          "label": "Tulk’s copy and Coleridge’s manuscript",
+          "href": "https://www.sothebys.com/en/buy/auction/2024/three-poets-william-blake-a-e-housman-robert-frost/william-blake-poems-with-very-wild-and-interesting"
+        },
+        {
+          "label": "David M. Baulch on the letters to Cary and Tulk",
+          "href": "https://friendsofcoleridge.com/wp-content/uploads/2025/03/Baulch_ColBlake.html",
+          "scholar": true
+        }
+      ],
+      "provenance": "Tulk lent him copy J. The plates here come from copy Y. Coleridge lists “The School Boy” and “The Voice of the Ancient Bard” in the first group. They close the second book in Y.",
+      "preparation": "The marks follow the 1895 printing. Each entry begins on a new line. The note numbers follow the Project Gutenberg transcription. Coleridge gives no title for “p. 13.”",
+      "blocks": [
+        {
+          "kind": "subhead",
+          "text": "CCXIX. TO CHARLES AUGUSTUS TULK.[163]",
+          "marks": [],
+          "id": "address",
+          "notes": [
+            {
+              "id": "ed-163",
+              "label": "[163]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "[163] Charles Augustus Tulk, described by Mr. Campbell as “a man of fortune with an uncommon taste for philosophical speculation,” was an eminent Swedenborgian, and mainly instrumental in establishing the “New Church” in Great Britain. It was through Coleridge’s intimacy with Mr. Tulk that his writings became known to the Swedenborgian community, and that his letters were read at their gatherings. I possess transcripts of twenty-five letters from Coleridge to Tulk, in many of which he details his theories of ontological speculation. The originals were sold and dispersed in 1882.",
+                  "marks": [],
+                  "id": "fn-0"
+                },
+                {
+                  "kind": "prose",
+                  "text": "A note on Swedenborg’s treatise, “De Cultu et Amore Dei,” is printed in Notes Theological and Political, London, 1853, p. 110, but a long series of marginalia on the pages of the treatise, “De Cœlo et Inferno,” of which a transcript has been made, remains unpublished.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 72,
+                      "end": 103
+                    }
+                  ],
+                  "id": "fn-1"
+                },
+                {
+                  "kind": "prose",
+                  "text": "For Coleridge’s views on Swedenborgianism, see “Notes on Noble’s Appeal,” Literary Remains; Coleridge’s Works, Harper & Brothers, 1853, v. 522-527.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 74,
+                      "end": 90
+                    },
+                    {
+                      "kind": "i",
+                      "start": 104,
+                      "end": 109
+                    }
+                  ],
+                  "id": "fn-2"
+                }
+              ],
+              "title": "E. H. Coleridge · 1895",
+              "start": 32
+            }
+          ]
+        },
+        {
+          "kind": "signature",
+          "text": "Highgate, Thursday evening, 1818.",
+          "marks": [
+            {
+              "kind": "sc",
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "id": "dateline"
+        },
+        {
+          "kind": "prose",
+          "text": "Dear Sir,—As an innocent female often blushes not at any image which had risen in her own mind, but from a confused apprehension of some x y z that might be attributed to her by others, so did I feel uncomfortable at the odd coincidence of my commending to you the late Swedenborgian advertisement. But when I came home I simply asked Mrs. G. if she remembered my having read to her such an address. She instantly replied not only in the affirmative, but mentioned the circumstance of my having expressed a sort of half-inclination, half-intention of addressing a letter to the chairman mentioning my receipt of a book of which I highly approved, and requesting him to transmit my acknowledgments, if, as was probable, the author was known to him or any of the gentlemen with him. I asked her then if she had herself read the advertisement? “Yes, and I carried it to Mr. Gillman, saying how much you had been pleased with the style and the freedom from the sectarian spirit.” “And do you recollect the name of the Chairman?” “No! why, bless me! could it be Mr. Tulk?” Very nearly the same conversation took place with Mr. Gillman afterwards. I can readily account for the fact in myself; for first I never recollect any persons by their names, and have fallen into some laughable perplexities by this specific catalepsy of memory, such as accepting an invitation in the streets from a face perfectly familiar to me, and being afterwards unable to attach the name and habitat thereto; and secondly, that the impression made by a conversation that appeared to me altogether accidental and by your voice and person had been completed before I heard your name; and lastly, the more habitual thinking is to any one, the larger share has the relation of cause and effect in producing recognition. But it is strange that neither Mrs. or Mr. Gillman should have recollected the name, though probably the accidentality of having made your acquaintance, and its being at Little Hampton, and associated with our having at the same time and by a similar accidental rencontre become acquainted with the Rev. Mr. Cary and his family, overlaid any former relique of a man’s name in Mrs. G. as well as myself.",
+          "marks": [
+            {
+              "kind": "sc",
+              "start": 0,
+              "end": 8
+            },
+            {
+              "kind": "i",
+              "start": 137,
+              "end": 142
+            }
+          ],
+          "id": "dear-sir"
+        },
+        {
+          "kind": "prose",
+          "text": "I return you Blake’s poesies,[164] metrical and graphic, with thanks. With this and the book, I have sent a rude scrawl as to the order in which I was pleased by the several poems.",
+          "marks": [],
+          "id": "return",
+          "notes": [
+            {
+              "id": "ed-164",
+              "label": "[164]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "[164] It may be supposed that it was Blake, the mystic and the spiritualist, that aroused Tulk’s interest, and that, as an indirect consequence, the original edition of his poems, “engraved in writing-hand,” was sent to Coleridge for his inspection and criticism. The Songs of Innocence were published in 1787, ten years before the Lyrical Ballads appeared, and more than thirty years before the date of this letter, but they were known only to a few. Lamb, writing in 1824, speaks of him as Robert Blake, and after praising in the highest terms his paintings and engravings, says that he has never read his poems, “which have been sold hitherto only in manuscript.” It is strange that Coleridge should not have been familiar with them, for in 1812 Crabb Robinson, so he tells us, read them aloud to Wordsworth, who was “pleased with some of them, and considered Blake as having the elements of poetry, a thousand times more than either Byron or Scott.” None, however, of these hearty and genuine admirers appear to have reflected that Blake had “gone back to nature,” a while before Wordsworth or Coleridge turned their steps in that direction. Letters of Charles Lamb, 1886, ii. 104, 105, 324, 325; H. C. Robinson’s Diary, i. 385.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 268,
+                      "end": 286
+                    },
+                    {
+                      "kind": "i",
+                      "start": 332,
+                      "end": 347
+                    },
+                    {
+                      "kind": "i",
+                      "start": 492,
+                      "end": 498
+                    },
+                    {
+                      "kind": "i",
+                      "start": 1146,
+                      "end": 1169
+                    },
+                    {
+                      "kind": "i",
+                      "start": 1218,
+                      "end": 1223
+                    }
+                  ],
+                  "id": "fn-3"
+                }
+              ],
+              "title": "E. H. Coleridge · 1895",
+              "after": "The title page of Songs of Innocence is dated 1789. The 1895 note gives 1787.",
+              "start": 29
+            }
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "With respectful compliments to Mrs. Tulk, I remain, dear sir, your obliged",
+          "marks": [],
+          "id": "farewell"
+        },
+        {
+          "kind": "signature",
+          "text": "S. T. Coleridge.",
+          "marks": [
+            {
+              "kind": "sc",
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "id": "signed"
+        },
+        {
+          "kind": "signature",
+          "text": "Thursday evening, Highgate.",
+          "marks": [],
+          "id": "highgate"
+        },
+        {
+          "kind": "prose",
+          "text": "Blake’s Poems.—I begin with my dyspathies that I may forget them, and have uninterrupted space for loves and sympathies. Title-page and the following emblem contain all the faults of the drawings with as few beauties as could be in the compositions of a man who was capable of such faults and such beauties. The faulty despotism in symbols amounting in the title-page to the μισητὸν, and occasionally, irregular unmodified lines of the inanimate, sometimes as the effect of rigidity and sometimes of exossation like a wet tendon. So likewise the ambiguity of the drapery. Is it a garment or the body incised and scored out? The lumpness (the effect of vinegar on an egg) in the upper one of the two prostrate figures in the title-page, and the straight line down the waistcoat of pinky goldbeaters’ skin in the next drawing, with the I don’t-know-whatness of the countenance, as if the mouth had been formed by the habit of placing the tongue not contemptuously, but stupidly, between the lower gums and the lower jaw—these are the only repulsive faults I have noticed. The figure, however, of the second leaf, abstracted from the expression of the countenance given it by something about the mouth, and the interspace from the lower lip to the chin, is such as only a master learned in his art could produce.",
+          "marks": [
+            {
+              "kind": "sc",
+              "start": 0,
+              "end": 14
+            },
+            {
+              "kind": "i",
+              "start": 1037,
+              "end": 1046
+            },
+            {
+              "kind": "i",
+              "start": 1131,
+              "end": 1141
+            }
+          ],
+          "links": [
+            {
+              "label": "Title-page",
+              "plate": 1,
+              "start": 121
+            },
+            {
+              "label": "following emblem",
+              "plate": 2,
+              "start": 140
+            },
+            {
+              "label": "two prostrate figures",
+              "plate": 1,
+              "start": 695
+            },
+            {
+              "label": "the next drawing",
+              "plate": 2,
+              "start": 807
+            },
+            {
+              "label": "the second leaf",
+              "plate": 2,
+              "start": 1094
+            }
+          ],
+          "id": "designs"
+        },
+        {
+          "kind": "key",
+          "text": "N. B. I signifies “It gave me great pleasure.” Ɨ, “Still greater.” ƗƗ, “And greater still,” Θ, “In the highest degree.” O, “In the lowest.”",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "id": "key",
+          "glosses": [
+            {
+              "symbol": "O",
+              "spoken": "Underlined O, perplexed and without an opinion",
+              "anchor": "perplexed",
+              "label": "Perplexed"
+            },
+            {
+              "symbol": "I",
+              "spoken": "Underlined I, note on Our Father",
+              "anchor": "father",
+              "label": "Our Father"
+            }
+          ],
+          "signs": [
+            {
+              "label": "I",
+              "start": 6,
+              "spoken": "I, great pleasure"
+            },
+            {
+              "label": "Ɨ",
+              "start": 47,
+              "spoken": "Crossed I, still greater"
+            },
+            {
+              "label": "ƗƗ",
+              "start": 67,
+              "spoken": "Two crossed Is, greater still"
+            },
+            {
+              "label": "Θ",
+              "start": 92,
+              "spoken": "Theta, in the highest degree"
+            },
+            {
+              "label": "O",
+              "start": 120,
+              "spoken": "O, in the lowest degree"
+            }
+          ]
+        },
+        {
+          "id": "first-1",
+          "kind": "entry",
+          "text": "Shepherd, I;",
+          "links": [
+            {
+              "label": "Shepherd",
+              "plate": 5,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "group": "Innocence",
+          "signs": [
+            {
+              "label": "I",
+              "start": 10,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "first-2",
+          "kind": "entry",
+          "text": "Spring, I (last stanza, Ɨ);",
+          "links": [
+            {
+              "label": "Spring",
+              "plate": 22,
+              "start": 0
+            },
+            {
+              "label": "last stanza",
+              "plate": 23,
+              "start": 11
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 8,
+              "spoken": "I, great pleasure"
+            },
+            {
+              "label": "Ɨ",
+              "start": 24,
+              "spoken": "Crossed I, still greater"
+            }
+          ]
+        },
+        {
+          "id": "first-3",
+          "kind": "entry",
+          "text": "Holy Thursday, ƗƗ;",
+          "links": [
+            {
+              "label": "Holy Thursday",
+              "plate": 19,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "ƗƗ",
+              "start": 15,
+              "spoken": "Two crossed Is, greater still"
+            }
+          ]
+        },
+        {
+          "id": "first-4",
+          "kind": "entry",
+          "text": "Laughing Song, Ɨ;",
+          "links": [
+            {
+              "label": "Laughing Song",
+              "plate": 15,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "Ɨ",
+              "start": 15,
+              "spoken": "Crossed I, still greater"
+            }
+          ]
+        },
+        {
+          "id": "first-5",
+          "kind": "entry",
+          "text": "Nurse’s Song, I;",
+          "links": [
+            {
+              "label": "Nurse’s Song",
+              "plate": 24,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 14,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "first-6",
+          "kind": "entry",
+          "text": "The Divine Image, Θ;",
+          "links": [
+            {
+              "label": "The Divine Image",
+              "plate": 18,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "Θ",
+              "start": 18,
+              "spoken": "Theta, in the highest degree"
+            }
+          ]
+        },
+        {
+          "id": "first-7",
+          "kind": "entry",
+          "text": "The Lamb, Ɨ;",
+          "links": [
+            {
+              "label": "The Lamb",
+              "plate": 8,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "Ɨ",
+              "start": 10,
+              "spoken": "Crossed I, still greater"
+            }
+          ]
+        },
+        {
+          "id": "first-8",
+          "kind": "entry",
+          "text": "The little black Boy, Θ, yea Θ+Θ;",
+          "links": [
+            {
+              "label": "The little black Boy",
+              "plate": 9,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "Θ",
+              "start": 22,
+              "spoken": "Theta, in the highest degree"
+            },
+            {
+              "label": "Θ+Θ",
+              "start": 29,
+              "spoken": "Theta plus theta"
+            }
+          ]
+        },
+        {
+          "id": "first-9",
+          "kind": "entry",
+          "text": "Infant Joy, ƗƗ (N. B. For the three last lines I should write, “When wilt thou smile,” or “O smile, O smile! I’ll sing the while.” For a babe two days old does not, cannot smile, and innocence and the very truth of Nature must go together. Infancy is too holy a thing to be ornamented).",
+          "links": [
+            {
+              "label": "Infant Joy",
+              "plate": 25,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "see": [
+            {
+              "writer": "swinburne",
+              "anchor": "swinburne-5",
+              "label": "Swinburne on Infant Joy"
+            }
+          ],
+          "signs": [
+            {
+              "label": "ƗƗ",
+              "start": 12,
+              "spoken": "Two crossed Is, greater still"
+            }
+          ]
+        },
+        {
+          "id": "first-10",
+          "kind": "entry",
+          "text": "“The Echoing Green,” I, (the figures Ɨ, and of the second leaf, ƗƗ);",
+          "links": [
+            {
+              "label": "The Echoing Green",
+              "plate": 6,
+              "start": 1
+            },
+            {
+              "label": "second leaf",
+              "plate": 7,
+              "start": 51
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 21,
+              "spoken": "I, great pleasure"
+            },
+            {
+              "label": "Ɨ",
+              "start": 37,
+              "spoken": "Crossed I, still greater"
+            },
+            {
+              "label": "ƗƗ",
+              "start": 64,
+              "spoken": "Two crossed Is, greater still"
+            }
+          ]
+        },
+        {
+          "id": "first-11",
+          "kind": "entry",
+          "text": "“The Cradle Song,” I;",
+          "links": [
+            {
+              "label": "The Cradle Song",
+              "plate": 16,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 19,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "first-12",
+          "kind": "entry",
+          "text": "“The School Boy,” ƗƗ;",
+          "links": [
+            {
+              "label": "The School Boy",
+              "plate": 53,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "ƗƗ",
+              "start": 18,
+              "spoken": "Two crossed Is, greater still"
+            }
+          ]
+        },
+        {
+          "id": "first-13",
+          "kind": "entry",
+          "text": "Night, Θ;",
+          "links": [
+            {
+              "label": "Night",
+              "plate": 20,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "Θ",
+              "start": 7,
+              "spoken": "Theta, in the highest degree"
+            }
+          ]
+        },
+        {
+          "id": "first-14",
+          "kind": "entry",
+          "text": "“On another’s Sorrow,” I;",
+          "links": [
+            {
+              "label": "On another’s Sorrow",
+              "plate": 27,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 23,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "first-15",
+          "kind": "entry",
+          "text": "“A Dream,” ?;",
+          "links": [
+            {
+              "label": "A Dream",
+              "plate": 26,
+              "start": 1
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "first-16",
+          "kind": "entry",
+          "text": "“The little boy lost,” I (the drawing, Ɨ);",
+          "links": [
+            {
+              "label": "The little boy lost",
+              "plate": 13,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 23,
+              "spoken": "I, great pleasure"
+            },
+            {
+              "label": "Ɨ",
+              "start": 39,
+              "spoken": "Crossed I, still greater"
+            }
+          ]
+        },
+        {
+          "id": "first-17",
+          "kind": "entry",
+          "text": "“The little boy found,” I;",
+          "links": [
+            {
+              "label": "The little boy found",
+              "plate": 14,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 24,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "first-18",
+          "kind": "entry",
+          "text": "“The Blossom,” O;",
+          "links": [
+            {
+              "label": "The Blossom",
+              "plate": 11,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "O",
+              "start": 15,
+              "spoken": "O, in the lowest degree"
+            }
+          ]
+        },
+        {
+          "id": "first-19",
+          "kind": "entry",
+          "text": "“The Chimney Sweeper,” O;",
+          "links": [
+            {
+              "label": "The Chimney Sweeper",
+              "plate": 12,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "see": [
+            {
+              "writer": "lamb",
+              "anchor": "lamb-1",
+              "plate": 12,
+              "label": "Charles Lamb on the sweep"
+            }
+          ],
+          "signs": [
+            {
+              "label": "O",
+              "start": 23,
+              "spoken": "O, in the lowest degree"
+            }
+          ]
+        },
+        {
+          "id": "first-20",
+          "kind": "entry",
+          "text": "“The Voice of the Ancient Bard,” O.",
+          "links": [
+            {
+              "label": "The Voice of the Ancient Bard",
+              "plate": 54,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "O",
+              "start": 33,
+              "spoken": "O, in the lowest degree"
+            }
+          ]
+        },
+        {
+          "id": "second-1",
+          "kind": "entry",
+          "text": "Introduction, Ɨ;",
+          "links": [
+            {
+              "label": "Introduction",
+              "plate": 30,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "group": "Experience",
+          "signs": [
+            {
+              "label": "Ɨ",
+              "start": 14,
+              "spoken": "Crossed I, still greater"
+            }
+          ]
+        },
+        {
+          "id": "second-2",
+          "kind": "entry",
+          "text": "Earth’s Answer, Ɨ;",
+          "links": [
+            {
+              "label": "Earth’s Answer",
+              "plate": 31,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "Ɨ",
+              "start": 16,
+              "spoken": "Crossed I, still greater"
+            }
+          ]
+        },
+        {
+          "id": "second-3",
+          "kind": "entry",
+          "text": "Infant Sorrow, I;",
+          "links": [
+            {
+              "label": "Infant Sorrow",
+              "plate": 48,
+              "start": 0
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 15,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "second-4",
+          "kind": "entry",
+          "text": "“The Clod and the Pebble,” I;",
+          "links": [
+            {
+              "label": "The Clod and the Pebble",
+              "plate": 32,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 27,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "second-5",
+          "kind": "entry",
+          "text": "“The Garden of Love,” Ɨ;",
+          "links": [
+            {
+              "label": "The Garden of Love",
+              "plate": 44,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "Ɨ",
+              "start": 22,
+              "spoken": "Crossed I, still greater"
+            }
+          ]
+        },
+        {
+          "id": "second-6",
+          "kind": "entry",
+          "text": "“The Fly,” I;",
+          "links": [
+            {
+              "label": "The Fly",
+              "plate": 40,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 11,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "second-7",
+          "kind": "entry",
+          "text": "“The Tyger,” Ɨ;",
+          "links": [
+            {
+              "label": "The Tyger",
+              "plate": 42,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "Ɨ",
+              "start": 13,
+              "spoken": "Crossed I, still greater"
+            }
+          ]
+        },
+        {
+          "id": "second-8",
+          "kind": "entry",
+          "text": "“A little boy lost,” Ɨ;",
+          "links": [
+            {
+              "label": "A little boy lost",
+              "plate": 50,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "Ɨ",
+              "start": 21,
+              "spoken": "Crossed I, still greater"
+            }
+          ]
+        },
+        {
+          "id": "second-9",
+          "kind": "entry",
+          "text": "“Holy Thursday,” I;",
+          "links": [
+            {
+              "label": "Holy Thursday",
+              "plate": 33,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 17,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "second-10",
+          "kind": "entry",
+          "text": "[p. 13, O;",
+          "links": [],
+          "marks": [],
+          "signs": [
+            {
+              "label": "O",
+              "start": 8,
+              "spoken": "O, in the lowest degree"
+            }
+          ]
+        },
+        {
+          "id": "second-11",
+          "kind": "entry",
+          "text": "“Nurse’s Song,” O?];",
+          "links": [
+            {
+              "label": "Nurse’s Song",
+              "plate": 38,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "O",
+              "start": 16,
+              "spoken": "O, lowest degree, with a question mark"
+            }
+          ]
+        },
+        {
+          "id": "second-12",
+          "kind": "entry",
+          "text": "“The little girl lost and found” (the ornaments most exquisite! the poem, I);",
+          "links": [
+            {
+              "label": "The little girl lost and found",
+              "plate": 34,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 74,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "second-13",
+          "kind": "entry",
+          "text": "“Chimney Sweeper in the Snow,” O;",
+          "links": [
+            {
+              "label": "Chimney Sweeper in the Snow",
+              "plate": 37,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "see": [
+            {
+              "writer": "swinburne",
+              "anchor": "f22-1",
+              "label": "Swinburne’s note on the sweepers"
+            }
+          ],
+          "signs": [
+            {
+              "label": "O",
+              "start": 31,
+              "spoken": "O, in the lowest degree"
+            }
+          ]
+        },
+        {
+          "id": "second-14",
+          "kind": "entry",
+          "text": "“To Tirzah, and the Poison Tree,” I—and yet O;",
+          "links": [
+            {
+              "label": "To Tirzah",
+              "plate": 52,
+              "start": 1
+            },
+            {
+              "label": "the Poison Tree",
+              "plate": 49,
+              "start": 16
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 34,
+              "spoken": "I, great pleasure"
+            },
+            {
+              "label": "O",
+              "start": 44,
+              "spoken": "O, in the lowest degree"
+            }
+          ],
+          "evidence": [
+            {
+              "label": "David M. Baulch reads this as the lowest mark for To Tirzah · p. 10",
+              "href": "https://friendsofcoleridge.com/wp-content/uploads/2025/03/Baulch_ColBlake.html#:~:text=Not%20surprisingly%20then"
+            }
+          ]
+        },
+        {
+          "id": "second-15",
+          "kind": "entry",
+          "text": "“A little Girl lost,” O. (I would have had it omitted, not for the want of innocence in the poem, but from the too probable want of it in many readers.)",
+          "links": [
+            {
+              "label": "A little Girl lost",
+              "plate": 51,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "O",
+              "start": 22,
+              "spoken": "O, in the lowest degree"
+            }
+          ]
+        },
+        {
+          "id": "second-16",
+          "kind": "entry",
+          "text": "“London,” I;",
+          "links": [
+            {
+              "label": "London",
+              "plate": 46,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 10,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "second-17",
+          "kind": "entry",
+          "text": "“The Sick Rose,” I;",
+          "links": [
+            {
+              "label": "The Sick Rose",
+              "plate": 39,
+              "start": 1
+            }
+          ],
+          "marks": [],
+          "signs": [
+            {
+              "label": "I",
+              "start": 17,
+              "spoken": "I, great pleasure"
+            }
+          ]
+        },
+        {
+          "id": "second-18",
+          "kind": "entry",
+          "text": "“The little Vagabond,” O.",
+          "links": [
+            {
+              "label": "The little Vagabond",
+              "plate": 45,
+              "start": 1
+            }
+          ],
+          "marks": [
+            {
+              "kind": "u",
+              "start": 23,
+              "end": 24
+            }
+          ],
+          "signs": [
+            {
+              "label": "O",
+              "start": 23,
+              "spoken": "Underlined O, perplexed and without an opinion",
+              "anchor": "perplexed"
+            }
+          ]
+        },
+        {
+          "id": "second-19",
+          "kind": "prose",
+          "text": "Though I cannot approve altogether of this last poem, and have been inclined to think that the error which is most likely to beset the scholars of Emanuel Swedenborg is that of utterly demerging the tremendous incompatibilities with an evil will that arise out of the essential Holiness of the abysmal A-seity[165] in the love of the Eternal Person, and thus giving temptation to weak minds to sink this love itself into Good Nature, yet still I disapprove the mood of mind in this wild poem so much less than I do the servile blind-worm, wrap-rascal scurf-coat of fear of the modern Saint (whose whole being is a lie, to themselves as well as to their brethren), that I should laugh with good conscience in watching a Saint of the new stamp, one of the first stars of our eleemosynary advertisements, groaning in wind-pipe! and with the whites of his eyes upraised at the audacity of this poem! Anything rather than this degradation I of Humanity, and therein of the Incarnate Divinity!",
+          "links": [],
+          "marks": [
+            {
+              "kind": "i",
+              "start": 342,
+              "end": 348
+            },
+            {
+              "kind": "i",
+              "start": 421,
+              "end": 432
+            },
+            {
+              "kind": "i",
+              "start": 565,
+              "end": 569
+            },
+            {
+              "kind": "i",
+              "start": 577,
+              "end": 583
+            },
+            {
+              "kind": "i",
+              "start": 873,
+              "end": 881
+            },
+            {
+              "kind": "u",
+              "start": 934,
+              "end": 935
+            }
+          ],
+          "notes": [
+            {
+              "id": "ed-165",
+              "label": "[165]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "[165] In the Aids to Reflection, at the close of a long comment on a passage in Field, Coleridge alludes to “discussions of the Greek Fathers, and of the Schoolmen on the obscure and abysmal subject of the divine A-seity, and the distinction between the θέλημα and the βουλή, that is, the Absolute Will as the universal ground of all being, and the election and purpose of God in the personal Idea, as Father.” Coleridge’s Works, 1853, i. 317.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 13,
+                      "end": 31
+                    },
+                    {
+                      "kind": "i",
+                      "start": 423,
+                      "end": 428
+                    }
+                  ],
+                  "id": "fn-4"
+                }
+              ],
+              "title": "E. H. Coleridge · 1895",
+              "start": 309
+            }
+          ],
+          "signs": [
+            {
+              "label": "I",
+              "start": 934,
+              "spoken": "Underlined I, note on Our Father",
+              "anchor": "father"
+            }
+          ]
+        },
+        {
+          "kind": "signature",
+          "text": "S. T. C.",
+          "marks": [],
+          "id": "initials"
+        },
+        {
+          "kind": "prose",
+          "text": "O means that I am perplexed and have no opinion.",
+          "marks": [
+            {
+              "kind": "u",
+              "start": 0,
+              "end": 1
+            }
+          ],
+          "id": "perplexed",
+          "signs": [
+            {
+              "label": "O",
+              "start": 0,
+              "spoken": "Underlined O, perplexed and without an opinion",
+              "anchor": null
+            }
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "I, with which how can we utter “Our Father”?",
+          "marks": [
+            {
+              "kind": "u",
+              "start": 0,
+              "end": 1
+            }
+          ],
+          "id": "father",
+          "signs": [
+            {
+              "label": "I",
+              "start": 0,
+              "spoken": "Underlined I, note on Our Father",
+              "anchor": null
+            }
+          ]
+        }
+      ],
+      "jumps": [
+        {
+          "id": "return",
+          "label": "The letter"
+        },
+        {
+          "id": "designs",
+          "label": "The drawings"
+        },
+        {
+          "id": "key",
+          "label": "His marks"
+        }
+      ],
+      "opening": [
+        "address",
+        "dateline",
+        "dear-sir"
+      ]
+    },
+    {
+      "id": "lamb",
+      "author": "Charles Lamb",
+      "year": "May 15, 1824",
+      "title": "The sweep in the album",
+      "description": "Lamb had heard the poem about the tiger recited. He asked a friend for the sweep’s song.",
+      "source": "Charles Lamb to Bernard Barton, May 15, 1824. The Letters of Charles and Mary Lamb, 1821–1842, ed. E. V. Lucas, vol. VI, letter 346, pp. 689–691. Opening through the remarks on Montgomery’s book.",
+      "href": "https://www.gutenberg.org/cache/epub/10851/pg10851-images.html#id01366",
+      "provenance": "James Montgomery collected the song in The Chimney-Sweeper’s Friend, and Climbing-Boy’s Album (1824). The boys climbed inside chimneys to clean them. Lamb calls Blake “Robert.” The brackets are editorial. Lucas places both poems in Innocence. The Tyger belongs to Experience.",
+      "preparation": "The extract ends before Lamb turns to his own work and the death of Byron. Page 690 reads “Ill Genius.” The electronic transcription gives “III Genius.”",
+      "more": [
+        {
+          "label": "The printed letter · pages 689–691",
+          "href": "https://archive.org/download/worksofcharlesma06lamb/worksofcharlesma06lamb.pdf#page=129"
+        },
+        {
+          "label": "Montgomery’s album · item 490 in the Bentley collection",
+          "href": "https://library.vicu.utoronto.ca/special/bentley/catalogue/343-608.html#:~:text=490"
+        }
+      ],
+      "blocks": [
+        {
+          "kind": "prose",
+          "text": "DEAR B.B.—I am oppressed with business all day, and Company all night. But I will snatch a quarter of an hour. Your recent acquisitions of the Picture and the Letter are greatly to be congratulated. I too have a picture of my father and the copy of his first love verses; but they have been mine long. Blake is a real name, I assure you, and a most extraordinary man, if he be still living. He is the Robert [William] Blake, whose wild designs accompany a splendid folio edition of the \"Night Thoughts,\" which you may have seen, in one of which he pictures the parting of soul and body by a solid mass of human form floating off, God knows how, from a lumpish mass (fac Simile to itself) left behind on the dying bed. He paints in water colours marvellous strange pictures, visions of his brain, which he asserts that he has seen. They have great merit. He has seen the old Welsh bards on Snowdon—he has seen the Beautifullest, the strongest, and the Ugliest Man, left alone from the Massacre of the Britons by the Romans, and has painted them from memory (I have seen his paintings), and asserts them to be as good as the figures of Raphael and Angelo, but not better, as they had precisely the same retro-visions and prophetic visions with themself [himself]. The painters in oil (which he will have it that neither of them practised) he affirms to have been the ruin of art, and affirms that all the while he was engaged in his Water paintings, Titian was disturbing him, Titian the Ill Genius of Oil Painting. His Pictures—one in particular, the Canterbury Pilgrims (far above Stothard's)—have great merit, but hard, dry, yet with grace. He has written a Catalogue of them with a most spirited criticism on Chaucer, but mystical and full of Vision. His poems have been sold hitherto only in Manuscript. I never read them; but a friend at my desire procured the \"Sweep Song.\" There is one to a tiger, which I have heard recited, beginning—",
+          "marks": [
+            {
+              "kind": "sc",
+              "start": 0,
+              "end": 10
+            },
+            {
+              "kind": "i",
+              "start": 861,
+              "end": 865
+            }
+          ],
+          "id": "lamb-1",
+          "links": [
+            {
+              "label": "Sweep Song",
+              "plate": 12,
+              "start": 1866
+            }
+          ]
+        },
+        {
+          "kind": "verse",
+          "text": "\"Tiger, Tiger, burning bright,\nThro' the desarts of the night,\"",
+          "marks": [],
+          "id": "lamb-2",
+          "links": [
+            {
+              "label": "Tiger, Tiger, burning bright",
+              "plate": 42,
+              "start": 1
+            }
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "which is glorious, but, alas! I have not the book; for the man is flown, whither I know not—to Hades or a Mad House. But I must look on him as one of the most extraordinary persons of the age. Montgomery's book I have not much hope from. The Society, with the affected name, has been labouring at it for these 20 years, and made few converts. I think it was injudicious to mix stories avowedly colour'd by fiction with the sad true statements from the parliamentary records, etc., but I wish the little Negroes all the good that can come from it. I batter'd my brains (not butter'd them—but it is a bad a) for a few verses for them, but I could make nothing of it. You have been luckier. But Blake's are the flower of the set, you will, I am sure, agree, tho' some of Montgomery's at the end are pretty; but the Dream awkwardly paraphras'd from B.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 603,
+              "end": 604
+            }
+          ],
+          "id": "lamb-3",
+          "see": [
+            {
+              "writer": "swinburne",
+              "anchor": "f22-1",
+              "label": "Swinburne on the second sweep"
+            }
+          ]
+        }
+      ],
+      "jumps": [
+        {
+          "id": "lamb-1",
+          "label": "The letter"
+        },
+        {
+          "id": "lamb-2",
+          "label": "The tiger"
+        },
+        {
+          "id": "lamb-3",
+          "label": "The album"
+        }
+      ],
+      "opening": []
+    },
+    {
+      "id": "rossetti",
+      "author": "Dante Gabriel Rossetti",
+      "year": "1863",
+      "title": "The second sweep",
+      "order": "gilchrist",
+      "description": "Rossetti introduces the Songs in the second volume of Alexander Gilchrist’s Life of William Blake.",
+      "source": "Alexander Gilchrist, Life of William Blake, “Pictor Ignotus” (London, 1863), vol. II, p. 25. Complete introduction to the Songs, including Rossetti’s brackets.",
+      "href": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Life_of_William_Blake%2C_Pictor_ignotus_%28Volume_2%29.djvu/page42-960px-Life_of_William_Blake%2C_Pictor_ignotus_%28Volume_2%29.djvu.jpg",
+      "more": [
+        {
+          "label": "Sampson on Rossetti’s introductions · 1905, p. xxv, §12",
+          "href": "https://archive.org/download/poeticalworksofw00blakuoft/poeticalworksofw00blakuoft.pdf#page=31"
+        },
+        {
+          "label": "Sampson’s entry for the 1863 edition · p. xxvii, no. 6",
+          "href": "https://archive.org/download/poeticalworksofw00blakuoft/poeticalworksofw00blakuoft.pdf#page=33"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "title",
+          "kind": "subhead",
+          "text": "SONGS OF INNOCENCE."
+        },
+        {
+          "id": "date",
+          "kind": "subhead",
+          "text": "[Engraved 1789.]",
+          "marks": [
+            {
+              "kind": "sc",
+              "start": 1,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "prose",
+          "text": "[Here again but little need be added to what has been already said in the Life respecting the Songs of Innocence and Experience. The first series is incomparably the more beautiful of the two, being indeed almost flawless in essential respects; while in the second series, the five years intervening between the two had proved sufficient for obscurity and the darker mental phases of Blake’s writings to set in and greatly mar its poetic value. This contrast is more especially evident in those pieces whose subjects tally in one and the other series. For instance, there can be no comparison between the first Chimney Sweeper, which touches with such perfect simplicity the true pathetic chord of its subject, and the second, tinged merely with the common-places of social discontent. However, very perfect and noble examples of Blake’s metaphysical poetry occur among the Songs of Experience, such as Christian Forbearance, and The Human Abstract. One piece, the second Cradle Song, I have myself introduced from the MS. note-book often referred to, since there can be no doubt that it was written to match with the first, and it has quite sufficient beauty to give it a right to its natural place. A few alterations and additions in other poems have been made from the same source. As the purpose of these republications from Blake is hardly furthered by including anything of inferior value, I confess that it occurred to me at first to omit any pieces which seemed really chargeable with triviality and incompleteness, and therefore likely to obstruct appreciation with many readers; but I was unwilling, on mature reflection, to dismember the work as Blake wrote it, particularly as the second section would have thus come to bear no proportion in bulk to the first. Here, then, is the whole; and assuredly its beauties, surpassing in degree, and perhaps unparalleled in kind, not only greatly outweigh its defects, but are also clearly separable from them.]",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 74,
+              "end": 78
+            },
+            {
+              "kind": "i",
+              "start": 94,
+              "end": 127
+            },
+            {
+              "kind": "i",
+              "start": 611,
+              "end": 626
+            },
+            {
+              "kind": "i",
+              "start": 874,
+              "end": 893
+            },
+            {
+              "kind": "i",
+              "start": 903,
+              "end": 924
+            },
+            {
+              "kind": "i",
+              "start": 930,
+              "end": 948
+            },
+            {
+              "kind": "i",
+              "start": 972,
+              "end": 983
+            }
+          ],
+          "links": [
+            {
+              "label": "first Chimney Sweeper",
+              "plate": 12,
+              "start": 605
+            },
+            {
+              "label": "the second",
+              "plate": 37,
+              "start": 715
+            },
+            {
+              "label": "Christian Forbearance",
+              "plate": 49,
+              "start": 903
+            },
+            {
+              "label": "The Human Abstract",
+              "plate": 47,
+              "start": 930
+            },
+            {
+              "label": "the first",
+              "plate": 16,
+              "start": 1114
+            }
+          ],
+          "visit": {
+            "label": "The second cradle song · p. 68",
+            "order": "gilchrist",
+            "plate": 0
+          },
+          "see": [
+            {
+              "writer": "swinburne",
+              "anchor": "f22-1",
+              "label": "Swinburne on the second sweep · note 22"
+            },
+            {
+              "writer": "sampson",
+              "anchor": "appendix-heading",
+              "label": "Sampson’s appendix · A Divine Image"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "swinburne",
+      "author": "Algernon Charles Swinburne",
+      "year": "1868",
+      "title": "Where the book ends",
+      "description": "Swinburne calls To Tirzah the last song in Experience. Copy Y goes on for two more songs.",
+      "source": "Algernon Charles Swinburne, William Blake: A Critical Essay (London, 1868), “II.—Lyrical Poems,” pp. 112–127, the continuous discussion of the Songs with notes 16–22.",
+      "href": "https://www.gutenberg.org/cache/epub/35995/pg35995-images.html#Page_112",
+      "provenance": "The 1863 Life of William Blake places The Voice of the Ancient Bard at the end of Innocence and To Tirzah at the end of Experience. Both endings fit Swinburne’s account. In copy Y two songs follow To Tirzah. The manuscript cradle song he discusses on page 123 differs from the engraved A Cradle Song on plates 16 and 17.",
+      "preparation": "Swinburne quotes from print and manuscript. The verse follows his book, including its spellings. The notes are his and carry the numbering of the linked text. Italics in Night follow the 1868 printing. The full chapter begins on page 85.",
+      "blocks": [
+        {
+          "kind": "prose",
+          "text": "First then for the Songs of Innocence and Experience. These at a first naming recall only that incomparable charm of form in which they first came out clothed, and hence vex the souls of men with regretful comparison. For here by hard necessity we miss the lovely and luminous setting of designs, which makes the Songs precious and pleasurable to those who know or care for little else of the master’s doing; the infinite delight of those drawings, sweeter to see than music to hear, where herb and stem break into grace of shape and blossom of form, and the branch-work is full of little flames and flowers, catching as it were from the verse enclosed the fragrant heat and delicate sound they seem to give back; where colour lapses into light and light assumes feature in colour. If elsewhere the artist’s strange strength of thought and hand is more visible, nowhere is there such pure sweetness and singleness of design in his work. All the tremulous and tender splendour of spring is mixed into the written word and coloured draught; every page has the smell of April. Over all things given, the sleep of flocks and the growth of leaves, the laughter in dividing lips of flowers and the music at the moulded mouth of the flute-player, there is cast a pure fine veil of light, softer than sleep and keener than sunshine. The sweetness of sky and leaf, of grass and water—the bright light life of bird and child and beast—is so to speak kept fresh by some graver sense of faithful and mysterious love, explained and vivified by a conscience and purpose in the artist’s hand and mind. Such a fiery outbreak of spring, such an insurrection of fierce floral life and radiant riot of childish power and pleasure, no poet or painter ever gave before: such lustre of green leaves and flushed limbs, kindled cloud and fervent fleece, was never wrought into speech or shape. Nevertheless this decorative work is after all the mere husk and shell of the Songs. These also, we may notice, have to some extent shared the comparative popularity of the designs which serve as framework to them. They have absolutely achieved the dignity of a reprint; have had a chance before now of swimming for life; whereas most of Blake’s offspring have been thrown into Lethe bound hand and foot, without hope of ever striking out in one fair effort. Perhaps on some accounts this preference has been not unreasonable. What was written for children can hardly offend men; and the obscurities and audacities of the prophet would here have been clearly out of place. It is indeed some relief to a neophyte serving in the outer courts of such an intricate and cloudy temple, to come upon this little side-chapel set about with the simplest wreaths and smelling of the fields rather than incense, where all the singing is done by clear children’s voices to the briefest and least complex tunes. Not at first without a sense of release does the human mind get quit for a little of the clouds of Urizen, the fires of Orc, and all the Titanic apparatus of prophecy. And these poems are really unequalled in their kind. Such verse was never written for children since verse-writing began. Only in a few of those faultless fragments of childish rhyme which float without name or form upon the memories of men shall we find such a pure clear cadence of verse, such rapid ring and flow of lyric laughter, such sweet and direct choice of the just word and figure, such an impeccable simplicity; nowhere but here such a tender wisdom of holiness, such a light and perfume of innocence. Nothing like this was ever written on that text of the lion and the lamb; no such heaven of sinless animal life was ever conceived so intensely and sweetly.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 19,
+              "end": 52
+            },
+            {
+              "kind": "i",
+              "start": 313,
+              "end": 318
+            },
+            {
+              "kind": "i",
+              "start": 1948,
+              "end": 1953
+            }
+          ],
+          "id": "swinburne-1",
+          "links": [
+            {
+              "label": "lion and the lamb",
+              "plate": 21,
+              "start": 3606
+            }
+          ]
+        },
+        {
+          "kind": "verse",
+          "text": "“And there the lion’s ruddy eyes\nShall flow with tears of gold,\nAnd pitying the tender cries,\nAnd walking round the fold,\nSaying Wrath by His meekness\nAnd by His health sickness\nIs driven away\nFrom our immortal day.\nAnd now beside thee, bleating lamb,\nI can lie down and sleep,\nOr think on Him who bore thy name,\nGraze after thee, and weep.”",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 129,
+              "end": 150
+            },
+            {
+              "kind": "i",
+              "start": 151,
+              "end": 177
+            },
+            {
+              "kind": "i",
+              "start": 178,
+              "end": 192
+            },
+            {
+              "kind": "i",
+              "start": 193,
+              "end": 215
+            },
+            {
+              "kind": "i",
+              "start": 216,
+              "end": 251
+            },
+            {
+              "kind": "i",
+              "start": 252,
+              "end": 277
+            },
+            {
+              "kind": "i",
+              "start": 278,
+              "end": 312
+            },
+            {
+              "kind": "i",
+              "start": 313,
+              "end": 340
+            }
+          ],
+          "id": "swinburne-2",
+          "indent": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            11
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "The leap and fall of the verse is so perfect as to make it a fit garment and covering for the profound tenderness of faith and soft strength of innocent impulse embodied in it. But the whole of this hymn of Night is wholly beautiful; being perhaps one of the two poems of loftiest loveliness among all the Songs of Innocence. The other is that called The Little Black Boy; a poem especially exquisite for its noble forbearance from vulgar pathos and achievement of the highest and most poignant sweetness of speech and sense; in which the poet’s mysticism is baptized with pure water and taught to speak as from faultless lips of children, to such effect as this.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 207,
+              "end": 212
+            },
+            {
+              "kind": "i",
+              "start": 306,
+              "end": 324
+            },
+            {
+              "kind": "i",
+              "start": 351,
+              "end": 371
+            }
+          ],
+          "id": "swinburne-3",
+          "links": [
+            {
+              "label": "Night",
+              "plate": 20,
+              "start": 207
+            },
+            {
+              "label": "The Little Black Boy",
+              "plate": 9,
+              "start": 351
+            }
+          ]
+        },
+        {
+          "kind": "verse",
+          "text": "“And we are put on earth a little space\nThat we may learn to bear the beams of love;\nAnd these black bodies and this sunburnt face\nAre like a cloud and like a shady grove.”",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 40,
+              "end": 83
+            }
+          ],
+          "id": "swinburne-4"
+        },
+        {
+          "kind": "prose",
+          "text": "Other poems of a very perfect beauty are those of the Piper, the Lamb, the Chimney-sweeper, and the two-days-old baby; all, for the music in them, more like the notes of birds caught up and given back than the modulated measure of human verse. One cannot say, being so slight and seemingly wrong in metrical form, how they come to be so absolutely right; but right even in point of verses and words they assuredly are. Add fuller formal completion of rhyme and rhythm to that song of Infant Joy, and you have broken up the soft bird-like perfection of clear light sound which gives it beauty; the little bodily melody of soulless and painless laughter.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 484,
+              "end": 494
+            }
+          ],
+          "id": "swinburne-5",
+          "links": [
+            {
+              "label": "Piper",
+              "plate": 4,
+              "start": 54
+            },
+            {
+              "label": "the Lamb",
+              "plate": 8,
+              "start": 61
+            },
+            {
+              "label": "Chimney-sweeper",
+              "plate": 12,
+              "start": 75
+            },
+            {
+              "label": "Infant Joy",
+              "plate": 25,
+              "start": 484
+            }
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "Against all articulate authority we do however class several of the Songs of Experience higher for the great qualities of verse than anything in the earlier division of these poems. If the Songs of Innocence have the shape and smell of leaves or buds, these have in them the light and sound of fire or the sea. Entering among them, a fresher savour and a larger breath strikes one upon the lips and forehead. In the first part we are shown who they are who have or who deserve the gift of spiritual sight: in the second, what things there are for them to see when that gift has been given. Innocence, the quality of beasts and children, has the keenest eyes; and such eyes alone can discern and interpret the actual mysteries of experience. It is natural that this second part, dealing as it does with such things as underlie the outer forms of the first part, should rise higher and dive deeper in point of mere words. These give the distilled perfume and extracted blood of the veins in the rose-leaf, the sharp, liquid, intense spirit crushed out of the broken kernel in the fruit. The last of the Songs of Innocence is a prelude to these poems; in it the poet summons to judgment the young and single-spirited, that by right of the natural impulse of delight in them they may give sentence against the preachers of convention and assumption; and in the first poem of the second series he, by the same “voice of the bard,” calls upon earth herself, the mother of all these, to arise and become free: since upon her limbs also are bound the fetters, and upon her forehead also has fallen the shadow, of a jealous law: from which nevertheless, by faithful following of instinct and divine liberal impulse, earth and man shall obtain deliverance.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 68,
+              "end": 87
+            },
+            {
+              "kind": "i",
+              "start": 189,
+              "end": 207
+            },
+            {
+              "kind": "i",
+              "start": 1101,
+              "end": 1119
+            }
+          ],
+          "id": "swinburne-6",
+          "links": [
+            {
+              "label": "The last of the Songs of Innocence",
+              "plate": 54,
+              "start": 1085
+            },
+            {
+              "label": "the first poem of the second series",
+              "plate": 30,
+              "start": 1353
+            }
+          ],
+          "see": [
+            {
+              "writer": "sampson",
+              "anchor": "test",
+              "label": "Where Sampson found the Bard"
+            }
+          ]
+        },
+        {
+          "kind": "verse",
+          "text": "“Hear the voice of the bard!\nWho present, past, and future sees:\nWhose ears have heard\nThe ancient Word\nThat walked among the silent trees:\nCalling the lapsèd soul\nAnd weeping in the evening dew;\nThat might control\nThe starry pole\nAnd fallen fallen light renew!”",
+          "marks": [],
+          "id": "swinburne-7",
+          "indent": [
+            1,
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "If they will hear the Word, earth and the dwellers upon earth shall be made again as little children; shall regain the strong simplicity of eye and hand proper to the pure and single of heart; and for them inspiration shall do the work of innocence; let them but once abjure the doctrine by which comes sin and the law by which comes prohibition. Therefore must the appeal be made; that the blind may see and the deaf hear, and the unity of body and spirit be made manifest in perfect freedom: and that to the innocent even the liberty of “sin” may be conceded. For if the soul suffer by the body’s doing, are not both degraded? and if the body be oppressed for the soul’s sake, are not both the losers?",
+          "marks": [],
+          "id": "swinburne-8"
+        },
+        {
+          "kind": "verse",
+          "text": "“O Earth, O Earth, return!\nArise from out the dewy grass!\nNight is worn,\nAnd the morn\nRises from the slumberous mass.\nTurn away no more;\nWhy wilt thou turn away?\nThe starry shore,\nThe watery floor,\nAre given thee till the break of day.”",
+          "marks": [],
+          "id": "swinburne-9",
+          "indent": [
+            1,
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "For so long, during the night of law and oppression of material form, the divine evidences hidden under sky and sea are left her; even “till the break of day.” Will she not get quit of this spiritual bondage to the heavy body of things, to the encumbrance of deaf clay and blind vegetation, before the light comes that shall redeem and reveal? But the earth, being yet in subjection to the creator of men, the jealous God who divided nature against herself—father of woman and man, legislator of sex and race—makes blind and bitter answer as in sleep, “her locks covered with grey despair.”",
+          "marks": [],
+          "id": "swinburne-10"
+        },
+        {
+          "kind": "verse",
+          "text": "“Prisoned on this watery shore,\nStarry Jealousy does keep my den;\nCold and hoar,\nWeeping o’er,\nI hear the father of the ancient men.”",
+          "marks": [],
+          "id": "swinburne-11",
+          "links": [
+            {
+              "label": "Prisoned on this watery shore",
+              "plate": 31,
+              "start": 1
+            }
+          ],
+          "indent": [
+            1,
+            4
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "Thus, in the poet’s mind, Nature and Religion are the two fetters of life, one on the right wrist, the other on the left; an obscure material force on this hand, and on that a mournful imperious law: the law of divine jealousy, the government of a God who weeps over his creature and subject with unprofitable tears, and rules by forbidding and dividing: the “Urizen” of the prophetic books, clothed with the coldness and the grief of remote sky and jealous cloud. Here as always, the cry is as much for light as for license, the appeal not more against prohibition than against obscurity.",
+          "marks": [],
+          "id": "swinburne-12"
+        },
+        {
+          "kind": "verse",
+          "text": "“Can the sower sow by night,\nOr the ploughman in darkness plough?”",
+          "marks": [],
+          "id": "swinburne-13"
+        },
+        {
+          "kind": "prose",
+          "text": "In the Songs of Innocence there is no such glory of metre or sonorous beauty of lyrical work as here. No possible effect of verse can be finer in a great brief way than that given in the second and last stanzas of the first part of this poem. It recals within one’s ear the long relapse of recoiling water and wash of the refluent wave; in the third and fourth lines sinking suppressed as with equal pulses and soft sobbing noise of ebb, to climb again in the fifth line with a rapid clamour of ripples and strong ensuing strain of weightier sound, lifted with the lift of the running and ringing sea.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 7,
+              "end": 25
+            }
+          ],
+          "id": "swinburne-14"
+        },
+        {
+          "kind": "prose",
+          "text": "Here also is that most famous of Blake’s lyrics, The Tiger; a poem beyond praise for its fervent beauty and vigour of music. It appears by the MS. that this was written with some pains; the cancels and various readings bear marks of frequent rehandling. One of the latter is worth transcription for its own excellence and also in proof of the artist’s real care for details, which his rapid instinctive way of work has induced some to disbelieve in.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 49,
+              "end": 58
+            }
+          ],
+          "id": "swinburne-15",
+          "links": [
+            {
+              "label": "The Tiger",
+              "plate": 42,
+              "start": 49
+            }
+          ]
+        },
+        {
+          "kind": "verse",
+          "text": "“Burnt in distant deeps or skies\nThe cruel fire of thine eyes?\nCould heart descend or wings aspire?[16]\nWhat the hand dare seize the fire?”",
+          "marks": [],
+          "id": "swinburne-16",
+          "notes": [
+            {
+              "id": "sfn-16",
+              "label": "[16]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "Could God bring down his heart to the making of a thing so deadly and strong? or could any lesser dæmonic force of nature take to itself wings and fly high enough to assume power equal to such a creation? Could spiritual force so far descend or material force so far aspire? Or, when the very stars, and all the armed children of heaven, the “helmed cherubim” that guide and the “sworded seraphim” that guard their several planets, wept for pity and fear at sight of this new force of monstrous matter seen in the deepest night as a fire of menace to man—",
+                  "marks": [],
+                  "id": "f16-1"
+                },
+                {
+                  "kind": "verse",
+                  "text": "“Did he smile his work to see?\nDid he who made the lamb make thee?”",
+                  "marks": [],
+                  "id": "f16-2",
+                  "links": [
+                    {
+                      "label": "Did he smile his work to see?",
+                      "plate": 42,
+                      "start": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "prose",
+                  "text": "We may add another cancelled reading to show how delicately the poem has been perfected; although by an oversight of the writer’s most copies hitherto have retained some trace of the rough first draught, neglecting in one line a change necessary to save the sense as well as to complete the sentence.",
+                  "marks": [],
+                  "id": "f16-3"
+                },
+                {
+                  "kind": "verse",
+                  "text": "“And when thy heart began to beat,\nWhat dread hand and what dread feet\n\nCould fetch it from the furnace deep\nAnd in thy horrid ribs dare steep?\nIn what clay and in what mould\nWere thine eyes of fury rolled?”",
+                  "marks": [],
+                  "id": "f16-4"
+                },
+                {
+                  "kind": "prose",
+                  "text": "Having cancelled this stanza or sketched ghost of a stanza, Blake in his hurry of rejection did not at once remember to alter the last line of the preceding one; leaving thus a stone of some size and slipperiness for editorial feet to trip upon, until the recovery of that nobler reading—",
+                  "marks": [],
+                  "id": "f16-5"
+                },
+                {
+                  "kind": "verse",
+                  "text": "“What dread hand framed thy dread feet?”",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 17,
+                      "end": 27
+                    }
+                  ],
+                  "id": "f16-6"
+                },
+                {
+                  "kind": "prose",
+                  "text": "Nor was this little “rock of offence” cleared from the channel of the poem even by the editor of 1827, who was yet not afraid of laying hand upon the text. So grave a flaw in so short and so great a lyric was well worth the pains of removing and is yet worth the pains of accounting for; on which ground this note must be of value to all who take in verse with eye and ear instead of touching it merely with eyelash and finger-tip in the manner of sand-blind students.",
+                  "marks": [],
+                  "id": "f16-7"
+                }
+              ],
+              "start": 99
+            }
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "Nor has Blake left us anything of more profound and perfect value than The Human Abstract; a little mythical vision of the growth of error; through soft sophistries of pity and faith, subtle humility of abstinence and fear, under which the pure simple nature lies corrupted and strangled; through selfish loves which prepare a way for cruelty, and cruelty that works by spiritual abasement and awe.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 71,
+              "end": 89
+            }
+          ],
+          "id": "swinburne-17",
+          "links": [
+            {
+              "label": "The Human Abstract",
+              "plate": 47,
+              "start": 71
+            }
+          ]
+        },
+        {
+          "kind": "verse",
+          "text": "“Soon spreads the dismal shade\nOf Mystery over his head;\nAnd the caterpillar and fly\nFeed on the Mystery.\n\nAnd it bears the fruit of Deceit,\nRuddy and sweet to eat;\nAnd the raven his nest has made\nIn the thickest shade.”",
+          "marks": [],
+          "id": "swinburne-18"
+        },
+        {
+          "kind": "prose",
+          "text": "Under the shadow of this tree of mystery,[17] rooted in artificial belief, all the meaner kind of devouring things take shelter and eat of the fruit of its branches; the sweet poison of false faith, painted on its outer husk with the likeness of all things noble and desirable; and in the deepest implication of barren branch and deadly leaf, the bird of death, with priests for worshippers (“the priests of the raven of dawn,” loud of lip and hoarse of throat until the light of day have risen), finds house and resting-place. Only in the “miscreative brain” of fallen men can such a thing strike its tortuous root and bring forth its fatal flower; nowhere else in all nature can the tyrants of divided matter and moral law, “Gods of the earth and sea,” find soil that will bear such fruit.",
+          "marks": [],
+          "id": "swinburne-19",
+          "notes": [
+            {
+              "id": "sfn-17",
+              "label": "[17]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "Compare the passage in Ahania where the growth of it is defined; rooted in the rock of separation, watered with the tears of a jealous God, shot up from sparks and fallen germs of material seed; being after all a growth of mere error, and vegetable (not spiritual) life; the topmost stem of it made into a cross whereon to nail the dead redeemer and friend of men.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 23,
+                      "end": 29
+                    }
+                  ],
+                  "id": "f17-1"
+                }
+              ],
+              "start": 41
+            }
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "Nowhere has Blake set forth his spiritual creed more clearly and earnestly than in the last of the Songs of Experience. “Tirzah,” in his mythology, represents the mere separate and human nature, mother of the perishing body and daughter of the “religion” which occupies itself with laying down laws for the flesh; which, while pretending (and that in all good faith) to despise the body and bring it into subjection as with control of bit and bridle, does implicitly overrate its power upon the soul for evil or good, and thus falls foul of fact on all sides by assuming that spirit and flesh are twain, and that things pleasant and good for the one can properly be loathsome or poisonous to the other. This “religion” or “moral law,” the inexplicable prophet has chosen to baptize under the singular type of “Rahab”—the “harlot virgin-mother,” impure by dint of chastity and forbearance from such things as are pure to the pure of heart: for in this creed the one thing unclean is the belief in uncleanness, the one thing forbidden is to believe in the existence of forbidden things. Of this mystical mother and her daughter we shall have to take some further account when once fairly afloat on those windy waters of prophecy through which all who would know Blake to any purpose must be content to steer with such pilotage as they can get. For the present it will be enough to note how eager and how direct is the appeal here made against any rule or reasoning based on reference to the mere sexual and external nature of man—the nature made for ephemeral life and speedy death, kept alive “to work and weep” only through that mercy which “changed death into sleep”; how intense the reliance on redemption from such a law by the grace of imaginative insight and spiritual freedom, typified in “the death of Jesus.”[18] Nor are any of these poems finer in structure or nobler in metrical form.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 99,
+              "end": 118
+            }
+          ],
+          "id": "swinburne-20",
+          "notes": [
+            {
+              "id": "sfn-18",
+              "label": "[18]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "Compare again in the Vision of the Last Judgment (v. 2, p. 163), that definition of the “Divine body of the Saviour, the true Vine of Eternity,” as “the Human Imagination, who appeared to me as coming to judgment among his saints, and throwing off the Temporal that the Eternal might be established.” The whole of that subtle and eloquent rhapsody is about the best commentary attainable on Blake’s mystical writings and designs. It is impossible to overstate the debt of gratitude due from all students of Blake to the transcriber and editor of the Vision, whose indefatigable sense and patient taste have made it legible for all. To have extracted it piecemeal from the chaos of notes jotted down by Blake in the most inconceivable way, would have been a praiseworthy labour enough; but without addition or omission to have constructed these abortive fragments into a whole so available and so admirable, is a labour beyond praise.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 21,
+                      "end": 48
+                    },
+                    {
+                      "kind": "i",
+                      "start": 550,
+                      "end": 556
+                    }
+                  ],
+                  "id": "f18-1"
+                }
+              ],
+              "start": 1816
+            }
+          ],
+          "links": [
+            {
+              "label": "the last of the Songs of Experience",
+              "plate": 52,
+              "start": 83
+            },
+            {
+              "label": "Tirzah",
+              "plate": 52,
+              "start": 121
+            }
+          ],
+          "lead": true,
+          "see": [
+            {
+              "writer": "sampson",
+              "label": "John Sampson on the order of the songs"
+            }
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "This present edition of the Songs of Experience is richer by one of Blake’s most admirable poems of childhood—a division of his work always of especial value for its fresh and sweet strength of feeling and of words. In this newly recovered Cradle Song are perhaps the two loveliest lines of his writing:",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 28,
+              "end": 47
+            },
+            {
+              "kind": "i",
+              "start": 240,
+              "end": 251
+            }
+          ],
+          "id": "swinburne-21"
+        },
+        {
+          "kind": "verse",
+          "text": "“Sleep, sleep: in thy sleep\nLittle sorrows sit and weep.”[19]",
+          "marks": [],
+          "id": "swinburne-22",
+          "notes": [
+            {
+              "id": "sfn-19",
+              "label": "[19]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "This exquisite verse did not fall into its place by chance; the poem has been more than once revised. Its opening stanza stood originally thus:—",
+                  "marks": [],
+                  "id": "f19-1"
+                },
+                {
+                  "kind": "verse",
+                  "text": "“Sleep, sleep; in thy sleep\nThou wilt every secret keep;\nSleep, sleep, beauty bright,\nThou shalt taste the joys of night.”",
+                  "marks": [],
+                  "id": "f19-2"
+                },
+                {
+                  "kind": "prose",
+                  "text": "Before recasting the whole, Blake altered the second line into—",
+                  "marks": [],
+                  "id": "f19-3"
+                },
+                {
+                  "kind": "verse",
+                  "text": "“Canst thou any secret keep?”",
+                  "marks": [],
+                  "id": "f19-4"
+                },
+                {
+                  "kind": "prose",
+                  "text": "The gist of the song is this; the speaker, watching a girl newly-born, compares her innocuous infancy with the power that through beauty will one day be hers, her blameless wiles and undeveloped desires with the strong and subtle qualities now dormant which the years will assuredly awaken within her; seeing as it were the whole woman asleep in the child, he smells future fruit in the unblown bud. On retouching his work, Blake thus wound up the moral and tune of this song in a stanza forming by its rhymes an exact antiphonal complement to the end of the first Cradle Song.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 565,
+                      "end": 576
+                    }
+                  ],
+                  "id": "f19-5",
+                  "links": [
+                    {
+                      "label": "Cradle Song",
+                      "plate": 16,
+                      "start": 565
+                    }
+                  ]
+                },
+                {
+                  "kind": "verse",
+                  "text": "“When thy little heart does wake,\nThen the dreadful lightnings break\nFrom thy cheek and from thine eye,\nO’er the youthful harvests nigh;\nInfant wiles and infant smiles\nHeaven and earth of peace beguiles.”",
+                  "marks": [],
+                  "id": "f19-6"
+                },
+                {
+                  "kind": "prose",
+                  "text": "The epithet “infant” has supplanted that of “female,” which was perhaps better: as to the grammatical licence, Blake followed in that the Elizabethan fashion which made the rule of sound predominate over all others. The song, if it loses simplicity, seems to gain significance by this expansion of the dim original idea; and beauty by expression of the peril latent in a life whose smiles as yet breed no strife between friends, kindle no fire among the unripe shocks of growing corn; but whose words shall hereafter be as very swords, and her eyes as lightning; teterrima belli causa.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 563,
+                      "end": 584
+                    }
+                  ],
+                  "id": "f19-7"
+                }
+              ],
+              "start": 57
+            }
+          ],
+          "visit": {
+            "label": "The complete cradle song · 1863, p. 68",
+            "order": "gilchrist",
+            "plate": 0
+          }
+        },
+        {
+          "kind": "prose",
+          "text": "Before parting from this chief lyrical work of the poet’s, we may notice (rather for its convenience as an explanation than its merit as a piece of verse) this projected Motto to the Songs of Innocence and of Experience, which editors have left hitherto in manuscript:",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 170,
+              "end": 219
+            }
+          ],
+          "id": "swinburne-23"
+        },
+        {
+          "kind": "verse",
+          "text": "“The good are attracted by men’s perceptions,\nAnd think not for themselves\nTill Experience teaches them how to catch\nAnd to cage the Fairies and Elves.\n\nAnd then the Knave begins to snarl,\nAnd the Hypocrite to howl;\nAnd all his[20] good friends show their private ends,\nAnd the Eagle is known from the Owl.”",
+          "marks": [],
+          "id": "swinburne-24",
+          "notes": [
+            {
+              "id": "sfn-20",
+              "label": "[20]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "“His,” the good man’s: this lax piece of grammar (shifting from singular to plural and back again without much tangible provocation) is not infrequent with Blake, and would hardly be worth righting if that were feasible. A remarkable instance is but too patent in the final “chorus” of the Marriage of Heaven and Hell. Such rough licence is given or taken by old poets; and Blake’s English is always beautiful enough to be pardonable where it slips or halts: especially as its errors are always those of a rapid lyrical style, never of a tortuous or verbose ingenuity: it stammers and slips occasionally, but never goes into convulsions like that of some later versifiers.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 290,
+                      "end": 317
+                    }
+                  ],
+                  "id": "f20-1"
+                }
+              ],
+              "start": 227
+            }
+          ],
+          "indent": [
+            1,
+            3,
+            6,
+            8
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "Experience must do the work of innocence as soon as conscience begins to take the place of instinct, reflection of perception; but the moment experience begins upon this work, men raise against her the conventional clamour of envy and stupidity. She teaches how to entrap and retain such fugitive delights as children and animals enjoy without seeking to catch or cage them; but this teaching the world calls sin, and the law of material religion condemns: the face of “Tirzah” is set against it, in the “shame and pride” of sex.",
+          "marks": [],
+          "id": "swinburne-25"
+        },
+        {
+          "kind": "verse",
+          "text": "“Thou, mother of my mortal part,\nWith cruelty didst mould my heart,\nAnd with false self-deceiving fears\nDidst bind my nostrils, eyes, and ears.”",
+          "marks": [],
+          "id": "swinburne-26",
+          "links": [
+            {
+              "label": "Thou, mother of my mortal part",
+              "plate": 52,
+              "start": 1
+            }
+          ]
+        },
+        {
+          "kind": "prose",
+          "text": "And thus those who live in subjection to the senses would in their turn bring the senses into subjection; unable to see beyond the body, they find it worth while to refuse the body its right to freedom.",
+          "marks": [],
+          "id": "swinburne-27"
+        },
+        {
+          "kind": "prose",
+          "text": "In these hurried notes on the Songs an effort has been made to get that done which is most absolutely necessary—not that which might have been most facile or most delightful. Analytic remark has been bestowed on those poems only which really cannot dispense with it in the eyes of most men. Many others need no herald or interpreter, demand no usher or outrider: some of these are among Blake’s best, some again almost among his worst.[21] Poems in which a doctrine or subject once before nobly stated and illustrated is re-asserted in a shallower way and exemplified in a feebler form,[22] require at our hands no written or spoken signs of either assent or dissent. Such poems, as the editor has well indicated, have places here among their betters: none of them, it may be added, without some shell of outward beauty or seed of inward value. The simpler poems claim only praise; and of this they cannot fail from any reader whose good word is in the least worth having. Those of a subtler kind (often, as must now be clear enough, the best worth study) claim more than this if they are to have fair play. It is pleasant enough to commend and to enjoy the palpable excellence of Blake’s work; but another thing is simply and thoroughly requisite—to understand what the workman was after. First get well hold of the mystic, and you will then at once get a better view and comprehension of the painter and poet. And if through fear of tedium or offence a student refuses to be at such pains, he will find himself, while following Blake’s trace as poet or painter, brought up sharply within a very short tether. “It is easy,” says Blake himself in the Jerusalem, “to acknowledge a man to be great and good while we derogate from him in the trifles and small articles of that goodness; those alone are his friends who admire his minute powers.”",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 30,
+              "end": 35
+            },
+            {
+              "kind": "i",
+              "start": 1651,
+              "end": 1660
+            }
+          ],
+          "id": "swinburne-28",
+          "notes": [
+            {
+              "id": "sfn-21",
+              "label": "[21]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "Such we must consider, for instance, the second Little Boy Lost, which looks at first more of a riddle and less worth solution than the haziest section of the prophetic books. A cancelled reading taken from the rough copy in the Ideas will at all events make one stanza more amenable to reason:",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 48,
+                      "end": 63
+                    },
+                    {
+                      "kind": "i",
+                      "start": 229,
+                      "end": 234
+                    }
+                  ],
+                  "id": "f21-1",
+                  "links": [
+                    {
+                      "label": "Little Boy Lost",
+                      "plate": 50,
+                      "start": 48
+                    }
+                  ]
+                },
+                {
+                  "kind": "verse",
+                  "text": "“I love myself; so does the bird\nThat picks up crumbs around the door.”",
+                  "marks": [],
+                  "id": "f21-2"
+                },
+                {
+                  "kind": "prose",
+                  "text": "Blake was rather given to erase a comparatively reasonable reading and substitute something which cannot be confidently deciphered by the most daring self-reliance of audacious ingenuity, until the reader has found some means of pitching his fancy for a moment in the ordinary key of the prophet’s. This uncomfortable little poem is in effect merely an allegoric or fabulous appeal against the oppression of formulas (or family “textualism” of the blind and unctuous sort) which refuse to single and simple insight, to the outspoken innocence of a child’s laughing or confused analysis, a right to exist on any terms: just as the companion poem is an appeal, so vague as to fall decidedly flat, against the externals of moral fashion. Both, but especially the Girl, have some executive merit: not overmuch. To the surprising final query, “Are such things done on Albion’s shore?” one is provoked to respond, “On the whole, not, as far as we can see;” but the “Albion” of Blake’s verse is never this weaving and spinning country of our working days; it is rather some inscrutable remote land of Titanic visions, moated with silent white mist instead of solid and sonorous surf, and peopled with vague pre-Adamite giants symbolic of more than we can safely define or conceive. An inkling of the meaning may, if anything can, be extracted from some parts of the Jerusalem; but probably no one will try.",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 760,
+                      "end": 764
+                    },
+                    {
+                      "kind": "i",
+                      "start": 1359,
+                      "end": 1368
+                    }
+                  ],
+                  "id": "f21-3"
+                }
+              ],
+              "start": 435
+            },
+            {
+              "id": "sfn-22",
+              "label": "[22]",
+              "blocks": [
+                {
+                  "kind": "prose",
+                  "text": "With more time and room to work in, we might have noticed in these less dramatic and seemingly less original poems of the second series which take up from the opposite point of view matters already handled to such splendid effect in the Songs of Innocence, a depth and warmth of moral quality worth remark; infinite tenderness of heart and fiery pity for all that suffer wrong; something of Hugo’s or Shelley’s passionate compassion for those who lie open to “all the oppression that is done under the sun”; something of the anguish and labour, the fever-heat of sleepless mercy and love incurable which is common to those two great poets. The second Holy Thursday is doubtless far enough below the high level of the first; but the second Chimney-sweeper as certainly has a full share of this passionate grace of pain and pity. Blake’s love of children never wrung out into his work a more pungent pathos or keener taste of tears than in the last verse of this poem. It stood thus in the first draught:",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 237,
+                      "end": 255
+                    },
+                    {
+                      "kind": "i",
+                      "start": 651,
+                      "end": 664
+                    },
+                    {
+                      "kind": "i",
+                      "start": 739,
+                      "end": 754
+                    }
+                  ],
+                  "id": "f22-1",
+                  "links": [
+                    {
+                      "label": "Holy Thursday",
+                      "plate": 33,
+                      "start": 651
+                    },
+                    {
+                      "label": "Chimney-sweeper",
+                      "plate": 37,
+                      "start": 739
+                    }
+                  ]
+                },
+                {
+                  "kind": "verse",
+                  "text": "“And because I am happy and dance and sing\nThey think they have done me no injury,\nAnd are gone to praise God and his priest and king,\nWho wrap themselves up in our misery.”",
+                  "marks": [],
+                  "id": "f22-2",
+                  "links": [
+                    {
+                      "label": "Who wrap themselves up in our misery.",
+                      "plate": 37,
+                      "start": 135
+                    }
+                  ],
+                  "indent": [
+                    1,
+                    3
+                  ]
+                },
+                {
+                  "kind": "prose",
+                  "text": "The quiet tremulous anger of that, its childish sorrow and contempt, are no less true than subtle in effect. It recalls another floating fragment of verse on social wrongs which shall be rescued from the chaos of the Ideas:",
+                  "marks": [
+                    {
+                      "kind": "i",
+                      "start": 217,
+                      "end": 222
+                    }
+                  ],
+                  "id": "f22-3"
+                },
+                {
+                  "kind": "verse",
+                  "text": "“There souls of men are bought and sold,\nAnd milk-fed infancy, for gold;\nAnd youths to slaughter-houses led,\nAnd maidens, for a bit of bread.”",
+                  "marks": [],
+                  "id": "f22-4",
+                  "see": [
+                    {
+                      "writer": "rossetti",
+                      "label": "Rossetti on the two sweeps · 1863"
+                    }
+                  ]
+                }
+              ],
+              "start": 586
+            }
+          ]
+        }
+      ],
+      "more": [
+        {
+          "label": "The printed essay, 1868",
+          "href": "https://upload.wikimedia.org/wikipedia/commons/2/28/William_Blake%2C_a_critical_essay_%28Swinburne%29.pdf#page=128"
+        },
+        {
+          "label": "The entire chapter · Lyrical Poems",
+          "href": "https://www.gutenberg.org/cache/epub/35995/pg35995-images.html#II_LYRICAL_POEMS"
+        },
+        {
+          "label": "Swinburne’s note on the two sweepers",
+          "href": "https://www.gutenberg.org/cache/epub/35995/pg35995-images.html#f22"
+        },
+        {
+          "label": "The 1863 contents · Life of William Blake, vol. II",
+          "href": "https://en.wikisource.org/wiki/Life_of_William_Blake_(1863),_Volume_2"
+        }
+      ],
+      "jumps": [
+        {
+          "id": "swinburne-1",
+          "label": "The designs"
+        },
+        {
+          "id": "swinburne-3",
+          "label": "Night"
+        },
+        {
+          "id": "swinburne-6",
+          "label": "Experience"
+        },
+        {
+          "id": "swinburne-15",
+          "label": "The Tyger"
+        },
+        {
+          "id": "swinburne-17",
+          "label": "The Human Abstract"
+        },
+        {
+          "id": "swinburne-20",
+          "label": "To Tirzah"
+        },
+        {
+          "id": "f22-1",
+          "label": "The two sweepers · note 22"
+        }
+      ],
+      "opening": [],
+      "order": "gilchrist"
+    },
+    {
+      "id": "sampson",
+      "short": "Sampson",
+      "author": "John Sampson",
+      "year": "1905 and 1921",
+      "title": "The editor changes his mind",
+      "description": "In 1905 John Sampson printed the songs in the order Blake prescribed. Sixteen years later, with the same list before him, he chose a different ending.",
+      "source": "John Sampson, The Poetical Works of William Blake (Oxford, 1905), Bibliographical Preface, pp. 70–72, from “Some copies” through the test of date. Also “A Divine Image” and Sampson’s full note on pp. 135–136. The Poems of William Blake (London, 1921), preface, pp. xv–xvi, paragraph on the order of the songs.",
+      "href": "https://archive.org/download/poeticalworksofw00blakuoft/poeticalworksofw00blakuoft.pdf#page=112",
+      "order": "list",
+      "sequence": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        5,
+        25,
+        9,
+        10,
+        15,
+        22,
+        23,
+        16,
+        17,
+        24,
+        19,
+        11,
+        12,
+        18,
+        20,
+        21,
+        26,
+        27,
+        13,
+        14,
+        28,
+        29,
+        30,
+        31,
+        38,
+        40,
+        42,
+        34,
+        35,
+        36,
+        32,
+        45,
+        33,
+        49,
+        41,
+        39,
+        52,
+        54,
+        43,
+        44,
+        50,
+        48,
+        53,
+        46,
+        51,
+        37,
+        47
+      ],
+      "blocks": [
+        {
+          "id": "first",
+          "kind": "subhead",
+          "text": "Oxford, 1905",
+          "marks": [],
+          "order": "y"
+        },
+        {
+          "id": "evidence",
+          "kind": "prose",
+          "text": "Some copies bearing Blake’s own foliation seem to be arranged regardless of system, and it was probably with the intention of rectifying this defect that Blake compiled, either for his own guidance or that of his wife, the table showing the order in which the songs should be paged and arranged, which Mr. Muir has given in facsimile at the end of his reproduction of The Marriage of Heaven and Hell. This index, which is written on two opposite leaves of quarto paper, may be dated approximately by the watermark (1818) of the Monckton Milnes copy, with which it coincides in arrangement.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 368,
+              "end": 399
+            }
+          ],
+          "order": "y"
+        },
+        {
+          "id": "order",
+          "kind": "prose",
+          "text": "‘The Order in which the Songs of Innocence & of Experience ought to be paged & placed.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 24,
+              "end": 58
+            }
+          ],
+          "evidence": [
+            {
+              "label": "Blake’s list in his hand · the last three entries run up the margin",
+              "href": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2003/2003rosen1800/2003rosen1800.pdf#page=2"
+            }
+          ]
+        },
+        {
+          "id": "list-innocence",
+          "kind": "catalogue",
+          "text": "‘Page 1. General Title. 2. Frontispiece of Piper. 3. Title page to Songs of Innocence. 4. Introduction—Piping down the Valleys, &c. 5. Ecchoing Green. 6. Ditto. 7. The Lamb. 8. The Shepherd. 9. Infant Joy. 10. Little Black Boy. 11. Ditto. 12. Laughing Song. 13. Spring. 14. Ditto. 15. Cradle Song. 16. Ditto. 17. Nurse’s Song. 18. Holy Thursday. 19. The Blossom. 20. The Chimney Sweeper. 21. The Divine Image. 22. Night. 23. Ditto. [2nd leaf of index begins] page 24. A dream. 25. On Another’s Sorrow. 26. The Little Boy Lost. 27. The Little Boy Found.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 67,
+              "end": 85
+            }
+          ],
+          "links": [
+            {
+              "label": "1. General Title.",
+              "plate": 1,
+              "start": 6
+            },
+            {
+              "label": "2. Frontispiece of Piper.",
+              "plate": 2,
+              "start": 24
+            },
+            {
+              "label": "3. Title page to Songs of Innocence.",
+              "plate": 3,
+              "start": 50
+            },
+            {
+              "label": "4. Introduction—Piping down the Valleys, &c.",
+              "plate": 4,
+              "start": 87
+            },
+            {
+              "label": "5. Ecchoing Green.",
+              "plate": 6,
+              "start": 132
+            },
+            {
+              "label": "6. Ditto.",
+              "plate": 7,
+              "start": 151
+            },
+            {
+              "label": "7. The Lamb.",
+              "plate": 8,
+              "start": 161
+            },
+            {
+              "label": "8. The Shepherd.",
+              "plate": 5,
+              "start": 174
+            },
+            {
+              "label": "9. Infant Joy.",
+              "plate": 25,
+              "start": 191
+            },
+            {
+              "label": "10. Little Black Boy.",
+              "plate": 9,
+              "start": 206
+            },
+            {
+              "label": "11. Ditto.",
+              "plate": 10,
+              "start": 228
+            },
+            {
+              "label": "12. Laughing Song.",
+              "plate": 15,
+              "start": 239
+            },
+            {
+              "label": "13. Spring.",
+              "plate": 22,
+              "start": 258
+            },
+            {
+              "label": "14. Ditto.",
+              "plate": 23,
+              "start": 270
+            },
+            {
+              "label": "15. Cradle Song.",
+              "plate": 16,
+              "start": 281
+            },
+            {
+              "label": "16. Ditto.",
+              "plate": 17,
+              "start": 298
+            },
+            {
+              "label": "17. Nurse’s Song.",
+              "plate": 24,
+              "start": 309
+            },
+            {
+              "label": "18. Holy Thursday.",
+              "plate": 19,
+              "start": 327
+            },
+            {
+              "label": "19. The Blossom.",
+              "plate": 11,
+              "start": 346
+            },
+            {
+              "label": "20. The Chimney Sweeper.",
+              "plate": 12,
+              "start": 363
+            },
+            {
+              "label": "21. The Divine Image.",
+              "plate": 18,
+              "start": 388
+            },
+            {
+              "label": "22. Night.",
+              "plate": 20,
+              "start": 410
+            },
+            {
+              "label": "23. Ditto.",
+              "plate": 21,
+              "start": 421
+            },
+            {
+              "label": "24. A dream.",
+              "plate": 26,
+              "start": 464
+            },
+            {
+              "label": "25. On Another’s Sorrow.",
+              "plate": 27,
+              "start": 477
+            },
+            {
+              "label": "26. The Little Boy Lost.",
+              "plate": 13,
+              "start": 502
+            },
+            {
+              "label": "27. The Little Boy Found.",
+              "plate": 14,
+              "start": 527
+            }
+          ],
+          "evidence": [
+            {
+              "label": "Nelson Hilton found Infant Joy as often near the front (fifth in Innocence alone, sixth in the combined book) as at plate 25. See p. 16.",
+              "href": "https://bq.blakearchive.org/pdfs/33.1.hilton.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "id": "list-experience",
+          "kind": "catalogue",
+          "text": "‘End of Songs of Innocence: then Begins Songs of Experience. [page] 28. Frontispiece of Child on the Shepherd’s head. 29. Title Page of Songs of Experience. 30. Introduction—Hear the voice of the Bard, &c. 31. Earth’s Answer. 32. Nurse’s Song. 33. The Fly. 34. The Tyger. 35. Little Girl Lost. 36. Ditto. 37. Ditto. 38. The Clod & Pebble. 39. The Little Vagabond. 40. Holy Thursday. 41. A Poison Tree. 42. The Angel. 43. The Sick Rose. 44. To Tirzah. 45. The Voice of the Ancient Bard. 46. My pretty Rose Tree. 47. The Garden of Love. 48. A Little Boy Lost. 49. Infant Sorrow. 50. The School Boy. 51. London. 52. A Little Girl Lost. 53. The Chimney Sweeper. A little Black thing, &c. 54. The Human Abstract.’",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 8,
+              "end": 26
+            },
+            {
+              "kind": "i",
+              "start": 40,
+              "end": 59
+            },
+            {
+              "kind": "i",
+              "start": 136,
+              "end": 155
+            }
+          ],
+          "links": [
+            {
+              "label": "28. Frontispiece of Child on the Shepherd’s head.",
+              "plate": 28,
+              "start": 68
+            },
+            {
+              "label": "29. Title Page of Songs of Experience.",
+              "plate": 29,
+              "start": 118
+            },
+            {
+              "label": "30. Introduction—Hear the voice of the Bard, &c.",
+              "plate": 30,
+              "start": 157
+            },
+            {
+              "label": "31. Earth’s Answer.",
+              "plate": 31,
+              "start": 206
+            },
+            {
+              "label": "32. Nurse’s Song.",
+              "plate": 38,
+              "start": 226
+            },
+            {
+              "label": "33. The Fly.",
+              "plate": 40,
+              "start": 244
+            },
+            {
+              "label": "34. The Tyger.",
+              "plate": 42,
+              "start": 257
+            },
+            {
+              "label": "35. Little Girl Lost.",
+              "plate": 34,
+              "start": 272
+            },
+            {
+              "label": "36. Ditto.",
+              "plate": 35,
+              "start": 294
+            },
+            {
+              "label": "37. Ditto.",
+              "plate": 36,
+              "start": 305
+            },
+            {
+              "label": "38. The Clod & Pebble.",
+              "plate": 32,
+              "start": 316
+            },
+            {
+              "label": "39. The Little Vagabond.",
+              "plate": 45,
+              "start": 339
+            },
+            {
+              "label": "40. Holy Thursday.",
+              "plate": 33,
+              "start": 364
+            },
+            {
+              "label": "41. A Poison Tree.",
+              "plate": 49,
+              "start": 383
+            },
+            {
+              "label": "42. The Angel.",
+              "plate": 41,
+              "start": 402
+            },
+            {
+              "label": "43. The Sick Rose.",
+              "plate": 39,
+              "start": 417
+            },
+            {
+              "label": "44. To Tirzah.",
+              "plate": 52,
+              "start": 436
+            },
+            {
+              "label": "45. The Voice of the Ancient Bard.",
+              "plate": 54,
+              "start": 451
+            },
+            {
+              "label": "46. My pretty Rose Tree.",
+              "plate": 43,
+              "start": 486
+            },
+            {
+              "label": "47. The Garden of Love.",
+              "plate": 44,
+              "start": 511
+            },
+            {
+              "label": "48. A Little Boy Lost.",
+              "plate": 50,
+              "start": 535
+            },
+            {
+              "label": "49. Infant Sorrow.",
+              "plate": 48,
+              "start": 558
+            },
+            {
+              "label": "50. The School Boy.",
+              "plate": 53,
+              "start": 577
+            },
+            {
+              "label": "51. London.",
+              "plate": 46,
+              "start": 597
+            },
+            {
+              "label": "52. A Little Girl Lost.",
+              "plate": 51,
+              "start": 609
+            },
+            {
+              "label": "53. The Chimney Sweeper. A little Black thing, &c.",
+              "plate": 37,
+              "start": 633
+            },
+            {
+              "label": "54. The Human Abstract.’",
+              "plate": 47,
+              "start": 684
+            }
+          ],
+          "evidence": [
+            {
+              "label": "The sweep and The Human Abstract on one page · 1905, p. 134",
+              "href": "https://archive.org/download/poeticalworksofw00blakuoft/poeticalworksofw00blakuoft.pdf#page=176"
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "kind": "prose",
+          "text": "This arrangement, as the only one in which Blake is known to have laid down explicit instructions regarding the order of the songs, is followed in the present edition.",
+          "marks": [],
+          "order": "y"
+        },
+        {
+          "id": "later",
+          "kind": "prose",
+          "text": "Later issues, however, show an entirely different order, five copies (N, O, P, Q, R) placing the plates in identical sequence, and others approximating closely to the same standard. This later arrangement of the Songs is as follows:—",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 212,
+              "end": 217
+            }
+          ],
+          "order": "y"
+        },
+        {
+          "id": "later-innocence",
+          "kind": "catalogue",
+          "text": "1. General Title. 2. Frontispiece. 3. Title-page to Songs of Innocence. 4. Introduction. 5. The Shepherd. 6, 7. The Ecchoing Green. 8. The Lamb. 9, 10. The Little Black Boy. 11. The Blossom. 12. The Chimney Sweeper. 13. The Little Boy Lost. 14. The Little Boy Found. 15. Laughing Song. 16, 17. Cradle Song. 18. The Divine Image. 19. Holy Thursday. 20, 21. Night. 22, 23. Spring. 24. Nurse’s Song. 25. Infant Joy. 26. A Dream. 27. On Another’s Sorrow. [End of Songs of Innocence.] 28. Frontispiece. 29. Title-page to Songs of Experience. 30. Introduction. 31. Earth’s Answer. 32. The Clod and Pebble. 33. Holy Thursday. 34–6. The Little Girl Lost. The Little Girl Found. 37. The Chimney Sweeper. 38. Nurse’s Song. 39. The Sick Rose. 40. The Fly. 41. The Angel. 42. The Tyger. 43. My pretty Rose Tree. 44. The Garden of Love. 45. The Little Vagabond. 46. London. 47. The Human Abstract. 48. Infant Sorrow. 49. A Poison Tree. 50. A Little Boy Lost. 51. A Little Girl Lost. 52. To Tirzah. 53. The School Boy. 54. The Voice of the Ancient Bard. [End of Songs of Experience.]",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 52,
+              "end": 70
+            },
+            {
+              "kind": "i",
+              "start": 459,
+              "end": 477
+            },
+            {
+              "kind": "i",
+              "start": 516,
+              "end": 535
+            },
+            {
+              "kind": "i",
+              "start": 1048,
+              "end": 1067
+            }
+          ],
+          "links": [
+            {
+              "label": "1. General Title.",
+              "plate": 1,
+              "start": 0
+            },
+            {
+              "label": "2. Frontispiece.",
+              "plate": 2,
+              "start": 18
+            },
+            {
+              "label": "3. Title-page to Songs of Innocence.",
+              "plate": 3,
+              "start": 35
+            },
+            {
+              "label": "4. Introduction.",
+              "plate": 4,
+              "start": 72
+            },
+            {
+              "label": "5. The Shepherd.",
+              "plate": 5,
+              "start": 89
+            },
+            {
+              "label": "6, 7. The Ecchoing Green.",
+              "plate": 6,
+              "start": 106
+            },
+            {
+              "label": "8. The Lamb.",
+              "plate": 8,
+              "start": 132
+            },
+            {
+              "label": "9, 10. The Little Black Boy.",
+              "plate": 9,
+              "start": 145
+            },
+            {
+              "label": "11. The Blossom.",
+              "plate": 11,
+              "start": 174
+            },
+            {
+              "label": "12. The Chimney Sweeper.",
+              "plate": 12,
+              "start": 191
+            },
+            {
+              "label": "13. The Little Boy Lost.",
+              "plate": 13,
+              "start": 216
+            },
+            {
+              "label": "14. The Little Boy Found.",
+              "plate": 14,
+              "start": 241
+            },
+            {
+              "label": "15. Laughing Song.",
+              "plate": 15,
+              "start": 267
+            },
+            {
+              "label": "16, 17. Cradle Song.",
+              "plate": 16,
+              "start": 286
+            },
+            {
+              "label": "18. The Divine Image.",
+              "plate": 18,
+              "start": 307
+            },
+            {
+              "label": "19. Holy Thursday.",
+              "plate": 19,
+              "start": 329
+            },
+            {
+              "label": "20, 21. Night.",
+              "plate": 20,
+              "start": 348
+            },
+            {
+              "label": "22, 23. Spring.",
+              "plate": 22,
+              "start": 363
+            },
+            {
+              "label": "24. Nurse’s Song.",
+              "plate": 24,
+              "start": 379
+            },
+            {
+              "label": "25. Infant Joy.",
+              "plate": 25,
+              "start": 397
+            },
+            {
+              "label": "26. A Dream.",
+              "plate": 26,
+              "start": 413
+            },
+            {
+              "label": "27. On Another’s Sorrow.",
+              "plate": 27,
+              "start": 426
+            },
+            {
+              "label": "28. Frontispiece.",
+              "plate": 28,
+              "start": 480
+            },
+            {
+              "label": "29. Title-page to Songs of Experience.",
+              "plate": 29,
+              "start": 498
+            },
+            {
+              "label": "30. Introduction.",
+              "plate": 30,
+              "start": 537
+            },
+            {
+              "label": "31. Earth’s Answer.",
+              "plate": 31,
+              "start": 555
+            },
+            {
+              "label": "32. The Clod and Pebble.",
+              "plate": 32,
+              "start": 575
+            },
+            {
+              "label": "33. Holy Thursday.",
+              "plate": 33,
+              "start": 600
+            },
+            {
+              "label": "34–6. The Little Girl Lost. The Little Girl Found.",
+              "plate": 34,
+              "start": 619
+            },
+            {
+              "label": "37. The Chimney Sweeper.",
+              "plate": 37,
+              "start": 670
+            },
+            {
+              "label": "38. Nurse’s Song.",
+              "plate": 38,
+              "start": 695
+            },
+            {
+              "label": "39. The Sick Rose.",
+              "plate": 39,
+              "start": 713
+            },
+            {
+              "label": "40. The Fly.",
+              "plate": 40,
+              "start": 732
+            },
+            {
+              "label": "41. The Angel.",
+              "plate": 41,
+              "start": 745
+            },
+            {
+              "label": "42. The Tyger.",
+              "plate": 42,
+              "start": 760
+            },
+            {
+              "label": "43. My pretty Rose Tree.",
+              "plate": 43,
+              "start": 775
+            },
+            {
+              "label": "44. The Garden of Love.",
+              "plate": 44,
+              "start": 800
+            },
+            {
+              "label": "45. The Little Vagabond.",
+              "plate": 45,
+              "start": 824
+            },
+            {
+              "label": "46. London.",
+              "plate": 46,
+              "start": 849
+            },
+            {
+              "label": "47. The Human Abstract.",
+              "plate": 47,
+              "start": 861
+            },
+            {
+              "label": "48. Infant Sorrow.",
+              "plate": 48,
+              "start": 885
+            },
+            {
+              "label": "49. A Poison Tree.",
+              "plate": 49,
+              "start": 904
+            },
+            {
+              "label": "50. A Little Boy Lost.",
+              "plate": 50,
+              "start": 923
+            },
+            {
+              "label": "51. A Little Girl Lost.",
+              "plate": 51,
+              "start": 946
+            },
+            {
+              "label": "52. To Tirzah.",
+              "plate": 52,
+              "start": 970
+            },
+            {
+              "label": "53. The School Boy.",
+              "plate": 53,
+              "start": 985
+            },
+            {
+              "label": "54. The Voice of the Ancient Bard.",
+              "plate": 54,
+              "start": 1005
+            }
+          ],
+          "order": "y",
+          "evidence": [
+            {
+              "label": "Joseph Viscomi traces the numbering from 1 to 54 to two copies Blake printed around 1818, T² and U. See the passage before figures 11–14.",
+              "href": "https://branchcollective.org/?ps_articles=joseph-viscomi-william-blakes-1818-letter-to-dawson-turner-and-later-career-as-graphic-artist#:~:text=He%20numbered%20the%20sections"
+            }
+          ]
+        },
+        {
+          "id": "test",
+          "kind": "prose",
+          "text": "A fairly satisfactory test of the date of a copy of the later issue of the Songs of Innocence and of Experience, printed upon one side of the leaf only, may be obtained by noting the positions of ‘The School Boy’ and ‘The Voice of the Ancient Bard.’ In earlier copies these two songs are included in the Songs of Innocence, as in Blake’s first impression printed upon recto and verso; in later issues both are placed among the Songs of Experience; while, in two of the very last copies produced, ‘The School Boy’ is retained among the Songs of Experience and ‘The Voice of the Ancient Bard’ is retransferred to the end of the Songs of Innocence.",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 75,
+              "end": 111
+            },
+            {
+              "kind": "i",
+              "start": 304,
+              "end": 322
+            },
+            {
+              "kind": "i",
+              "start": 427,
+              "end": 446
+            },
+            {
+              "kind": "i",
+              "start": 535,
+              "end": 554
+            },
+            {
+              "kind": "i",
+              "start": 626,
+              "end": 644
+            }
+          ],
+          "links": [
+            {
+              "label": "‘The School Boy’",
+              "plate": 53,
+              "start": 196
+            },
+            {
+              "label": "‘The Voice of the Ancient Bard.’",
+              "plate": 54,
+              "start": 217
+            }
+          ],
+          "order": "y"
+        },
+        {
+          "id": "appendix-heading",
+          "kind": "subhead",
+          "text": "A Divine Image",
+          "marks": [],
+          "order": "y"
+        },
+        {
+          "id": "appendix-poem",
+          "kind": "verse",
+          "text": "Cruelty has a Human Heart,\nAnd Jealousy a Human Face;\nTerror the Human Form Divine,\nAnd Secrecy the Human Dress.\n\nThe Human Dress is forgèd Iron,\nThe Human Form a fiery Forge,\nThe Human Face a Furnace seal’d,\nThe Human Heart its hungry Gorge.",
+          "marks": [],
+          "order": "y"
+        },
+        {
+          "id": "appendix",
+          "kind": "prose",
+          "text": "I place this poem as appendix to the Songs of Experience in the absence of evidence that it was included in any authentic copy of the Songs issued during Blake’s lifetime. Out of fifteen examples of the Songs of Experience known to me, one only, the uncoloured copy in the Reading Room of the British Museum, contains this plate, and there the watermark of the paper, which is dated 1832, proves that it must have been printed at least five years after Blake’s death. The only other existing specimen of the engraved song is a proof impression (also uncoloured) in the possession of Mr. William Muir, who has reproduced it in facsimile at the end of his beautiful edition of The Marriage of Heaven and Hell. It is quite clear that Blake engraved this poem with a view to its forming one of the Songs of Experience; and the total number of plates specified as belonging to this work in his prospectus ‘To the Public’ (see Bibliographical Preface to the Songs) would seem to show that this was his intention in October, 1793, when this advertisement was issued. It is fairly plain too that Blake rejected the plate without destroying it—perhaps because it was one of those which were engraved on both sides of the copper—leaving it possible for it to be inadvertently introduced into one or two copies which may have been printed when the plates passed into other hands, after the death of Mrs. Blake in October, 1831. This poem seems to have been unknown to Blake’s first editor, Wilkinson, as well as to Gilchrist, who rightly represents 54 as the number of plates belonging to a complete set of both series of the Songs. It is first introduced into the Songs of Experience by R. H. Shepherd (1866), who probably took it from the posthumously printed copy which the British Museum had acquired two years before. Since then it has been included among the Songs without comment by W. M. Rossetti and all Blake’s later editors, who follow Shepherd in placing it immediately after ‘A Little Girl Lost.’",
+          "marks": [
+            {
+              "kind": "i",
+              "start": 37,
+              "end": 56
+            },
+            {
+              "kind": "i",
+              "start": 134,
+              "end": 139
+            },
+            {
+              "kind": "i",
+              "start": 203,
+              "end": 222
+            },
+            {
+              "kind": "i",
+              "start": 427,
+              "end": 435
+            },
+            {
+              "kind": "i",
+              "start": 675,
+              "end": 706
+            },
+            {
+              "kind": "i",
+              "start": 794,
+              "end": 813
+            },
+            {
+              "kind": "i",
+              "start": 952,
+              "end": 957
+            },
+            {
+              "kind": "i",
+              "start": 1615,
+              "end": 1620
+            },
+            {
+              "kind": "i",
+              "start": 1654,
+              "end": 1673
+            },
+            {
+              "kind": "i",
+              "start": 1854,
+              "end": 1859
+            }
+          ],
+          "links": [
+            {
+              "label": "‘A Little Girl Lost.’",
+              "plate": 51,
+              "start": 1977
+            }
+          ],
+          "order": "y",
+          "evidence": [
+            {
+              "label": "R. Paul Yoder’s class compares A Divine Image with The Divine Image and The Human Abstract. See the second whiteboard.",
+              "href": "https://romantic-circles.org/praxis/pedagogical_blake/praxis.2016.pedagogical_blake.yoder#:~:text=The%20second%20board%20suggests"
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "kind": "subhead",
+          "text": "London, 1921",
+          "marks": [],
+          "order": "y"
+        },
+        {
+          "id": "change",
+          "kind": "prose",
+          "text": "The arrangement of the songs differs considerably in the several impressions. In the Monckton Milnes copy (with the water-mark 1818) Blake supplies an index giving ‘The Order in which the “Songs of Innocence and of Experience” ought to be paged and placed.’ But this order he did not adhere to himself, and a different one adopted in most of the later issues is followed in the present edition. One song ‘A Divine Image,’ written as the contrary to the infinitely finer ‘The Divine Image’ of the ‘Songs of Innocence,’ though engraved by Blake was never included by him in any copy issued during his lifetime. I place it here in parentheses between ‘The Clod and the Pebble’ and ‘Holy Thursday,’ the position suggested by its innocent counterpart.",
+          "marks": [],
+          "links": [
+            {
+              "label": "‘The Divine Image’",
+              "plate": 18,
+              "start": 470
+            },
+            {
+              "label": "‘The Clod and the Pebble’",
+              "plate": 32,
+              "start": 648
+            },
+            {
+              "label": "‘Holy Thursday,’",
+              "plate": 33,
+              "start": 678
+            }
+          ],
+          "order": "y",
+          "see": [
+            {
+              "writer": "sampson",
+              "anchor": "appendix-heading",
+              "label": "A Divine Image · 1905"
+            },
+            {
+              "writer": "swinburne",
+              "anchor": "swinburne-20",
+              "label": "Swinburne on To Tirzah"
+            }
+          ],
+          "evidence": [
+            {
+              "label": "The 1921 preface · pp. xv–xvi",
+              "href": "https://archive.org/download/poemsofwilliambl00blakuoft/poemsofwilliambl00blakuoft.pdf#page=19"
+            },
+            {
+              "label": "The new contents · pp. xxvii–xxviii",
+              "href": "https://archive.org/download/poemsofwilliambl00blakuoft/poemsofwilliambl00blakuoft.pdf#page=31"
+            },
+            {
+              "label": "The brackets around A Divine Image · p. 105",
+              "href": "https://archive.org/download/poemsofwilliambl00blakuoft/poemsofwilliambl00blakuoft.pdf#page=147"
+            }
+          ]
+        }
+      ],
+      "jumps": [
+        {
+          "id": "evidence",
+          "label": "The evidence"
+        },
+        {
+          "id": "order",
+          "label": "Blake’s list"
+        },
+        {
+          "id": "decision",
+          "label": "Sampson’s decision"
+        },
+        {
+          "id": "later-innocence",
+          "label": "The later copies"
+        },
+        {
+          "id": "appendix-heading",
+          "label": "The appendix"
+        },
+        {
+          "id": "second",
+          "label": "1921"
+        }
+      ],
+      "opening": [],
+      "provenance": "Blake’s handwritten list carries no date. The watermark Sampson mentions belongs to the paper of a copy he examined. The order he prints second follows the same sequence as copy Y.",
+      "preparation": "Sampson’s numbers and square brackets follow the printed prefaces. Each linked title opens the corresponding design from copy Y. The poem in the 1905 appendix has no plate in Y.",
+      "more": [
+        {
+          "label": "Blake’s handwritten list · Library of Congress",
+          "href": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2003/2003rosen1800/2003rosen1800.pdf#page=2"
+        },
+        {
+          "label": "The 1905 contents · page xxxiii",
+          "href": "https://archive.org/download/poeticalworksofw00blakuoft/poeticalworksofw00blakuoft.pdf#page=39"
+        },
+        {
+          "label": "The eight lines in the appendix · 1905",
+          "href": "https://archive.org/download/poeticalworksofw00blakuoft/poeticalworksofw00blakuoft.pdf#page=177"
+        },
+        {
+          "label": "The new preface · 1921",
+          "href": "https://archive.org/download/poemsofwilliambl00blakuoft/poemsofwilliambl00blakuoft.pdf#page=19"
+        },
+        {
+          "label": "A Divine Image · 1921, page 105",
+          "href": "https://archive.org/download/poemsofwilliambl00blakuoft/poemsofwilliambl00blakuoft.pdf#page=147"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    [
+      6,
+      7
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      20,
+      21
+    ],
+    [
+      22,
+      23
+    ],
+    [
+      34,
+      35,
+      36
+    ]
+  ],
+  "orders": [
+    {
+      "id": "y",
+      "name": "Copy Y",
+      "sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "about": "The numbers on the plates give the order of this copy, printed around 1825.",
+      "href": "https://www.metmuseum.org/art/collection/search/892559"
+    },
+    {
+      "id": "gilchrist",
+      "name": "Gilchrist, 1863",
+      "sequence": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        54,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        0,
+        53,
+        52
+      ],
+      "division": 30,
+      "extra": {
+        "title": "A CRADLE SONG.",
+        "description": "William Blake · Printed in Gilchrist’s Life of William Blake, vol. II (1863), p. 68. This song has no plate in copy Y.",
+        "writer": "swinburne",
+        "anchor": "swinburne-21",
+        "href": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Life_of_William_Blake%2C_Pictor_ignotus_%28Volume_2%29.djvu/page85-960px-Life_of_William_Blake%2C_Pictor_ignotus_%28Volume_2%29.djvu.jpg",
+        "text": "Sleep, sleep, beauty bright,\nDreaming in the joys of night;\nSleep, sleep; in thy sleep\nLittle sorrows sit and weep.\n\nSweet babe, in thy face\nSoft desires I can trace,\nSecret joys and secret smiles,\nLittle pretty infant wiles.\n\nAs thy softest limbs I feel,\nSmiles as of the morning steal\nO’er thy cheek, and o’er thy breast\nWhere thy little heart doth rest.\n\nOh the cunning wiles that creep\nIn thy little heart asleep!\nWhen thy little heart doth wake,\nThen the dreadful light shall break.",
+        "label": "Swinburne on the second cradle song",
+        "other": {
+          "writer": "rossetti",
+          "label": "Rossetti on adding the song"
+        }
+      },
+      "about": "Dante Gabriel Rossetti edited the poems in volume II of Alexander Gilchrist’s Life of William Blake. Both endings match Swinburne’s account.",
+      "href": "https://en.wikisource.org/wiki/Life_of_William_Blake_(1863),_Volume_2",
+      "variations": {
+        "44": {
+          "label": "The 1863 poem opens “I laid me down upon a bank,” two stanzas before the garden. See page 61.",
+          "href": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Life_of_William_Blake%2C_Pictor_ignotus_%28Volume_2%29.djvu/page78-960px-Life_of_William_Blake%2C_Pictor_ignotus_%28Volume_2%29.djvu.jpg"
+        },
+        "49": {
+          "label": "In 1863 this poem was called “Christian Forbearance.” See page 65.",
+          "href": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Life_of_William_Blake%2C_Pictor_ignotus_%28Volume_2%29.djvu/page82-960px-Life_of_William_Blake%2C_Pictor_ignotus_%28Volume_2%29.djvu.jpg"
+        }
+      }
+    },
+    {
+      "id": "list",
+      "name": "Blake’s list",
+      "sequence": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        5,
+        25,
+        9,
+        10,
+        15,
+        22,
+        23,
+        16,
+        17,
+        24,
+        19,
+        11,
+        12,
+        18,
+        20,
+        21,
+        26,
+        27,
+        13,
+        14,
+        28,
+        29,
+        30,
+        31,
+        38,
+        40,
+        42,
+        34,
+        35,
+        36,
+        32,
+        45,
+        33,
+        49,
+        41,
+        39,
+        52,
+        54,
+        43,
+        44,
+        50,
+        48,
+        53,
+        46,
+        51,
+        37,
+        47
+      ],
+      "about": "Blake’s undated directions for arranging the plates differ from the order in several later copies, including Y.",
+      "href": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2003/2003rosen1800/2003rosen1800.pdf#page=2"
+    }
+  ],
+  "lead": {
+    "writer": "swinburne",
+    "anchor": "swinburne-20",
+    "begin": "swinburne-1",
+    "label": "Swinburne on the designs"
+  },
+  "explainer": "The order changes. The words and pictures on each plate stay as they are in copy Y."
+}

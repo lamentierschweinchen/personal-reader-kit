@@ -255,3 +255,6 @@
 .mixed-library .cover-notes-from-underground strong em{font-size:.89em;color:#f3ad36}
 .mixed-library .cover-notes-from-underground img{position:absolute;left:22%;top:52%;width:56%;height:34%;object-fit:contain}
 .mixed-library .cover-notes-from-underground .cover-bottom{position:absolute;inset:auto 10% 6%;font:400 5cqw/1.1 Martian,monospace;text-align:center;color:#f3ad36}
+.mixed-library .cover-blake{background:#f4dfbb;border-color:#956039}
+.mixed-library .cover-blake strong{position:absolute;inset:0}
+.mixed-library .cover-blake img{display:block;width:100%;height:100%;object-fit:cover}

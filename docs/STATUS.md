@@ -4,6 +4,10 @@
 
 Read Kant in English and German, compare translation choices, and follow arguments by Patricia Kitcher, Paul Guyer, and their fellow Kant scholars. [Read the collection](https://newreading.app/kant/) · [Sources and rights](../examples/kant/docs/SOURCE-RIGHTS.md)
 
+## Songs of Innocence and of Experience
+
+Read all 54 illuminated plates of Blake’s copy Y in three orders, with letters, criticism and editorial decisions from five writers. [Open Blake](https://newreading.app/blake/) · [Sources and rights](../examples/blake/docs/SOURCE-RIGHTS.md)
+
 ## Notes from Underground
 
 The complete Garnett novella and the complete 1886 Fourth Dream in conversation about freedom and happiness. [Read Notes from Underground](https://newreading.app/notes-from-underground/) · [Sources and rights](../examples/notes-from-underground/docs/SOURCE-RIGHTS.md)

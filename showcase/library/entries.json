@@ -1420,6 +1420,38 @@
         "Viéra Pavlovna’s Fourth Dream"
       ],
       "rightsPath": "examples/notes-from-underground/docs/SOURCE-RIGHTS.md"
+    },
+    {
+      "id": "blake",
+      "exampleId": "blake",
+      "title": "Songs of Innocence and of Experience",
+      "author": "William Blake",
+      "shortAuthor": "William Blake",
+      "kind": "Poetry",
+      "language": "English",
+      "editionLabel": "Copy Y · c. 1825",
+      "edition": "All 54 plates of the Metropolitan Museum of Art’s copy Y, printed around 1825. Each hand-colored design appears beside a transcription of its verse.",
+      "feature": "Which song comes last?",
+      "description": "Swinburne calls “To Tirzah” the last song. Turn the page in copy Y and a schoolboy calls out to his parents. Follow the songs in three different orders.",
+      "categories": [
+        "words",
+        "art"
+      ],
+      "preparedBy": {
+        "name": "New reading",
+        "url": "https://newreading.app/"
+      },
+      "sourceUrls": [
+        "https://www.metmuseum.org/art/collection/search/892559",
+        "https://www.metmuseum.org/art/collection/search/347983",
+        "https://www.loc.gov/item/50041730/"
+      ],
+      "sourceLabels": [
+        "The Met’s copy Y",
+        "The Tyger, plate 42",
+        "Blake’s handwritten order"
+      ],
+      "rightsPath": "examples/blake/docs/SOURCE-RIGHTS.md"
     }
   ]
 }
